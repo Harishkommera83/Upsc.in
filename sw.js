@@ -1,4 +1,4 @@
-const CACHE_NAME = 'upsc-lbsnaa-v33';
+const CACHE_NAME = 'upsc-lbsnaa-v35';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (event) => {
@@ -19,7 +19,10 @@ self.addEventListener('fetch', (event) => {
   if (event.request.url.includes('generativelanguage.googleapis.com') || event.request.url.includes('rss2json') || event.request.url.includes('allorigins')) {
     return;
   }
-  // Network-first so updates from GitHub Pages appear immediately, with offline cache fallback
+  const isDailyPrebuilt =
+    event.request.url.includes('daily_radio.json') ||
+    event.request.url.includes('daily_radio.mp3') ||
+    event.request.url.includes('daily_prelims.json');
   event.respondWith(
     fetch(event.request)
       .then((res) => {
@@ -29,6 +32,6 @@ self.addEventListener('fetch', (event) => {
         }
         return res;
       })
-      .catch(() => caches.match(event.request))
+      .catch(() => caches.match(event.request, isDailyPrebuilt ? { ignoreSearch: true } : undefined))
   );
 });

@@ -460,6 +460,8 @@
       updateApiBadge();
       renderChecklistAll();
       renderRadioArchiveSelect();
+      loadPrebuiltDailyRadio();
+      loadPrebuiltDailyPrelims();
     }
 
     function saveRecords() {
@@ -488,6 +490,7 @@
       });
       if (name === 'checklist') renderHoursChart();
       if (name === 'radio') ensureRadioLoaded();
+      if (name === 'quiz') ensurePrelimsLoaded();
       if (name === 'activity') renderActivityFeed();
     }
 
@@ -735,6 +738,55 @@
     }
 
     // --- PRELIMS QUIZ ---
+    let prebuiltPrelimsPromise = null;
+    async function loadPrebuiltDailyPrelims() {
+      if (prebuiltPrelimsPromise) return prebuiltPrelimsPromise;
+      prebuiltPrelimsPromise = (async () => {
+        try {
+          const res = await fetch(`./daily_prelims.json?t=${Date.now()}`, { cache: 'no-store' });
+          if (!res.ok) return null;
+          const item = await res.json();
+          if (item && item.dateKey && Array.isArray(item.questions) && item.questions.length) {
+            const preId = `prebuilt_${item.dateKey}`;
+            let entry = quizHistory.find((q) => q.id === preId);
+            if (!entry) {
+              entry = {
+                id: preId,
+                ts: Date.now(),
+                dateLabel: item.displayDate || item.dateKey,
+                theme: item.theme || 'Daily 6 AM Mixed GS + Current Affairs',
+                questions: item.questions,
+                answers: {},
+                sources: item.sources || [],
+                rangeLabel: item.rangeLabel || item.displayDate || ''
+              };
+              quizHistory.unshift(entry);
+              if (quizHistory.length > 30) quizHistory.pop();
+              try { localStorage.setItem(QUIZ_HISTORY_KEY, JSON.stringify(quizHistory)); } catch (e) {}
+            }
+            if (!activeQuiz.length) {
+              activeQuiz = entry.questions;
+              quizAnswers = Object.assign({}, entry.answers || {});
+              renderQuizQuestions(entry.sources || [], entry.rangeLabel || '');
+            }
+            return entry;
+          }
+        } catch (e) {}
+        return null;
+      })();
+      return prebuiltPrelimsPromise;
+    }
+
+    async function ensurePrelimsLoaded() {
+      await loadPrebuiltDailyPrelims();
+      if (!activeQuiz.length && quizHistory.length) {
+        const latest = quizHistory[0];
+        activeQuiz = latest.questions || [];
+        quizAnswers = Object.assign({}, latest.answers || {});
+        if (activeQuiz.length) renderQuizQuestions(latest.sources || [], latest.rangeLabel || '');
+      }
+    }
+
     function renderQuizQuestions(sources = [], dateBanner = '') {
       const container = document.getElementById('quizContainer');
       container.innerHTML = '';
@@ -767,10 +819,19 @@
         exp.className = 'hidden p-3 rounded-xl bg-slate-50 border border-slate-100 text-xs text-slate-700 leading-relaxed';
         exp.textContent = item.explanation;
 
+        const savedAns = quizAnswers[idx];
+        if (savedAns !== undefined) exp.classList.remove('hidden');
         item.options.forEach((opt, oi) => {
           const b = document.createElement('button');
           b.type = 'button';
-          b.className = 'w-full text-left px-3 py-2 rounded-xl border border-slate-200 text-xs sm:text-sm hover:bg-slate-50 transition';
+          if (savedAns !== undefined) {
+            b.disabled = true;
+            if (oi === item.answerIndex) b.className = 'w-full text-left px-3 py-2 rounded-xl border border-emerald-400 bg-emerald-50 text-emerald-900 font-semibold text-xs sm:text-sm';
+            else if (oi === savedAns) b.className = 'w-full text-left px-3 py-2 rounded-xl border border-rose-400 bg-rose-50 text-rose-900 text-xs sm:text-sm';
+            else b.className = 'w-full text-left px-3 py-2 rounded-xl border border-slate-200 text-xs sm:text-sm opacity-75';
+          } else {
+            b.className = 'w-full text-left px-3 py-2 rounded-xl border border-slate-200 text-xs sm:text-sm hover:bg-slate-50 transition';
+          }
           b.textContent = opt;
           b.addEventListener('click', () => {
             if (quizAnswers[idx] !== undefined) return;
@@ -782,8 +843,9 @@
             });
             exp.classList.remove('hidden');
             updateQuizScore();
-            if (quizHistory[0] && quizHistory[0].questions === activeQuiz) {
-              quizHistory[0].answers = Object.assign({}, quizAnswers);
+            const qHist = quizHistory.find((q) => q.questions === activeQuiz);
+            if (qHist) {
+              qHist.answers = Object.assign({}, quizAnswers);
               try { localStorage.setItem(QUIZ_HISTORY_KEY, JSON.stringify(quizHistory)); } catch (e) {}
             }
           });
@@ -1132,6 +1194,26 @@ Return ONLY valid JSON array of 20 objects:
       try { localStorage.setItem(RADIO_ARCHIVE_KEY, JSON.stringify(radioArchive)); } catch (e) {}
     }
 
+    let prebuiltRadioPromise = null;
+    async function loadPrebuiltDailyRadio() {
+      if (prebuiltRadioPromise) return prebuiltRadioPromise;
+      prebuiltRadioPromise = (async () => {
+        try {
+          const res = await fetch(`./daily_radio.json?t=${Date.now()}`, { cache: 'no-store' });
+          if (!res.ok) return null;
+          const item = await res.json();
+          if (item && item.dateKey && item.spokenScript) {
+            radioArchive[item.dateKey] = Object.assign({}, radioArchive[item.dateKey] || {}, item, { isPrebuilt: true });
+            saveRadioArchive();
+            renderRadioArchiveSelect(item.dateKey);
+            return item;
+          }
+        } catch (e) {}
+        return null;
+      })();
+      return prebuiltRadioPromise;
+    }
+
     function renderRadioArchiveSelect(selectedKey = '') {
       const keys = Object.keys(radioArchive).sort((a, b) => b.localeCompare(a));
       const row = document.getElementById('radioArchiveRow');
@@ -1146,21 +1228,39 @@ Return ONLY valid JSON array of 20 objects:
       sel.value = target;
       const item = radioArchive[target];
       if (item) {
-        renderRadioOutput(item.headline, item.spokenScript, item.sections, item.sources || [], item.displayDate || target);
+        renderRadioOutput(item.headline, item.spokenScript, item.sections, item.sources || [], item.displayDate || target, item.audioUrl || '');
       }
     }
 
-    function ensureRadioLoaded() {
+    async function ensureRadioLoaded() {
+      await loadPrebuiltDailyRadio();
       const todayKey = new Date().toISOString().slice(0, 10);
+      const yestKey = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
       renderRadioArchiveSelect();
-      if (!radioArchive[todayKey] && !radioAutoAttempted) {
+      if (!radioArchive[todayKey] && !radioArchive[yestKey] && !radioAutoAttempted) {
         radioAutoAttempted = true;
         generateNewsRadio(true);
       }
     }
 
-    function renderRadioOutput(headline, spokenScript, sections, sources = [], dateBanner = '') {
+    function renderRadioOutput(headline, spokenScript, sections, sources = [], dateBanner = '', prebuiltAudioUrl = '') {
       currentRadioScript = spokenScript;
+      const voiceName = document.getElementById('radioVoice')?.value || 'Kore';
+      const audioKey = `${voiceName}::${spokenScript}`;
+      const audio = document.getElementById('radioAudioPlayer');
+      const st = document.getElementById('radioStatusLine');
+      if (prebuiltAudioUrl && cachedAudioForScript !== audioKey) {
+        cachedAudioBlobUrl = prebuiltAudioUrl + (prebuiltAudioUrl.includes('?') ? '&' : '?') + 't=' + Date.now();
+        cachedAudioForScript = audioKey;
+        if (audio && audio.paused) {
+          audio.loop = false;
+          audio.src = cachedAudioBlobUrl;
+          audio.classList.remove('hidden');
+        }
+        if (st && !radioIsPlaying) {
+          st.textContent = 'Daily 6 AM briefing ready — tap Play for instant listening.';
+        }
+      }
       const wc = spokenScript ? spokenScript.trim().split(/\s+/).length : 0;
       const estMin = Math.max(1, Math.round(wc / 135));
       document.getElementById('radioPlayerBox').classList.remove('hidden');
@@ -1764,6 +1864,16 @@ Return ONLY valid JSON:
     async function downloadCurrentRadio() {
       if (!currentRadioScript) {
         showToast('Generate or tap Sample Radio first.');
+        return;
+      }
+      if (cachedAudioBlobUrl && cachedAudioBlobUrl.includes('daily_radio.mp3')) {
+        const a = document.createElement('a');
+        a.href = cachedAudioBlobUrl;
+        a.download = `upsc_daily_radio_${TODAY_STR}.mp3`;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        showToast('Downloading pre-built daily radio MP3!');
         return;
       }
       if (!apiKey.trim()) {
