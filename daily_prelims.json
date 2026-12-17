@@ -1,272 +1,292 @@
 {
-  "dateKey": "2026-12-16",
-  "displayDate": "16 Dec 2026",
-  "rangeLabel": "16 Nov 2026 – 16 Dec 2026",
-  "builtOn": "16 Dec 2026",
+  "dateKey": "2026-12-17",
+  "displayDate": "17 Dec 2026",
+  "rangeLabel": "17 Nov 2026 – 17 Dec 2026",
+  "builtOn": "17 Dec 2026",
   "theme": "Daily 6 AM Mixed GS + Current Affairs",
   "questions": [
     {
-      "date": "16 Dec 2026",
-      "tag": "Polity · Current Affairs",
-      "q": "With reference to the procedure for amending the Constitution of India and the lapsing of parliamentary bills, consider the following statements:\n\n1. A Constitution Amendment Bill introduced in the Lok Sabha lapses upon the dissolution of the Lok Sabha if it has not been passed by it.\n2. A Constitution Amendment Bill passed by the Lok Sabha and pending in the Rajya Sabha does not lapse on the dissolution of the Lok Sabha.\n3. The sequential numbering given to a Constitution Amendment Bill upon its introduction is always identical to the final number of the Constitutional Amendment Act after enactment.\n\nWhich of the statements given above is/are correct?",
+      "date": "17 Dec 2026",
+      "tag": "Economy · Current Affairs",
+      "q": "Consider the following statements regarding Treasury Bills (T-Bills) issued in India: \n1. T-Bills are short-term debt instruments presently issued in three tenors: 91-day, 182-day, and 364-day. \n2. They are zero-coupon securities and are issued at a discount to their face value. \n3. State Governments are constitutionally authorized to issue T-Bills to meet their fiscal deficits. \nWhich of the statements given above are correct?",
       "options": [
-        "1 only",
-        "1 and 2 only",
-        "2 and 3 only",
-        "1, 2 and 3"
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
       ],
       "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Under Article 107 of the Constitution, any Bill pending in the Lok Sabha (whether originating in Lok Sabha or transmitted to it by the Rajya Sabha) lapses on the dissolution of the Lok Sabha. Statement 2 is incorrect: A Bill passed by the Lok Sabha and pending in the Rajya Sabha lapses on the dissolution of the Lok Sabha. Statement 3 is incorrect: Constitution Amendment Bills are numbered sequentially as they are introduced in Parliament. However, not all introduced Bills get passed (some lapse or are withdrawn/rejected). Thus, the number assigned to a Constitutional Amendment Act upon receiving presidential assent is different from its Bill number (e.g., the 128th Constitution Amendment Bill became the 106th Constitution Amendment Act)."
+      "explanation": "Statement 1 is correct: T-Bills are money market instruments issued by the Central Government in three tenors (91-day, 182-day, and 364-day). Statement 2 is correct: T-Bills are zero-coupon securities, meaning they pay no interest; instead, they are issued at a discount and redeemed at face value. Statement 3 is incorrect: State Governments do not issue Treasury Bills; they raise short-term funds through Ways and Means Advances (WMA) and overdraft facilities from the RBI or by issuing State Development Loans (SDLs) for medium-to-long term."
     },
     {
-      "date": "16 Dec 2026",
-      "tag": "Economy · Current Affairs",
-      "q": "Consider the following statements regarding monetary policy operations of the Reserve Bank of India (RBI):\n\nStatement-I: The RBI conducts Variable Rate Repo (VRR) auctions under the Liquidity Adjustment Facility (LAF) to inject liquidity into the banking system.\nStatement-II: Under a repo transaction, commercial banks sell government securities to the RBI with an agreement to repurchase them at a specified future date and rate.\n\nWhich one of the following is correct in respect of the above statements?",
+      "date": "17 Dec 2026",
+      "tag": "International Relations · Current Affairs",
+      "q": "With reference to the 'Horizon Europe' programme, which of the following statements is/are correct? \n1. It is the European Union's key funding programme for research and innovation. \n2. Non-EU countries cannot associate with or participate in this framework under any circumstances. \nSelect the correct answer using the code given below:",
       "options": [
-        "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
-        "Both Statement-I and Statement-II are correct but Statement-II is NOT the correct explanation for Statement-I",
-        "Statement-I is correct but Statement-II is incorrect",
-        "Statement-I is incorrect but Statement-II is correct"
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
       ],
       "answerIndex": 0,
-      "explanation": "Both Statement-I and Statement-II are correct, and Statement-II correctly explains Statement-I. Under the LAF framework, a Repo (Repurchase Option) operation involves banks transferring approved government securities to the RBI in exchange for cash liquidity, agreeing to buy them back at a predetermined future date and rate. Because banks receive funds from the RBI in exchange for securities, conducting a Repo (or Variable Rate Repo) auction directly injects short-term liquidity into the banking system."
-    },
-    {
-      "date": "16 Dec 2026",
-      "tag": "Economy · Current Affairs",
-      "q": "With reference to Treasury Bills (T-Bills) in India, consider the following statements:\n\n1. Treasury Bills are short-term money market instruments issued by the Government of India as zero-coupon bonds.\n2. State Governments in India are legally eligible to issue Treasury Bills to manage their short-term fiscal deficits.\n3. Treasury Bills are currently issued in three standard tenors: 91-day, 182-day, and 364-day.\n\nWhich of the statements given above are correct?",
-      "options": [
-        "1 and 2 only",
-        "2 and 3 only",
-        "1 and 3 only",
-        "1, 2 and 3"
-      ],
-      "answerIndex": 2,
-      "explanation": "Statements 1 and 3 are correct: T-Bills are money market debt instruments issued by the Central Government at a discount to face value and redeemed at par (zero-coupon). They are issued in tenors of 91 days, 182 days, and 364 days. Statement 2 is incorrect: State Governments DO NOT issue Treasury Bills. State Governments raise short-term finance through Ways and Means Advances (WMA) from the RBI and issue State Development Loans (SDLs) for market borrowings."
-    },
-    {
-      "date": "16 Dec 2026",
-      "tag": "History & Culture · Current Affairs",
-      "q": "With reference to South Indian temple architecture and cultural heritage, consider the following statements regarding the Parthasarathy Temple at Triplicane (Chennai):\n\n1. It is dedicated to Lord Vishnu and incorporates architectural contributions from the Pallava, Chola, and Vijayanagara dynasties.\n2. The temple is unique among Divya Desams for worshipping Lord Krishna with a mustache, depicting his role as the charioteer in the Mahabharata war.\n\nWhich of the statements given above is/are correct?",
-      "options": [
-        "1 only",
-        "2 only",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
-      ],
-      "answerIndex": 2,
-      "explanation": "Both statements are correct. The Parthasarathy Temple in Triplicane is an 8th-century Hindu Vaishnavite temple originally built by the Pallavas (King Narasimhavarman I) and later expanded by the Chola and Vijayanagara kings. It is one of the 108 Divya Desams. Uniquely, the main deity (Parthasarathy, meaning 'charioteer of Arjuna') is depicted with a mustache and holding a conch (Panchajanya) without his weapon, the Sudarshana Chakra, keeping with his vow not to wield arms during the Kurukshetra war."
+      "explanation": "Statement 1 is correct: Horizon Europe is the EU's flagship research and innovation framework programme with a massive budget aimed at driving scientific breakthroughs and technological development. Statement 2 is incorrect: Non-EU countries (such as associated countries) can join and participate in Horizon Europe by paying financial contributions and meeting specific integration standards, expanding scientific collaboration beyond EU borders."
     },
     {
       "date": "Static / PYQ",
-      "tag": "Geography · Static",
-      "q": "With reference to coal deposits and coal mining hazards in India, consider the following statements:\n\n1. The Raniganj Coalfield located in the Damodar River valley was the first location in India where commercial coal mining was initiated.\n2. Gondwana coal formations account for over 95% of India's total coal reserves and are predominantly of high-grade anthracite quality with negligible ash content.\n\nWhich of the statements given above is/are correct?",
+      "tag": "Polity · Static PYQ",
+      "q": "Consider the following constitutional bodies in India: \n1. The Election Commission of India \n2. The Finance Commission \n3. The National Commission for Scheduled Tribes \n4. The Goods and Services Tax Council \nHow many of the above are established directly by the Articles of the Constitution of India?",
       "options": [
-        "1 only",
-        "2 only",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
+        "A. Only one",
+        "B. Only two",
+        "C. Only three",
+        "D. All four"
       ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Commercial coal mining in India began in 1774 at the Raniganj Coalfield in the Damodar Valley (West Bengal). Statement 2 is incorrect: While Gondwana coal accounts for about 98% of India's coal reserves, it is primarily of Bituminous and Sub-Bituminous quality with relatively high ash content (often 25-45%). Anthracite coal (the highest quality with high carbon and low ash) forms less than 1% of Indian reserves and is found mostly in Jammu & Kashmir."
-    },
-    {
-      "date": "15 Dec 2026",
-      "tag": "Economy · Static",
-      "q": "Consider the following statements regarding the Sovereign Gold Bond (SGB) Scheme:\n\n1. SGBs are issued by the Reserve Bank of India on behalf of the Government of India.\n2. The maximum limit of subscription for individuals per fiscal year is 4 kg of gold.\n3. Premature redemption of the bond is permitted after 5 years from the date of issue on the interest payment dates.\n\nHow many of the above statements are correct?",
-      "options": [
-        "Only one",
-        "Only two",
-        "All three",
-        "None"
-      ],
-      "answerIndex": 2,
-      "explanation": "All three statements are correct. Statement 1: SGBs are government securities denominated in grams of gold and issued by the RBI on behalf of the Government of India. Statement 2: The maximum permissible subscription limit per fiscal year is 4 kg for individuals, 4 kg for Hindu Undivided Families (HUF), and 20 kg for trusts and similar entities. Statement 3: Though the tenor of the bond is 8 years, early encashment/redemption of the bond is allowed after the 5th year from the date of issue on the days on which interest is payable."
-    },
-    {
-      "date": "16 Dec 2026",
-      "tag": "Science & Technology · Current Affairs",
-      "q": "Consider the following statements regarding digital biometric verification and accessibility standard regulations in India:\n\n1. Under the Rights of Persons with Disabilities Act, 2016, public and private service providers offering digital financial or identity authentication are mandated to provide accessible features and alternative non-biometric/offline modes for persons with visual or motor disabilities.\n2. The Unique Identification Authority of India (UIDAI) is a statutory authority established under the provisions of the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016.\n\nWhich of the statements given above is/are correct?",
-      "options": [
-        "1 only",
-        "2 only",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
-      ],
-      "answerIndex": 2,
-      "explanation": "Both statements are correct. Under the Rights of Persons with Disabilities (RPwD) Act, 2016, digital interfaces, biometric tools, and e-KYC processes must ensure reasonable accommodation and accessibility (e.g., screen-reader compliance, assistance features, alternative verification) so that persons with disabilities (such as visual impairment) are not excluded from essential digital services or compelled to undergo physical hardship. Statement 2 is also correct: UIDAI was converted into a statutory body under Section 11 of the Aadhaar Act, 2016."
-    },
-    {
-      "date": "15 Dec 2026",
-      "tag": "Polity · Current Affairs",
-      "q": "Consider the following statements regarding State Government Securities and constitutional provisions on borrowing:\n\n1. State Development Loans (SDLs) are dated securities issued by State Governments through auctions conducted by the Reserve Bank of India.\n2. Under Article 293(3) of the Constitution of India, a State cannot raise any loan without the consent of the Government of India if there is still outstanding any part of a loan made to the State by the Government of India.\n3. State Government Securities are eligible securities for pledge by commercial banks to meet Statutory Liquidity Ratio (SLR) requirements.\n\nHow many of the above statements are correct?",
-      "options": [
-        "Only one",
-        "Only two",
-        "All three",
-        "None"
-      ],
-      "answerIndex": 2,
-      "explanation": "All three statements are correct. Statement 1: State Development Loans (SDLs) are market borrowings raised by State Governments via debt securities auctioned by the RBI. Statement 2: Article 293(3) explicitly mandates that a State may not, without the consent of the Government of India, raise any loan if there is still outstanding any part of a loan which has been granted to the State by the Government of India or in respect of which a guarantee has been given by it. Statement 3: Securities issued by State Governments are classified as approved securities for SLR purposes and LAF repo eligibility."
-    },
-    {
-      "date": "16 Dec 2026",
-      "tag": "Environment & Ecology · Current Affairs",
-      "q": "With reference to paddy cultivation techniques and agricultural research in India, consider the following statements:\n\n1. The All India Coordinated Rice Improvement Project (AICRIP) was established under the aegis of ICAR to coordinate multi-location testing of rice varieties and crop management technologies across diverse agro-climatic zones.\n2. The System of Rice Intensification (SRI) requires continuous, deep flooding of rice fields throughout the vegetative growth period to maximize yield.\n\nWhich of the statements given above is/are correct?",
-      "options": [
-        "1 only",
-        "2 only",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: AICRIP (initiated by ICAR in 1965) coordinates nationwide multi-location trials for rice research, technology dissemination, and stress-tolerant crop management across different ecological regions. Statement 2 is incorrect: SRI is a water-saving methodology where fields are kept moist but NOT continuously flooded. It utilizes alternate wetting and drying (AWD) to reduce water usage by 30–50% and reduce methane emissions from soil."
-    },
-    {
-      "date": "27 Nov 2026",
-      "tag": "Geography · Current Affairs",
-      "q": "With reference to Geographical Indication (GI) tagged agricultural products from Andhra Pradesh, consider the following pairs:\n\n1. Guntur Sannam — Chilli\n2. Banaganapalle — Mango\n3. Araku Valley — Arabica Coffee\n\nHow many of the above pairs are correctly matched?",
-      "options": [
-        "Only one pair",
-        "Only two pairs",
-        "All three pairs",
-        "None of the pairs"
-      ],
-      "answerIndex": 2,
-      "explanation": "All three pairs are correctly matched. Guntur Sannam Chilli (GI tag registered under Class 30/agricultural), Banaganapalle Mango (famous mango variety of Andhra Pradesh registered under GI), and Araku Valley Arabica Coffee (grown in the Eastern Ghats region of Visakhapatnam/Alluri Sitharama Raju district, registered GI) are all recognized GI agricultural commodities originating from Andhra Pradesh."
-    },
-    {
-      "date": "16 Dec 2026",
-      "tag": "Polity · Static",
-      "q": "Consider the following statements regarding the Bharatiya Nyaya Sanhita (BNS), 2023, and constitutional protection:\n\nStatement-I: Section 63 of the Bharatiya Nyaya Sanhita defines the offense of rape specifically as acts committed by a man against a woman.\nStatement-II: Article 15(3) of the Constitution of India allows the State to make special provisions for women and children as an exception to the general prohibition of discrimination on grounds only of sex.\n\nWhich one of the following is correct in respect of the above statements?",
-      "options": [
-        "Both Statement-I and Statement-II are correct and Statement-II provides the constitutional backing for gender-specific protective criminal legislation",
-        "Both Statement-I and Statement-II are correct but Statement-II is NOT related to Statement-I",
-        "Statement-I is correct but Statement-II is incorrect",
-        "Statement-I is incorrect but Statement-II is correct"
-      ],
-      "answerIndex": 0,
-      "explanation": "Both statements are correct and Statement-II provides the constitutional backing. Section 63 of BNS retains gender-specific language regarding the perpetrator (a man) and victim (a woman) for rape. The constitutionality of gender-specific laws favoring or protecting women has historically been upheld under Article 15(3), which expressly allows the State to make special legislative provisions for women and children."
-    },
-    {
-      "date": "16 Dec 2026",
-      "tag": "Economy · Current Affairs",
-      "q": "With reference to the Business Correspondent (BC) framework regulated by the Reserve Bank of India, consider the following statements:\n\n1. Business Correspondents are retail agents engaged by banks to provide banking services in unbanked and remote locations.\n2. Non-Banking Financial Companies (NBFCs) accepting public deposits are permitted by the RBI to act as Business Correspondents for commercial banks.\n3. Business Correspondents are authorized to collect small value deposits, disburse microcredit, and facilitate remittance services.\n\nWhich of the statements given above are correct?",
-      "options": [
-        "1 and 2 only",
-        "1 and 3 only",
-        "2 and 3 only",
-        "1, 2 and 3"
-      ],
-      "answerIndex": 1,
-      "explanation": "Statements 1 and 3 are correct: BCs extend basic banking services (deposits, micro-credit disbursement, interest collection, remittances) on behalf of banks. Statement 2 is incorrect: Under RBI guidelines, NBFCs that accept public deposits (NBFCs-D) are explicitly NOT eligible to be appointed as Business Correspondents for banks, to prevent conflict of interest and commingling of public funds. Only Non-Deposit taking NBFCs (NBFCs-ND) and specified entities can act as BCs."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Polity · Static",
-      "q": "With reference to the State Finance Commission in India, consider the following statements:\n\n1. The Governor of a State is constitutionally required under Article 243-I to constitute a State Finance Commission every five years to review the financial position of Panchayats and Municipalities.\n2. The recommendations made by the State Finance Commission regarding the distribution of net proceeds of taxes are legally binding on the State Government.\n\nWhich of the statements given above is/are correct?",
-      "options": [
-        "1 only",
-        "2 only",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Article 243-I (and 243-Y) mandates the Governor of a State to constitute a Finance Commission every five years to review the financial position of local bodies. Statement 2 is incorrect: The recommendations of the State Finance Commission are advisory in nature. The Governor lays the recommendations along with an Explanatory Memorandum on action taken before the State Legislature, but the government is not legally bound to accept every recommendation."
-    },
-    {
-      "date": "16 Dec 2026",
-      "tag": "Science & Technology · Static",
-      "q": "In the context of groundwater hydrology and hydrogeological measurement tools, consider the following statements:\n\n1. A Piezometer is a non-pumped monitoring device designed to measure the static hydrostatic pressure head of groundwater at a specific point in an aquifer.\n2. Unconfined aquifers situated near the land surface are structurally less susceptible to surface chemical contamination than deep confined aquifers capped by impermeable aquitards.\n\nWhich of the statements given above is/are correct?",
-      "options": [
-        "1 only",
-        "2 only",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: A piezometer measures hydraulic head / pore water pressure at a localized depth within an aquifer. Statement 2 is incorrect: Unconfined (water-table) aquifers are directly exposed to the surface and rainwater recharge, making them highly vulnerable to surface contaminants (nitrates, pesticides, effluents). Confined aquifers are protected by overlying impermeable clay/rock layers (aquitards/aquicludes), making them much less susceptible to direct surface contamination."
-    },
-    {
-      "date": "16 Dec 2026",
-      "tag": "International Relations · Static",
-      "q": "With reference to international trade frameworks and World Trade Organization (WTO) principles, consider the following statements:\n\n1. The Generalized System of Preferences (GSP) is a non-reciprocal preferential tariff system extended by developed nations to designated developing countries.\n2. Bilateral Free Trade Agreements (FTAs) that eliminate tariffs between member countries are permitted as an exception to the Most-Favoured-Nation (MFN) principle under Article XXIV of the General Agreement on Tariffs and Trade (GATT).\n\nWhich of the statements given above is/are correct?",
-      "options": [
-        "1 only",
-        "2 only",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
-      ],
-      "answerIndex": 2,
-      "explanation": "Both statements are correct. Statement 1: GSP is a non-reciprocal tariff preference granted by developed countries to developing countries (exempting them from standard MFN tariffs without requiring reciprocal tariff cuts). Statement 2: Under Article XXIV of GATT 1994, WTO members are allowed to enter into FTAs or Customs Unions as an exception to the MFN clause (Article I), provided duty reductions cover substantially all trade between participating territories."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "History & Culture · Static",
-      "q": "Which of the following historical ports were located on the Coromandel (Eastern) Coast of India during ancient and medieval times?\n\n1. Arikamedu\n2. Kaveripattinam (Poompuhar)\n3. Muziris\n4. Motupalli\n\nSelect the correct answer using the code given below:",
-      "options": [
-        "1, 2 and 4 only",
-        "1 and 2 only",
-        "3 and 4 only",
-        "1, 2, 3 and 4"
-      ],
-      "answerIndex": 0,
-      "explanation": "Arikamedu (Puducherry), Kaveripattinam/Poompuhar (Tamil Nadu), and Motupalli (Andhra Pradesh, visited by Marco Polo during the Kakatiya era) were all prominent ancient/medieval ports on the Coromandel (East) Coast of India. Muziris (Pattanam) was a famous ancient Sangam-era port on the Malabar (West) Coast of Kerala, known for Greco-Roman spice trade."
-    },
-    {
-      "date": "16 Dec 2026",
-      "tag": "Science & Technology · Static",
-      "q": "Which of the following best describes the principle of 'Zero Trust Architecture' (ZTA) in information security?",
-      "options": [
-        "A network security model that automatically trusts all devices and users operating inside the organization's perimeter firewall.",
-        "A cybersecurity framework based on 'never trust, always verify', requiring continuous authentication and strict access authorization for every access request regardless of origin.",
-        "A public key cryptography standard that eliminates the requirement for digital signatures in peer-to-peer data transfers.",
-        "A network protocol that relies entirely on open-source hardware to prevent supply chain malware."
-      ],
-      "answerIndex": 1,
-      "explanation": "Zero Trust Architecture (ZTA) is an enterprise cybersecurity framework rooted in the principle of 'never trust, always verify'. Unlike traditional perimeter security (which trusted internal network traffic), ZTA assumes that threats exist both outside and inside the network, thus requiring explicit verification, least-privilege access controls, and continuous authentication for every user, device, and application session."
-    },
-    {
-      "date": "16 Dec 2026",
-      "tag": "Polity · Static",
-      "q": "Consider the following statements regarding the Census of India:\n\n1. The subject of 'Census' is enumerated under the Union List (List I) of the Seventh Schedule of the Constitution of India.\n2. Under the Census Act, 1948, individual information and schedules collected during the census operation are public documents accessible under the Right to Information Act, 2005.\n\nWhich of the statements given above is/are correct?",
-      "options": [
-        "1 only",
-        "2 only",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Entry 69 of the Union List (List I) in the Seventh Schedule deals with 'Census'. Statement 2 is incorrect: Section 15 of the Census Act, 1948 provides strict confidentiality to individual census records. Individual answers collected by census officers are confidential, cannot be disclosed to the public or introduced as evidence in court, and are exempt from disclosure under RTI."
+      "answerIndex": 3,
+      "explanation": "All four are constitutional bodies: 1. Election Commission of India (Article 324); 2. Finance Commission (Article 280); 3. National Commission for Scheduled Tribes (Article 338A, inserted via the 89th Constitutional Amendment Act); 4. Goods and Services Tax Council (Article 279A, inserted via the 101st Constitutional Amendment Act). Thus, all four are directly established by the Constitution."
     },
     {
       "date": "Static / PYQ",
       "tag": "Environment & Ecology · Static",
-      "q": "With reference to the Montreux Record under the Ramsar Convention, consider the following statements:\n\n1. It is a register of wetland sites on the List of Wetlands of International Importance where changes in ecological character have occurred, are occurring, or are likely to occur.\n2. Keoladeo National Park and Loktak Lake are currently the Indian sites included in the Montreux Record.\n\nWhich of the statements given above is/are correct?",
+      "q": "Consider the following statements regarding the 'Montreux Record': \n1. It is maintained under the aegis of the Ramsar Convention on Wetlands. \n2. It contains a register of wetland sites on the territories of Contracting Parties where changes in ecological character have occurred, are occurring, or are likely to occur. \n3. Keoladeo National Park (Rajasthan) and Loktak Lake (Manipur) are currently listed in the Montreux Record. \nWhich of the statements given above are correct?",
       "options": [
-        "1 only",
-        "2 only",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
       ],
-      "answerIndex": 2,
-      "explanation": "Both statements are correct. The Montreux Record is a principal instrument under the Ramsar Convention highlighting wetlands facing severe ecological degradation due to technological developments, pollution, or human interference. Currently, two Indian sites are on the Montreux Record: Keoladeo National Park (Rajasthan) and Loktak Lake (Manipur). Chilika Lake (Odisha) was placed on the record in 1993 but was successfully removed in 2002 after effective restoration efforts."
+      "answerIndex": 3,
+      "explanation": "All statements are correct. The Montreux Record is a register of wetland sites on the List of Wetlands of International Importance where changes in ecological character have occurred, are occurring, or are likely to occur as a result of technological developments, pollution, or human interference. It is maintained as part of the Ramsar Convention. In India, Keoladeo National Park and Loktak Lake are included in the Montreux Record (Chilika Lake was once included but later removed)."
     },
     {
       "date": "16 Dec 2026",
-      "tag": "Economy · Static",
-      "q": "Consider the following pairs of Indian Money Market instruments:\n\n1. Call Money — Interbank uncollateralized overnight borrowing and lending\n2. Commercial Paper — Unsecured short-term promissory note issued by creditworthy corporate entities\n3. Certificate of Deposit — Negotiable money market instrument issued by commercial banks against funds deposited\n\nHow many of the above pairs are correctly matched?",
+      "tag": "Economy · Current Affairs",
+      "q": "In the context of monetary policy operations by the Reserve Bank of India, what is the primary objective of conducting a 'Variable Rate Repo (VRR)' auction? \n1. To absorb or inject liquidity of varying tenors dynamically based on evolving market conditions. \n2. To determine market-based interest rates rather than relying solely on a fixed repo rate for liquidity management. \nSelect the correct answer using the code given below:",
       "options": [
-        "Only one pair",
-        "Only two pairs",
-        "All three pairs",
-        "None of the pairs"
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
       ],
       "answerIndex": 2,
-      "explanation": "All three pairs are correctly matched. Call Money is an uncollateralized money market instrument used by commercial banks for overnight borrowing/lending to manage cash reserves. Commercial Paper (CP) is an unsecured money market debt instrument issued by highly rated corporations to raise short-term capital. Certificate of Deposit (CD) is a negotiable, dematerialized money market instrument issued by Scheduled Commercial Banks against funds deposited for a specified maturity period."
+      "explanation": "Both statements are correct. Variable Rate Repo (VRR) auctions are tools used by the RBI under the Liquidity Adjustment Facility (LAF) to fine-tune system liquidity (either injection or absorption) across different tenors (such as 14-day or custom periods). Unlike the fixed-rate repo where the rate is pre-determined by the central bank, VRR auctions allow banks to bid at different rates, enabling the RBI to discover market-determined interest rates and manage liquidity more effectively."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Geography · Static PYQ",
+      "q": "Consider the following statements regarding Jet Streams: \n1. Jet streams are fast-flowing, narrow air currents found in the upper atmosphere of some planets, including Earth. \n2. The main geostrophic jet streams on Earth are polar-front and subtropical jet streams. \n3. All jet streams flow exclusively from east to west due to the Earth's rotation. \nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statements 1 and 2 are correct: Jet streams are fast narrow meandering air currents in the tropopause/stratosphere driven by temperature differentials and the Coriolis force, primarily categorized into polar-front and subtropical jets. Statement 3 is incorrect: Jet streams generally flow from west to east (due to the rotation of the Earth and the global pressure gradient), though local loops and meanders can temporarily alter direction."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Science & Tech · Static PYQ",
+      "q": "With reference to 'CRISPR-Cas9' technology, which is often seen in the news, consider the following statements: \n1. It can be used in vivo as well as ex vivo for gene editing. \n2. The Cas9 enzyme acts as molecular scissors to cut DNA at targeted sequences guided by an RNA molecule. \n3. It is a naturally occurring defense mechanism found in bacteria against viral infections. \nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 3,
+      "explanation": "All three statements are correct. CRISPR-Cas9 is an adaptive immune system found in bacteria and archaea that combats bacteriophages. Scientists adapted this system: guide RNA directs the Cas9 endonuclease (molecular scissors) to specific DNA sequences to make precise cuts, enabling gene editing. It can be deployed both inside the living organism (in vivo) and on cells treated outside and reintroduced (ex vivo)."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "History & Culture · Static PYQ",
+      "q": "Consider the following pairs of ancient Indian texts and their primary subject matter: \n1. *Natyashastra* : Performing arts, dramaturgy, and musicology \n2. *Arthashastra* : Statecraft, economic policy, and military strategy \n3. *Ashtadhyayi* : Comprehensive Sanskrit grammar \nHow many of the above pairs are correctly matched?",
+      "options": [
+        "A. Only one pair",
+        "B. Only two pairs",
+        "C. All three pairs",
+        "D. None of the pairs"
+      ],
+      "answerIndex": 2,
+      "explanation": "All three pairs are correctly matched. 1. *Natyashastra* attributed to sage Bharata Muni is the foundational treatise on Indian performing arts, theater, and dance. 2. *Arthashastra* attributed to Kautilya (Chanakya) deals extensively with political administration, statecraft, and economics. 3. *Ashtadhyayi* authored by Panini is a pioneering and exhaustive treatise on Sanskrit grammar and linguistics."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Polity · Static PYQ",
+      "q": "Which of the following writs can be issued against both public authorities as well as private individuals or bodies? \n1. Habeas Corpus \n2. Mandamus \n3. Quo-Warranto \nSelect the correct answer using the code given below:",
+      "options": [
+        "A. 1 only",
+        "B. 1 and 2 only",
+        "C. 2 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Habeas Corpus (meaning 'to have the body of') can be issued against both public authorities and private individuals/bodies if someone is illegally detained. Mandamus (command) is issued against a public official, public corporation, tribunal, or government to perform a public duty, and generally does not lie against a private individual. Quo-Warranto is issued to restrain a person from holding a public office to which they are not entitled."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Economy · Static PYQ",
+      "q": "Consider the following items that constitute the Capital Account of India's Balance of Payments: \n1. Foreign Direct Investment (FDI) inflows \n2. External Commercial Borrowings (ECBs) \n3. Banking capital, including Non-Resident Indian (NRI) deposits \n4. Trade balance in software services \nHow many of the above items are included in the Capital Account?",
+      "options": [
+        "A. Only one",
+        "B. Only two",
+        "C. Only three",
+        "D. All four"
+      ],
+      "answerIndex": 2,
+      "explanation": "Items 1, 2, and 3 are components of the Capital Account of the Balance of Payments as they involve changes in foreign assets and liabilities. Item 4 (Trade balance in software services) is a component of the Current Account under 'invisible trade / services', not the Capital Account."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Environment & Ecology · Static PYQ",
+      "q": "With reference to 'Biological Oxygen Demand (BOD)', which of the following statements is/are correct? \n1. It is a measure of the amount of dissolved oxygen required by aerobic microorganisms to break down organic material present in a given water sample. \n2. A higher BOD value indicates cleaner water with low organic pollution. \nSelect the correct answer using the code given below:",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: BOD measures the quantity of oxygen consumed by bacteria and other microorganisms while decomposing organic matter under aerobic conditions at a specified temperature. Statement 2 is incorrect: A higher BOD value means greater organic pollution in the water body because more oxygen is consumed by microbes to break down the wastes, leaving less dissolved oxygen for aquatic life."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Geography · Static PYQ",
+      "q": "Consider the following statements regarding the 'Indian Ocean Dipole (IOD)': \n1. IOD is defined by the temperature difference between the western Indian Ocean and the eastern Indian Ocean. \n2. A positive IOD phase is typically associated with enhanced rainfall and favorable monsoon conditions over the Indian subcontinent. \nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct. The Indian Ocean Dipole (IOD) is an ocean-atmosphere interaction characterized by sea surface temperature anomalies across the equatorial Indian Ocean. A positive IOD involves warmer-than-normal water in the western Indian Ocean (near East Africa) and cooler-than-normal water in the eastern Indian Ocean (near Indonesia), which generally strengthens the summer monsoon currents and rainfall over India, offsetting adverse El Niño impacts."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Science & Tech · Static PYQ",
+      "q": "Which of the following phenomena is/are explained by the 'Total Internal Reflection' of light? \n1. Mirage formation in deserts \n2. Sparkling of diamonds \n3. Transmission of data through optical fibers \nSelect the correct answer using the code given below:",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 3,
+      "explanation": "All three phenomena are based on Total Internal Reflection (TIR). 1. Mirage occurs due to refraction and subsequent total internal reflection of light rays passing through layers of air with varying refractive indices heated differentially. 2. Diamonds sparkle because light entering a cut diamond undergoes multiple total internal reflections due to its high refractive index and critical angle. 3. Optical fibers transmit light pulses over long distances via continuous total internal reflection along the core-cladding boundary."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "History & Culture · Static PYQ",
+      "q": "Consider the following historical travelers and the ruling dynasties or rulers during whose reign they visited India: \n1. Megasthenes : Chandragupta Maurya \n2. Faxian (Fa-Hien) : Chandragupta II (Vikramaditya) \n3. Hiuen Tsang (Xuanzang) : Harshavardhana \nHow many of the above pairs are correctly matched?",
+      "options": [
+        "A. Only one pair",
+        "B. Only two pairs",
+        "C. All three pairs",
+        "D. None of the pairs"
+      ],
+      "answerIndex": 2,
+      "explanation": "All three pairs are correctly matched. 1. Megasthenes was a Greek ambassador sent by Seleucus I Nicator to the court of Chandragupta Maurya. 2. Faxian was a Chinese Buddhist pilgrim who visited India during the reign of the Gupta emperor Chandragupta II. 3. Hiuen Tsang traveled to India during the reign of King Harshavardhana to study Buddhist scriptures and visit sacred sites."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Polity · Static PYQ",
+      "q": "Which of the following matters require a 'Special Majority' under Article 368 of the Constitution of India? \n1. Amendment of the Fundamental Rights \n2. Creation or abolition of a Legislative Council in a State \n3. Impeachment of the President of India \nSelect the correct answer using the code given below:",
+      "options": [
+        "A. 1 and 3 only",
+        "B. 1 only",
+        "C. 2 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: Amendments to Part III (Fundamental Rights) require a special majority under Article 368 (majority of total membership and 2/3rd members present and voting). Statement 2 is incorrect: Creation or abolition of a State Legislative Council requires only a simple majority of Parliament under Article 169, following a resolution passed by the state assembly by a special majority. Statement 3 is correct: Impeachment of the President (Article 61) requires a special majority of 2/3rd of the total membership of each House of Parliament."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Economy · Static PYQ",
+      "q": "In the context of Indian economy, 'Core Inflation' differs from 'Headline Inflation' because Core Inflation excludes: \n1. Food items whose prices are volatile \n2. Fuel and energy products subject to global price shocks \nSelect the correct answer using the code given below:",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct. Headline inflation measures total inflation within an economy, including commodities such as food and energy whose prices tend to fluctuate wildly. Core inflation strips out these volatile components (specifically food and fuel items) to reveal the underlying long-term trend in price levels driven by aggregate demand."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Environment & Ecology · Static PYQ",
+      "q": "Consider the following statements regarding the 'UN Convention to Combat Desertification (UNCCD)': \n1. It is the only legally binding international agreement linking environment and development to sustainable land management. \n2. India is a signatory and party to the UNCCD. \nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct. Established in 1994, the UNCCD is the sole legally binding international framework set up to address desertification, land degradation, and drought (LDN). India is a prominent signatory and party to the Convention, actively participating in global initiatives to restore degraded lands."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Science & Tech · Static PYQ",
+      "q": "Which of the following statements best describes the term 'Quantum Supremacy'? \n1. The milestone where a programmable quantum computer solves a problem that classical computers are practically incapable of solving within a reasonable timeframe. \n2. The ability of a quantum processor to completely replace silicon-based microchips in all everyday consumer electronics. \nSelect the correct answer using the code given below:",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: Quantum supremacy is the theoretical and experimental demonstration that a quantum computing device can solve a specific mathematical or computational problem that would take even the world's most powerful supercomputers thousands or millions of years to compute. Statement 2 is incorrect: Quantum computers are designed for specialized, highly complex computational tasks and are not intended to replace standard microchips in routine consumer electronics."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Geography · Static PYQ",
+      "q": "Consider the following pairs of mountain ranges and their geographical locations: \n1. Great Dividing Range : Australia \n2. Drakensberg : South Africa \n3. Andes Mountain Range : North America \nHow many of the above pairs are correctly matched?",
+      "options": [
+        "A. Only one pair",
+        "B. Only two pairs",
+        "C. All three pairs",
+        "D. None of the pairs"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pairs 1 and 2 are correctly matched: The Great Dividing Range is Australia's most substantial mountain range, and the Drakensberg is the highest mountain range in Southern Africa. Pair 3 is incorrectly matched: The Andes Mountain Range is located along the western coast of South America, not North America (which is home to the Rocky Mountains)."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "History & Culture · Static PYQ",
+      "q": "Consider the following statements regarding the 'Indus Valley Civilization (IVC)': \n1. Town planning featured a grid system with streets intersecting at right angles and an advanced underground drainage system. \n2. The inhabitants of the IVC were acquainted with the use of iron weapons and agricultural tools. \n3. Evidence of foreign trade includes the discovery of Harappan seals in Mesopotamian cities. \nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 3 only",
+        "B. 2 and 3 only",
+        "C. 1 and 2 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statements 1 and 3 are correct: IVC cities like Mohenjo-daro and Harappa are renowned for sophisticated grid-based town planning, covered drainage systems, and extensive maritime/land trade links evidenced by Harappan artifact finds in Mesopotamia. Statement 2 is incorrect: The Indus Valley Civilization was a Bronze Age civilization; iron was unknown to the Harappans and was introduced much later during the Vedic/Later Vedic period (Iron Age)."
     }
   ],
   "sources": [
+    {
+      "title": "RBI (17 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210"
+    },
+    {
+      "title": "RBI (17 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64209"
+    },
+    {
+      "title": "RBI (17 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64208"
+    },
+    {
+      "title": "RBI (17 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64207"
+    },
+    {
+      "title": "RBI (16 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206"
+    },
     {
       "title": "RBI (16 Dec 2026)",
       "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64205"
@@ -277,10 +297,6 @@
     },
     {
       "title": "RBI (16 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64203"
-    },
-    {
-      "title": "RBI (16 Dec 2026)",
       "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202"
     },
     {
@@ -288,44 +304,28 @@
       "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201"
     },
     {
-      "title": "RBI (16 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200"
+      "title": "The Hindu (17 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/andhra-pradesh/asha-workers-on-10000-a-month-seek-higher-pay-in-andhra-pradesh/article71823665.ece"
     },
     {
-      "title": "RBI (15 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199"
+      "title": "The Hindu (17 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/cities/chennai/panellists-stress-need-for-practical-hands-on-contextual-learning-with-a-futuristic-approach/article71822926.ece"
     },
     {
-      "title": "RBI (15 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64198"
+      "title": "The Hindu (17 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece"
     },
     {
-      "title": "RBI (15 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64197"
+      "title": "The Hindu (17 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/uttar-pradesh/2027-uttar-pradesh-assembly-polls-bsp-releases-second-list-of-25-candidates/article71825726.ece"
     },
     {
-      "title": "RBI (15 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64196"
+      "title": "The Hindu (17 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/telangana/draft-policy-on-ssc-intermediate-merger-released-suggestions-to-be-accepted-till-dec-31/article71824033.ece"
     },
     {
-      "title": "The Hindu (16 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/cities/bangalore/bengaluru-north-police-commissioner-convenes-meeting-with-rwas/article71803732.ece"
-    },
-    {
-      "title": "The Hindu (16 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/cities/bangalore/women-in-cloud-veeam-software-launch-initiative-to-train-one-lakh-women-in-ai-cybersecurity/article71800966.ece"
-    },
-    {
-      "title": "The Hindu (16 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/kerala/excise-department-steps-up-raids-across-keralams-kollam-ahead-of-christmas-and-new-year/article71822392.ece"
-    },
-    {
-      "title": "The Hindu (16 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-shot-dead-in-chandigarh/article71822445.ece"
-    },
-    {
-      "title": "The Hindu (16 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/karnataka/kumaraswamy-critiques-ksheera-sambhrama-wonders-if-hassan-was-chosen-to-recognise-contributions-of-deve-gowda-revanna/article71822050.ece"
+      "title": "The Hindu (17 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/uttar-pradesh/nishad-party-chief-sanjay-nishad-supporters-stage-protest-in-lucknow/article71825805.ece"
     }
   ]
 }
