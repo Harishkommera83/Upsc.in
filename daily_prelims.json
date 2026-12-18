@@ -1,27 +1,27 @@
 {
-  "dateKey": "2026-12-17",
-  "displayDate": "17 Dec 2026",
-  "rangeLabel": "17 Nov 2026 – 17 Dec 2026",
-  "builtOn": "17 Dec 2026",
+  "dateKey": "2026-12-18",
+  "displayDate": "18 Dec 2026",
+  "rangeLabel": "18 Nov 2026 – 18 Dec 2026",
+  "builtOn": "18 Dec 2026",
   "theme": "Daily 6 AM Mixed GS + Current Affairs",
   "questions": [
     {
-      "date": "17 Dec 2026",
+      "date": "18 Dec 2026",
       "tag": "Economy · Current Affairs",
-      "q": "Consider the following statements regarding Treasury Bills (T-Bills) issued in India: \n1. T-Bills are short-term debt instruments presently issued in three tenors: 91-day, 182-day, and 364-day. \n2. They are zero-coupon securities and are issued at a discount to their face value. \n3. State Governments are constitutionally authorized to issue T-Bills to meet their fiscal deficits. \nWhich of the statements given above are correct?",
+      "q": "Consider the following statements regarding the Liquidity Adjustment Facility (LAF) and money market operations in India:\n1. Variable Rate Repo (VRR) auctions are deployed by the Reserve Bank of India to manage systemic liquidity and absorb or inject durable liquidity over longer tenors compared to overnight repo.\n2. Triparty Repo (TREP) is a type of repo contract where a third entity, acting as a triparty agent, handles administrative and collateral management duties for the transaction.\nWhich of the statements given above is/are correct?",
       "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
       ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: T-Bills are money market instruments issued by the Central Government in three tenors (91-day, 182-day, and 364-day). Statement 2 is correct: T-Bills are zero-coupon securities, meaning they pay no interest; instead, they are issued at a discount and redeemed at face value. Statement 3 is incorrect: State Governments do not issue Treasury Bills; they raise short-term funds through Ways and Means Advances (WMA) and overdraft facilities from the RBI or by issuing State Development Loans (SDLs) for medium-to-long term."
+      "answerIndex": 2,
+      "explanation": "Statement 1 is correct: The RBI uses Variable Rate Repo (VRR) auctions, such as 14-day tenors, to fine-tune liquidity and manage short-to-medium term liquidity mismatches in the banking system. Statement 2 is correct: In a Triparty Repo, a triparty agent (such as the Clearing Corporation of India Limited) acts as an intermediary to facilitate settlement, collateral selection, and management between the two parties, making money market operations smoother."
     },
     {
-      "date": "17 Dec 2026",
-      "tag": "International Relations · Current Affairs",
-      "q": "With reference to the 'Horizon Europe' programme, which of the following statements is/are correct? \n1. It is the European Union's key funding programme for research and innovation. \n2. Non-EU countries cannot associate with or participate in this framework under any circumstances. \nSelect the correct answer using the code given below:",
+      "date": "18 Dec 2026",
+      "tag": "Polity · Current Affairs",
+      "q": "With reference to the Eklavya Model Residential Schools (EMRS), consider the following statements:\n1. They are designed exclusively to provide quality upper primary and secondary education to students belonging to the Scheduled Tribes across the country.\n2. The scheme is administered under the administrative jurisdiction of the Ministry of Education.\nWhich of the statements given above is/are correct?",
       "options": [
         "A. 1 only",
         "B. 2 only",
@@ -29,38 +29,116 @@
         "D. Neither 1 nor 2"
       ],
       "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Horizon Europe is the EU's flagship research and innovation framework programme with a massive budget aimed at driving scientific breakthroughs and technological development. Statement 2 is incorrect: Non-EU countries (such as associated countries) can join and participate in Horizon Europe by paying financial contributions and meeting specific integration standards, expanding scientific collaboration beyond EU borders."
+      "explanation": "Statement 1 is correct: EMRS are set up to impart quality education to Scheduled Tribe (ST) children in remote areas, enabling them to avail of opportunities in higher and professional educational courses. Statement 2 is incorrect: Eklavya Model Residential Schools are established and administered under the Ministry of Tribal Affairs, not the Ministry of Education."
     },
     {
-      "date": "Static / PYQ",
-      "tag": "Polity · Static PYQ",
-      "q": "Consider the following constitutional bodies in India: \n1. The Election Commission of India \n2. The Finance Commission \n3. The National Commission for Scheduled Tribes \n4. The Goods and Services Tax Council \nHow many of the above are established directly by the Articles of the Constitution of India?",
+      "date": "18 Dec 2026",
+      "tag": "Economy · Static/PYQ",
+      "q": "Consider the following statements regarding Primary Dealers (PDs) in the Indian financial system:\n1. Primary Dealers are registered entities that undertake commitments to underwrite issuances of Government of India dated securities and Treasury Bills.\n2. They are permitted to participate exclusively in the primary market and are legally barred from trading in the secondary market of government securities.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: Primary Dealers play a vital role in underwriting government debt issuances, ensuring that government borrowing programs are fully subscribed through auctions. Statement 2 is incorrect: Primary Dealers are active participants in both the primary and secondary markets for government securities, serving as market makers to enhance liquidity."
+    },
+    {
+      "date": "18 Dec 2026",
+      "tag": "Polity · Static/PYQ",
+      "q": "Consider the following statements regarding Fast Track Courts (FTCs) in India:\n1. Fast Track Courts are exclusively established by the Union Parliament through a special central enactment.\n2. The conceptualization and funding model of FTCs originally involved recommendations of the Finance Commission to expedite long-pending sessions and other trials.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 1,
+      "explanation": "Statement 1 is incorrect: Fast Track Courts are established by State Governments in consultation with respective High Courts, often based on recommendations from Central schemes or Finance Commissions, rather than being a direct creation of a Union parliamentary statute. Statement 2 is correct: The recommendations of successive Finance Commissions (such as the 11th Finance Commission onwards) provided specific grants for setting up FTCs to clear mounting backlog cases, including heinous crimes and POCSO cases."
+    },
+    {
+      "date": "18 Dec 2026",
+      "tag": "Geography · Current Affairs",
+      "q": "Consider the following statements regarding the geological and tectonic features of Ladakh:\n1. The region lies within the collision zone between the Indian Plate and the Eurasian Plate, making it structurally prone to seismic activity.\n2. The seismic activity in the region is exclusively shallow-focus, with zero intermediate or deep-focus earthquakes ever recorded.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: Ladakh is situated in a high-altitude Himalayan collision belt formed by the convergence of the Indian and Eurasian plates, resulting in complex fault lines and significant seismic vulnerability. Statement 2 is incorrect: While most Himalayan earthquakes are shallow, intermediate-depth earthquakes (such as those occurring at depths exceeding 100 km due to subducted slab dynamics or intraplate stresses) are also documented in parts of the broader Himalayan-Hindu Kush region."
+    },
+    {
+      "date": "18 Dec 2026",
+      "tag": "Science & Tech · Current Affairs",
+      "q": "With reference to medical conditions during pregnancy, what is 'preeclampsia'?\n1. It is a disorder characterized by high blood pressure and signs of damage to another organ system, most often the liver and kidneys, typically occurring after 20 weeks of pregnancy.\n2. It can be definitively prevented prior to conception through mandatory genetic screening of both parents.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: Preeclampsia is a pregnancy complication characterized by high blood pressure and high levels of protein in urine (indicating kidney damage), usually developing after the 20th week of gestation. Statement 2 is incorrect: There is no known single genetic screening method or definitive prior prevention method that completely prevents preeclampsia, though early monitoring, lifestyle management, and low-dose aspirin under medical supervision can reduce risk."
+    },
+    {
+      "date": "18 Dec 2026",
+      "tag": "Environment & Ecology · Current Affairs",
+      "q": "Consider the following statements regarding safety hazards in underground coal mining:\n1. Methane gas (firedamp) is lighter than air and can accumulate in poorly ventilated high pockets of underground mines, creating an explosion hazard when mixed with air in specific proportions.\n2. Underground coal dust explosions are entirely independent of methane concentrations and cannot occur simultaneously with them.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: Methane is lighter than air (density relative to air is approx 0.55), causing it to stratify near the roof of underground tunnels where pockets can form if ventilation is inadequate. Statement 2 is incorrect: Coal dust and methane frequently interact; a minor methane ignition can trigger a catastrophic secondary explosion involving coal dust suspended in the mine atmosphere."
+    },
+    {
+      "date": "18 Dec 2026",
+      "tag": "History / Culture · Current Affairs",
+      "q": "Federico García Lorca, whose literary and poetic works frequently inspire international dramatic performances and artistic adaptations, belongs to which of the following cultural traditions?",
+      "options": [
+        "A. Spanish surrealism and generation of '27 poetry",
+        "B. Latin American magical realism fiction",
+        "C. French existentialist philosophy and theater",
+        "D. Italian Renaissance humanism and epic poetry"
+      ],
+      "answerIndex": 0,
+      "explanation": "Federico García Lorca was a legendary Spanish poet, dramatist, and theatre director associated with the Generation of '27 movement, deeply tied to Spanish cultural history and tragedies surrounding the Spanish Civil War era."
+    },
+    {
+      "date": "18 Dec 2026",
+      "tag": "Economy · Static/PYQ",
+      "q": "In the context of Indian banking and finance, what is the primary role of the Banking Regulation Act, 1949?\n1. It provides a statutory framework for the regulation and supervision of commercial and co-operative banks by the Reserve Bank of India.\n2. It empowers the Central Government to directly fix the deposit interest rates for all scheduled commercial banks without consulting the RBI.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: The Banking Regulation Act, 1949 gives the RBI wide-ranging powers to license banks, regulate their operations, issue directions, inspect them, and impose penalties on both commercial and co-operative banks. Statement 2 is incorrect: Interest rates on deposits are largely deregulated and determined by individual banks based on market conditions, under guidelines framed by the RBI, not directly fixed by the Central Government."
+    },
+    {
+      "date": "18 Dec 2026",
+      "tag": "Polity · Static/PYQ",
+      "q": "Consider the following constitutional bodies or statutory entities in India:\n1. National Commission for Scheduled Tribes (NCST)\n2. National Human Rights Commission (NHRC)\n3. Central Vigilance Commission (CVC)\nHow many of the above are statutory bodies created by an act of Parliament?",
       "options": [
         "A. Only one",
         "B. Only two",
-        "C. Only three",
-        "D. All four"
+        "C. All three",
+        "D. None"
       ],
-      "answerIndex": 3,
-      "explanation": "All four are constitutional bodies: 1. Election Commission of India (Article 324); 2. Finance Commission (Article 280); 3. National Commission for Scheduled Tribes (Article 338A, inserted via the 89th Constitutional Amendment Act); 4. Goods and Services Tax Council (Article 279A, inserted via the 101st Constitutional Amendment Act). Thus, all four are directly established by the Constitution."
+      "answerIndex": 2,
+      "explanation": "All three are statutory bodies. NCST was established under Article 338A via a constitutional amendment (89th Amendment Act, 2003); however, the NHRC was created by the Protection of Human Rights Act, 1993, and the CVC was given statutory status via the Central Vigilance Commission Act, 2003. Thus, all three derive their status from acts of Parliament."
     },
     {
-      "date": "Static / PYQ",
-      "tag": "Environment & Ecology · Static",
-      "q": "Consider the following statements regarding the 'Montreux Record': \n1. It is maintained under the aegis of the Ramsar Convention on Wetlands. \n2. It contains a register of wetland sites on the territories of Contracting Parties where changes in ecological character have occurred, are occurring, or are likely to occur. \n3. Keoladeo National Park (Rajasthan) and Loktak Lake (Manipur) are currently listed in the Montreux Record. \nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 3,
-      "explanation": "All statements are correct. The Montreux Record is a register of wetland sites on the List of Wetlands of International Importance where changes in ecological character have occurred, are occurring, or are likely to occur as a result of technological developments, pollution, or human interference. It is maintained as part of the Ramsar Convention. In India, Keoladeo National Park and Loktak Lake are included in the Montreux Record (Chilika Lake was once included but later removed)."
-    },
-    {
-      "date": "16 Dec 2026",
-      "tag": "Economy · Current Affairs",
-      "q": "In the context of monetary policy operations by the Reserve Bank of India, what is the primary objective of conducting a 'Variable Rate Repo (VRR)' auction? \n1. To absorb or inject liquidity of varying tenors dynamically based on evolving market conditions. \n2. To determine market-based interest rates rather than relying solely on a fixed repo rate for liquidity management. \nSelect the correct answer using the code given below:",
+      "date": "18 Dec 2026",
+      "tag": "Geography · Static/PYQ",
+      "q": "Consider the following statements regarding plate tectonics and major mountain building:\n1. The Himalayan mountain range is classified as a fold mountain chain resulting from continent-continent convergence.\n2. The Ural Mountains mark the boundary between Europe and Asia and were formed during an ancient paleo-tectonic collision event.\nWhich of the statements given above is/are correct?",
       "options": [
         "A. 1 only",
         "B. 2 only",
@@ -68,90 +146,12 @@
         "D. Neither 1 nor 2"
       ],
       "answerIndex": 2,
-      "explanation": "Both statements are correct. Variable Rate Repo (VRR) auctions are tools used by the RBI under the Liquidity Adjustment Facility (LAF) to fine-tune system liquidity (either injection or absorption) across different tenors (such as 14-day or custom periods). Unlike the fixed-rate repo where the rate is pre-determined by the central bank, VRR auctions allow banks to bid at different rates, enabling the RBI to discover market-determined interest rates and manage liquidity more effectively."
+      "explanation": "Statement 1 is correct: The Himalayas are classic fold mountains formed by the ongoing collision between the Indian tectonic plate and the Eurasian plate. Statement 2 is correct: The Ural Mountains are old, eroded fold mountains formed during the Late Carboniferous to Permian periods due to the collision of the supercontinent Euramerica with Kazakhstan and Siberia."
     },
     {
-      "date": "Static / PYQ",
-      "tag": "Geography · Static PYQ",
-      "q": "Consider the following statements regarding Jet Streams: \n1. Jet streams are fast-flowing, narrow air currents found in the upper atmosphere of some planets, including Earth. \n2. The main geostrophic jet streams on Earth are polar-front and subtropical jet streams. \n3. All jet streams flow exclusively from east to west due to the Earth's rotation. \nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statements 1 and 2 are correct: Jet streams are fast narrow meandering air currents in the tropopause/stratosphere driven by temperature differentials and the Coriolis force, primarily categorized into polar-front and subtropical jets. Statement 3 is incorrect: Jet streams generally flow from west to east (due to the rotation of the Earth and the global pressure gradient), though local loops and meanders can temporarily alter direction."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Science & Tech · Static PYQ",
-      "q": "With reference to 'CRISPR-Cas9' technology, which is often seen in the news, consider the following statements: \n1. It can be used in vivo as well as ex vivo for gene editing. \n2. The Cas9 enzyme acts as molecular scissors to cut DNA at targeted sequences guided by an RNA molecule. \n3. It is a naturally occurring defense mechanism found in bacteria against viral infections. \nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 3,
-      "explanation": "All three statements are correct. CRISPR-Cas9 is an adaptive immune system found in bacteria and archaea that combats bacteriophages. Scientists adapted this system: guide RNA directs the Cas9 endonuclease (molecular scissors) to specific DNA sequences to make precise cuts, enabling gene editing. It can be deployed both inside the living organism (in vivo) and on cells treated outside and reintroduced (ex vivo)."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "History & Culture · Static PYQ",
-      "q": "Consider the following pairs of ancient Indian texts and their primary subject matter: \n1. *Natyashastra* : Performing arts, dramaturgy, and musicology \n2. *Arthashastra* : Statecraft, economic policy, and military strategy \n3. *Ashtadhyayi* : Comprehensive Sanskrit grammar \nHow many of the above pairs are correctly matched?",
-      "options": [
-        "A. Only one pair",
-        "B. Only two pairs",
-        "C. All three pairs",
-        "D. None of the pairs"
-      ],
-      "answerIndex": 2,
-      "explanation": "All three pairs are correctly matched. 1. *Natyashastra* attributed to sage Bharata Muni is the foundational treatise on Indian performing arts, theater, and dance. 2. *Arthashastra* attributed to Kautilya (Chanakya) deals extensively with political administration, statecraft, and economics. 3. *Ashtadhyayi* authored by Panini is a pioneering and exhaustive treatise on Sanskrit grammar and linguistics."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Polity · Static PYQ",
-      "q": "Which of the following writs can be issued against both public authorities as well as private individuals or bodies? \n1. Habeas Corpus \n2. Mandamus \n3. Quo-Warranto \nSelect the correct answer using the code given below:",
-      "options": [
-        "A. 1 only",
-        "B. 1 and 2 only",
-        "C. 2 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 0,
-      "explanation": "Habeas Corpus (meaning 'to have the body of') can be issued against both public authorities and private individuals/bodies if someone is illegally detained. Mandamus (command) is issued against a public official, public corporation, tribunal, or government to perform a public duty, and generally does not lie against a private individual. Quo-Warranto is issued to restrain a person from holding a public office to which they are not entitled."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Economy · Static PYQ",
-      "q": "Consider the following items that constitute the Capital Account of India's Balance of Payments: \n1. Foreign Direct Investment (FDI) inflows \n2. External Commercial Borrowings (ECBs) \n3. Banking capital, including Non-Resident Indian (NRI) deposits \n4. Trade balance in software services \nHow many of the above items are included in the Capital Account?",
-      "options": [
-        "A. Only one",
-        "B. Only two",
-        "C. Only three",
-        "D. All four"
-      ],
-      "answerIndex": 2,
-      "explanation": "Items 1, 2, and 3 are components of the Capital Account of the Balance of Payments as they involve changes in foreign assets and liabilities. Item 4 (Trade balance in software services) is a component of the Current Account under 'invisible trade / services', not the Capital Account."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Environment & Ecology · Static PYQ",
-      "q": "With reference to 'Biological Oxygen Demand (BOD)', which of the following statements is/are correct? \n1. It is a measure of the amount of dissolved oxygen required by aerobic microorganisms to break down organic material present in a given water sample. \n2. A higher BOD value indicates cleaner water with low organic pollution. \nSelect the correct answer using the code given below:",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: BOD measures the quantity of oxygen consumed by bacteria and other microorganisms while decomposing organic matter under aerobic conditions at a specified temperature. Statement 2 is incorrect: A higher BOD value means greater organic pollution in the water body because more oxygen is consumed by microbes to break down the wastes, leaving less dissolved oxygen for aquatic life."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Geography · Static PYQ",
-      "q": "Consider the following statements regarding the 'Indian Ocean Dipole (IOD)': \n1. IOD is defined by the temperature difference between the western Indian Ocean and the eastern Indian Ocean. \n2. A positive IOD phase is typically associated with enhanced rainfall and favorable monsoon conditions over the Indian subcontinent. \nWhich of the statements given above are correct?",
+      "date": "18 Dec 2026",
+      "tag": "Science & Tech · Static/PYQ",
+      "q": "With reference to doping in sports and World Anti-Doping Agency (WADA) guidelines, consider the following statements:\n1. Prohibited substances include not only performance-enhancing drugs like anabolic steroids but also masking agents used to prevent the detection of other substances.\n2. WADA operates independently to establish the World Anti-Doping Code, which is harmonized across all sports and countries signatory to the Copenhagen Declaration.\nWhich of the statements given above is/are correct?",
       "options": [
         "A. 1 only",
         "B. 2 only",
@@ -159,90 +159,25 @@
         "D. Neither 1 nor 2"
       ],
       "answerIndex": 2,
-      "explanation": "Both statements are correct. The Indian Ocean Dipole (IOD) is an ocean-atmosphere interaction characterized by sea surface temperature anomalies across the equatorial Indian Ocean. A positive IOD involves warmer-than-normal water in the western Indian Ocean (near East Africa) and cooler-than-normal water in the eastern Indian Ocean (near Indonesia), which generally strengthens the summer monsoon currents and rainfall over India, offsetting adverse El Niño impacts."
+      "explanation": "Statement 1 is correct: The WADA Prohibited List covers performance enhancers, hormone modulators, and masking agents (such as diuretics) designed to dilute or hide banned substances in urine tests. Statement 2 is correct: WADA manages the World Anti-Doping Code, ensuring that anti-doped rules, policies, and disciplines are harmonized globally across international sports federations and national anti-doping organizations."
     },
     {
-      "date": "Static / PYQ",
-      "tag": "Science & Tech · Static PYQ",
-      "q": "Which of the following phenomena is/are explained by the 'Total Internal Reflection' of light? \n1. Mirage formation in deserts \n2. Sparkling of diamonds \n3. Transmission of data through optical fibers \nSelect the correct answer using the code given below:",
+      "date": "18 Dec 2026",
+      "tag": "Environment & Ecology · Static/PYQ",
+      "q": "Which of the following best describes the ecological phenomenon of 'biological magnification' (biomagnification)?",
       "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
+        "A. The increase in the absolute population size of an apex predator over successive seasonal cycles.",
+        "B. The progressive increase in concentration of persistent toxic substances in organisms at each successive trophic level of a food chain.",
+        "C. The rapid exponential growth of phytoplankton in aquatic ecosystems due to nutrient enrichment (eutrophication).",
+        "D. The genetic mutation rate enhancement induced by exposure to ambient ultraviolet radiation in high-altitude zones."
       ],
-      "answerIndex": 3,
-      "explanation": "All three phenomena are based on Total Internal Reflection (TIR). 1. Mirage occurs due to refraction and subsequent total internal reflection of light rays passing through layers of air with varying refractive indices heated differentially. 2. Diamonds sparkle because light entering a cut diamond undergoes multiple total internal reflections due to its high refractive index and critical angle. 3. Optical fibers transmit light pulses over long distances via continuous total internal reflection along the core-cladding boundary."
+      "answerIndex": 1,
+      "explanation": "Biomagnification refers to the process whereby fat-soluble, non-biodegradable pollutants (such as heavy metals or persistent organic pollutants) become more concentrated in the tissues of organisms as one moves up higher trophic levels in a food chain."
     },
     {
-      "date": "Static / PYQ",
-      "tag": "History & Culture · Static PYQ",
-      "q": "Consider the following historical travelers and the ruling dynasties or rulers during whose reign they visited India: \n1. Megasthenes : Chandragupta Maurya \n2. Faxian (Fa-Hien) : Chandragupta II (Vikramaditya) \n3. Hiuen Tsang (Xuanzang) : Harshavardhana \nHow many of the above pairs are correctly matched?",
-      "options": [
-        "A. Only one pair",
-        "B. Only two pairs",
-        "C. All three pairs",
-        "D. None of the pairs"
-      ],
-      "answerIndex": 2,
-      "explanation": "All three pairs are correctly matched. 1. Megasthenes was a Greek ambassador sent by Seleucus I Nicator to the court of Chandragupta Maurya. 2. Faxian was a Chinese Buddhist pilgrim who visited India during the reign of the Gupta emperor Chandragupta II. 3. Hiuen Tsang traveled to India during the reign of King Harshavardhana to study Buddhist scriptures and visit sacred sites."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Polity · Static PYQ",
-      "q": "Which of the following matters require a 'Special Majority' under Article 368 of the Constitution of India? \n1. Amendment of the Fundamental Rights \n2. Creation or abolition of a Legislative Council in a State \n3. Impeachment of the President of India \nSelect the correct answer using the code given below:",
-      "options": [
-        "A. 1 and 3 only",
-        "B. 1 only",
-        "C. 2 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Amendments to Part III (Fundamental Rights) require a special majority under Article 368 (majority of total membership and 2/3rd members present and voting). Statement 2 is incorrect: Creation or abolition of a State Legislative Council requires only a simple majority of Parliament under Article 169, following a resolution passed by the state assembly by a special majority. Statement 3 is correct: Impeachment of the President (Article 61) requires a special majority of 2/3rd of the total membership of each House of Parliament."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Economy · Static PYQ",
-      "q": "In the context of Indian economy, 'Core Inflation' differs from 'Headline Inflation' because Core Inflation excludes: \n1. Food items whose prices are volatile \n2. Fuel and energy products subject to global price shocks \nSelect the correct answer using the code given below:",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
-      "answerIndex": 2,
-      "explanation": "Both statements are correct. Headline inflation measures total inflation within an economy, including commodities such as food and energy whose prices tend to fluctuate wildly. Core inflation strips out these volatile components (specifically food and fuel items) to reveal the underlying long-term trend in price levels driven by aggregate demand."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Environment & Ecology · Static PYQ",
-      "q": "Consider the following statements regarding the 'UN Convention to Combat Desertification (UNCCD)': \n1. It is the only legally binding international agreement linking environment and development to sustainable land management. \n2. India is a signatory and party to the UNCCD. \nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
-      "answerIndex": 2,
-      "explanation": "Both statements are correct. Established in 1994, the UNCCD is the sole legally binding international framework set up to address desertification, land degradation, and drought (LDN). India is a prominent signatory and party to the Convention, actively participating in global initiatives to restore degraded lands."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Science & Tech · Static PYQ",
-      "q": "Which of the following statements best describes the term 'Quantum Supremacy'? \n1. The milestone where a programmable quantum computer solves a problem that classical computers are practically incapable of solving within a reasonable timeframe. \n2. The ability of a quantum processor to completely replace silicon-based microchips in all everyday consumer electronics. \nSelect the correct answer using the code given below:",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Quantum supremacy is the theoretical and experimental demonstration that a quantum computing device can solve a specific mathematical or computational problem that would take even the world's most powerful supercomputers thousands or millions of years to compute. Statement 2 is incorrect: Quantum computers are designed for specialized, highly complex computational tasks and are not intended to replace standard microchips in routine consumer electronics."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Geography · Static PYQ",
-      "q": "Consider the following pairs of mountain ranges and their geographical locations: \n1. Great Dividing Range : Australia \n2. Drakensberg : South Africa \n3. Andes Mountain Range : North America \nHow many of the above pairs are correctly matched?",
+      "date": "18 Dec 2026",
+      "tag": "History / Culture · Static/PYQ",
+      "q": "Consider the following pairs of historical architecture and their associated locations in India:\n1. Ram Mandir complex architecture: Nagara style\n2. Shore Temple, Mahabalipuram: Vesara style\n3. Dilwara Temples, Mount Abu: Maru-Gurjara style\nHow many of the above pairs are correctly matched?",
       "options": [
         "A. Only one pair",
         "B. Only two pairs",
@@ -250,23 +185,108 @@
         "D. None of the pairs"
       ],
       "answerIndex": 1,
-      "explanation": "Pairs 1 and 2 are correctly matched: The Great Dividing Range is Australia's most substantial mountain range, and the Drakensberg is the highest mountain range in Southern Africa. Pair 3 is incorrectly matched: The Andes Mountain Range is located along the western coast of South America, not North America (which is home to the Rocky Mountains)."
+      "explanation": "Pair 1 is correct: The Ram Temple in Ayodhya is constructed in the traditional Nagara style of temple architecture. Pair 2 is incorrect: The Shore Temple at Mahabalipuram is built in the Dravidian style of architecture under the Pallava dynasty, not Vesara. Pair 3 is correct: The Dilwara Jain Temples are renowned exemplars of the Maru-Gurjara (Western Indian) architectural style characterized by intricate marble carvings."
     },
     {
-      "date": "Static / PYQ",
-      "tag": "History & Culture · Static PYQ",
-      "q": "Consider the following statements regarding the 'Indus Valley Civilization (IVC)': \n1. Town planning featured a grid system with streets intersecting at right angles and an advanced underground drainage system. \n2. The inhabitants of the IVC were acquainted with the use of iron weapons and agricultural tools. \n3. Evidence of foreign trade includes the discovery of Harappan seals in Mesopotamian cities. \nWhich of the statements given above are correct?",
+      "date": "18 Dec 2026",
+      "tag": "Economy · Static/PYQ",
+      "q": "Which of the following organizations / offices is responsible for the computation and release of Gross Domestic Product (GDP) data in India?",
       "options": [
-        "A. 1 and 3 only",
-        "B. 2 and 3 only",
-        "C. 1 and 2 only",
-        "D. 1, 2 and 3"
+        "A. Reserve Bank of India (RBI)",
+        "B. National Statistical Office (NSO) under the Ministry of Statistics and Programme Implementation",
+        "C. NITI Aayog",
+        "D. Department of Economic Affairs, Ministry of Finance"
+      ],
+      "answerIndex": 1,
+      "explanation": "The National Statistical Office (NSO), operating under the Ministry of Statistics and Programme Implementation (MoSPI), is the nodal agency in India responsible for conducting macroeconomic surveys and compiling national accounts statistics, including GDP estimates."
+    },
+    {
+      "date": "18 Dec 2026",
+      "tag": "Polity · Static/PYQ",
+      "q": "Which of the following articles of the Constitution of India contains provisions regarding the appointment, powers, and jurisdiction of Administrative Tribunals?",
+      "options": [
+        "A. Article 312",
+        "B. Article 323A",
+        "C. Article 324",
+        "D. Article 356"
+      ],
+      "answerIndex": 1,
+      "explanation": "Article 323A empowers Parliament to provide for the establishment of administrative tribunals for the adjudication of disputes relating to recruitment and conditions of service of persons appointed to public services and posts under the Union or States."
+    },
+    {
+      "date": "18 Dec 2026",
+      "tag": "International Relations · Static/PYQ",
+      "q": "Consider the following statements regarding the World Health Organization (WHO) Regional Office for South-East Asia (SEARO):\n1. The headquarters of WHO SEARO is located in New Delhi, India.\n2. Member States belonging to WHO SEARO elect a Regional Director who heads the regional office administration.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Statement 1 is correct: WHO South-East Asia Regional Office (SEARO) is headquartered in New Delhi. Statement 2 is correct: The Regional Director is nominated by the Member States of the Region and then appointed by the WHO Executive Board to manage public health policy and administrative execution across member countries in the region."
+    },
+    {
+      "date": "18 Dec 2026",
+      "tag": "Geography · Static/PYQ",
+      "q": "Which of the following river basins is shared between India and Bangladesh, forming part of the major transboundary water systems in South Asia?",
+      "options": [
+        "A. Brahmaputra Basin",
+        "B. Indus Basin",
+        "C. Mahanadi Basin",
+        "D. Narmada Basin"
       ],
       "answerIndex": 0,
-      "explanation": "Statements 1 and 3 are correct: IVC cities like Mohenjo-daro and Harappa are renowned for sophisticated grid-based town planning, covered drainage systems, and extensive maritime/land trade links evidenced by Harappan artifact finds in Mesopotamia. Statement 2 is incorrect: The Indus Valley Civilization was a Bronze Age civilization; iron was unknown to the Harappans and was introduced much later during the Vedic/Later Vedic period (Iron Age)."
+      "explanation": "The Brahmaputra (along with the Ganga-Meghna system) is a major transboundary river basin shared between China, India, and Bangladesh, emptying into the Bay of Bengal through the vast deltaic network."
+    },
+    {
+      "date": "18 Dec 2026",
+      "tag": "Science & Tech · Static/PYQ",
+      "q": "With reference to modern digital governance and automated land and building plan approval systems, what is their primary technological objective?",
+      "options": [
+        "A. To replace human judicial courts with artificial intelligence judges for property litigation.",
+        "B. To streamline statutory compliance checks, reduce bureaucratic discretion, and accelerate approvals through automated spatial rule engines.",
+        "C. To decentralize currency issuance via decentralized public ledgers.",
+        "D. To restrict urban migration through mandatory biometric exit permits."
+      ],
+      "answerIndex": 1,
+      "explanation": "Automated building plan approval systems utilize geographic information systems (GIS) and automated rule engines to check building blueprints against municipal bylaws, zoning rules, and safety codes, thereby minimizing human interference, cutting down approval times, and ensuring transparent governance."
+    },
+    {
+      "date": "18 Dec 2026",
+      "tag": "Environment & Ecology · Static/PYQ",
+      "q": "Consider the following statements regarding wetlands and their ecological classification:\n1. Ramsar Convention on Wetlands is an intergovernmental treaty dedicated to the conservation and wise use of wetlands and their resources.\n2. All Ramsar sites in India are simultaneously designated as core zones of National Parks under the Wildlife Protection Act, 1972.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: The Ramsar Convention provides the framework for national action and international cooperation for the conservation of wetland habitats. Statement 2 is incorrect: While some Ramsar sites are protected areas like National Parks or Wildlife Sanctuaries, many others are located outside protected area networks, including human-made reservoirs, agricultural wetlands, and community ponds."
     }
   ],
   "sources": [
+    {
+      "title": "RBI (18 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216"
+    },
+    {
+      "title": "RBI (18 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64215"
+    },
+    {
+      "title": "RBI (18 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214"
+    },
+    {
+      "title": "RBI (17 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64213"
+    },
+    {
+      "title": "RBI (17 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64212"
+    },
     {
       "title": "RBI (17 Dec 2026)",
       "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210"
@@ -284,48 +304,28 @@
       "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64207"
     },
     {
-      "title": "RBI (16 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206"
+      "title": "The Hindu (18 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/madhya-pradesh/five-women-made-to-do-sit-ups-for-collecting-wood-in-mp-cm-orders-probe/article71829945.ece"
     },
     {
-      "title": "RBI (16 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64205"
+      "title": "The Hindu (18 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/meghalaya/tribal-panel-flags-slow-progress-lack-of-electricity-in-over-800-eklavya-schools-in-meghalaya/article71829877.ece"
     },
     {
-      "title": "RBI (16 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64204"
+      "title": "The Hindu (18 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/kerala/messi-visit-row-ex-keralam-sports-minister-abdurahimancalls-ed-search-wedding-gift-for-daughter-from-cm-satheesan/article71829928.ece"
     },
     {
-      "title": "RBI (16 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202"
+      "title": "The Hindu (18 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/kerala/government-to-explore-options-to-make-public-spaces-in-kozhikode-disabled-friendly/article71818317.ece"
     },
     {
-      "title": "RBI (16 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201"
+      "title": "The Hindu (18 Dec 2026)",
+      "uri": "https://www.thehindu.com/entertainment/movies/iffk-2026-la-bola-negra-movie-review-powerful-queer-drama-that-pulses-with-life-poetry-and-the-voices-of-the-silenced-across-generations/article71827341.ece"
     },
     {
-      "title": "The Hindu (17 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/andhra-pradesh/asha-workers-on-10000-a-month-seek-higher-pay-in-andhra-pradesh/article71823665.ece"
-    },
-    {
-      "title": "The Hindu (17 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/cities/chennai/panellists-stress-need-for-practical-hands-on-contextual-learning-with-a-futuristic-approach/article71822926.ece"
-    },
-    {
-      "title": "The Hindu (17 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece"
-    },
-    {
-      "title": "The Hindu (17 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/uttar-pradesh/2027-uttar-pradesh-assembly-polls-bsp-releases-second-list-of-25-candidates/article71825726.ece"
-    },
-    {
-      "title": "The Hindu (17 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/telangana/draft-policy-on-ssc-intermediate-merger-released-suggestions-to-be-accepted-till-dec-31/article71824033.ece"
-    },
-    {
-      "title": "The Hindu (17 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/uttar-pradesh/nishad-party-chief-sanjay-nishad-supporters-stage-protest-in-lucknow/article71825805.ece"
+      "title": "The Hindu (18 Dec 2026)",
+      "uri": "https://www.thehindu.com/society/history-and-culture/avakai-festival-in-vijayawada-cinema-literature-and-culture-take-centre-stage/article71821379.ece"
     }
   ]
 }

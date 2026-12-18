@@ -1,115 +1,76 @@
 {
-  "dateKey": "2026-12-16",
-  "displayDate": "16 Dec 2026",
-  "builtOn": "17 Dec 2026",
+  "dateKey": "2026-12-17",
+  "displayDate": "17 Dec 2026",
+  "builtOn": "18 Dec 2026",
   "audioUrl": "./daily_radio.mp3",
   "headline": "UPSC Daily News Radio",
-  "spokenScript": "16 Dec 2026. Topic 1: Chhattisgarh Adivasi Protests and Rehabilitation. Moving to our first major editorial from The Hindu, we examine the volatile situation concerning Adivasi protests in Chhattisgarh and the critical imperative for prompt state rehabilitation. In the forested mineral-rich interiors of Chhattisgarh, tensions have repeatedly boiled over due to land acquisition, security vacuum, developmental displacement, and the fallout of counter-insurgency operations. The core issue revolves around the violation of land rights under landmark legislations such as the Provisions of the Panchayats Extension to the Scheduled Areas Act, or PESA Act of 1996, and the Forest Rights Act of 2006. Adivasi communities often face displacement without adequate free, prior, and informed consent, undermining their traditional governance structures and cultural identity. From a constitutional perspective, this touches upon Fifth Schedule areas, which mandate the constitution of Tribes Advisory Councils to protect tribal interests against alienation of land. For Mains GS Paper One, under Indian Society and Social Empowerment, this highlights the marginalization of vulnerable tribal groups, left out of the mainstream growth story while bearing the brunt of resource extraction. For GS Paper Two, under governance and statutory bodies, it exposes the gap in implementing PESA and the Panchayati Raj framework effectively. Concrete Mains examples involve the perpetual cycle of displacement in Bastar and Hasdeo Arand, where mining clearances clash with indigenous rights. Prelims aspirants must note that the Fifth Schedule grants the Governor sweeping powers to modify central and state laws for Scheduled Areas, and the National Commission for Scheduled Tribes is the constitutional watchdog under Article 338A. \n\nTopic 2: The Trump-Hosted G20 Summit and Unilateralism. Turning to international relations, our second article covers the Donald Trump-hosted G20 summit, which editorial boards have termed a collective failure marked by unilateral brute force. The G20, traditionally designed as the premier forum for international economic cooperation and multilateral consensus-building, saw a stark shift toward transactional diplomacy, protectionist tariffs, and a disregard for established multilateral institutions like the World Trade Organization and the Paris Climate Agreement. For GS Paper Two, under International Relations and bilateral, regional, and global groupings involving India and affecting India's interests, this trend spells severe challenges for developing nations striving for inclusive global governance and reform of Bretton Woods institutions. India's strategic posture of multi-alignment and strategic autonomy is tested when major powers abandon multilateralism in favor of zero-sum economic nationalism. Concrete examples include trade wars, unilateral tariff impositions on developing economies, and the paralysis of global climate financing commitments. Prelims takeaways include recalling that the G20 represents around eighty-five percent of global GDP and over seventy-five percent of global trade, and the presidency rotates annually among member nations, with India having hosted the historic New Delhi summit prior to current developments.\n\nTopic 3: Government Securities Conversion and Switch Operations. In the realm of Indian economy, covered under GS Paper Three, the Reserve Bank of India announced conversion and switch operations of Government of India Dated Securities. Conducted with market participants and directly with the central bank, these operations are designed with the core objective of smoothening the government's liability profile and fostering market development. Debt management strategies require active restructuring to avoid bunching of redemption pressures, which can distort yield curves and induce liquidity crunches in the banking system. For Mains, under the Indian Economy and issues relating to mobilization of resources and government budgeting, these operations demonstrate sophisticated fiscal-monetary coordination. By smoothing redemption profiles, the government reduces rollover risks and stabilizes long-term borrowing costs. Concrete examples include liability management transactions where short-term maturing securities are exchanged for longer-duration bonds, aligning with sovereign credit rating optimization. Prelims pointers include understanding that dated securities are long-term instruments issued by the central government with maturities exceeding one year, distinct from Treasury Bills which are short-term money market instruments.\n\nTopic 4: Treasury Bills Auction Results. Continuing with monetary dynamics and banking under GS Paper Three, the Reserve Bank of India released the full auction results for 91-day, 182-day, and 364-day Treasury Bills. Treasury bills, or T-Bills, are short-term money market instruments issued by the Government of India to bridge temporary mismatches in cash flows. The notified amounts and accepted bids reflect prevailing market liquidity conditions and investor demand. The weighted average yields and cut-off prices serve as crucial benchmarks for short-term interest rates in the economy. For Mains, this feeds directly into the understanding of monetary transmission, money market liquidity management, and the functioning of the RBI as the government's banker and debt manager. Concrete examples illustrate how spikes in T-Bill yields indicate tight liquidity conditions or expectations of future policy rate adjustments by the Monetary Policy Committee. Prelims aspirants must memorize that T-Bills are zero-coupon securities that do not pay explicit interest; instead, they are issued at a discount and redeemed at face value, with maturities strictly restricted to 91 days, 182 days, and 364 days.\n\nTopic 5: Variable Rate Repo Auction and Liquidity Management. Staying with RBI operations under GS Paper Three, the central bank conducted a fourteen-day Variable Rate Repo, or VRR, auction. With a notified amount of two lakh crore rupees, the auction received substantial bids, resulting in a weighted average rate closely aligned with the policy repo rate. VRR auctions are vital liquidity adjustment instruments utilized by the RBI to absorb or inject durable liquidity into the banking system, operating as a primary tool alongside the Standing Deposit Facility and Marginal Standing Facility. For Mains, this underscores the operational autonomy and flexibility of the central bank in managing systemic liquidity, reining in inflation, and ensuring smooth credit flow to productive sectors. Concrete examples include managing surplus liquidity generated by foreign portfolio inflows or government spending patterns. Prelims facts to retain include the distinction between fixed-rate repo and variable-rate repo auctions, where banks bid at differential interest rates during tight liquidity episodes, enhancing market price discovery.\n\nTopic 6: Money Market Operations and Overnight Segment. Examining broader monetary indicators under GS Paper Three, the RBI's Money Market Operations report highlights massive daily transaction volumes in the overnight segment, spanning Call Money, Triparty Repo, and Market Repo segments. The weighted average rates in these segments hover around the prevailing policy rates, reflecting the immediate cost of funds for commercial banks and financial institutions. For Mains, a robust money market is the bedrock of the financial system, enabling banks to manage day-to-day asset-liability mismatches efficiently. Concrete examples involve financial institutions resorting to the triparty repo market for collateralized short-term borrowing backed by government securities. Prelims takeaways include understanding that the Call Money market is an uncollateralized inter-bank market exclusively open to scheduled commercial banks, cooperative banks, and primary dealers.\n\nTopic 7: The Azure Cloud Outage and Mixed-Ownership Computing. Shifting to Science and Technology under GS Paper Three, a major editorial from The Hindu addressed the recent Azure cloud computing outage and its severe implications for India's digital infrastructure. The incident underscores the systemic vulnerabilities arising from over-reliance on a handful of foreign Big Tech cloud service providers. The editorial argues that India must adopt a mixed-ownership computing economy to safeguard national security, data sovereignty, and continuity of critical digital public infrastructure. For Mains, under IT, computers, and cybersecurity, this touches upon critical information infrastructure protection, data localization, and indigenous technological capabilities. Concrete examples involve disruptions in banking, aviation, and government services caused by global cloud server failures. Prelims facts involve the National Cyber Security Coordinator, the Indian Computer Emergency Response Team, or CERT-In, and the Digital Personal Data Protection Act framework.\n\nTopic 8: Retail Inflation and Food Price Pressures. Analyzing macroeconomic stability under GS Paper Three, November's retail inflation data reveals persistent pressures, suggesting that inflation may remain above the Reserve Bank of India's upper tolerance limit in the near term. Driven largely by volatile food prices, vegetable supply shocks, and structural agricultural supply chain bottlenecks, this trend challenges the Monetary Policy Committee's mandate of maintaining price stability while supporting growth. For Mains, under inclusive growth and inflation management, this highlights the structural nature of Indian food inflation, famously termed the protein puzzle and vegetable price volatility. Concrete examples include erratic monsoon patterns, post-harvest losses, and inadequate cold-chain infrastructure. Prelims aspirants must remember that India's inflation target is set at four percent with a tolerance band of plus or minus two percent under the amended Reserve Bank of India Act of 1934.\n\nTopic 9: RBI Branch Authorisation Amendment Directions. Concluding our briefing with banking sector regulation under GS Paper Three, the Reserve Bank of India issued finalized amendment directions on 'Branch Authorisation'. Following extensive stakeholder feedback on the draft framework proposed earlier in the year, these directions revise and modernize norms surrounding bank branch expansion, particularly leveraging the Business Correspondent framework. For Mains, under financial inclusion, banking reforms, and rural banking penetration, this regulatory step aims to extend formal banking services to unserved and underserved hinterlands. Concrete examples include deploying micro-ATMs and localized banking outlets through business correspondents to deepen financial access. Prelims aspirants must note that branch authorization guidelines ensure orderly growth of banking networks while balancing financial inclusion mandates with safety and soundness regulations of the central bank.",
+  "spokenScript": "17 Dec 2026. Topic 1: GS Paper III, Economy and Monetary Policy. Reserve Bank of India Conducts 14-Day Variable Rate Repo Auction to Manage Systemic Liquidity. In response to evolving liquidity conditions within the domestic financial system, the Reserve Bank of India conducted a 14-day Variable Rate Repo auction under the liquidity adjustment facility, notifying an amount of 75,000 crore rupees. The auction received total bids amounting to 76,777 crore rupees, out of which 75,004 crore rupees were successfully allotted. The cut-off rate settled at 6.01 percent, with the weighted average rate at 6.02 percent. Understanding the core mechanics of this operation is crucial for the Union Public Service Commission Civil Services Examination, particularly for General Studies Paper III under the syllabus section of Indian Economy and issues relating to planning, mobilization of resources, growth, development, and employment. Variable Rate Repo auctions are primary liquidity management tools utilized by the central bank to absorb or inject liquidity from or into the banking system on a flexible basis, distinct from the fixed-rate repo window. By modulating the frequency and amounts of Variable Rate Repo operations, the RBI ensures that the weighted average call rate remains closely aligned with the policy repo rate, thereby maintaining the desired monetary policy stance. For Mains examination linkage, aspirants should analyze how central bank interventions stabilize short-term interest rates amidst fluctuating credit demand and government cash balances. A concrete example includes managing corporate advance tax outflows and festival season liquidity crunches without destabilizing the interbank call money market. From a Prelims perspective, students must remember the operational differences between fixed-rate repo, variable rate repo, and marginal standing facility, noting that VRR auctions involve competitive bidding by commercial banks to secure funds, reflecting true market-determined short-term borrowing costs.\n\nTopic 2: GS Paper II, Governance and Statutory Bodies. Regulatory Compliance and Enforcement Actions by the Reserve Bank of India on Co-operative Banks. The Reserve Bank of India imposed a monetary penalty of 6 lakh rupees on Sai Sanjivani Co-operative Bank Limited for contravention of specific provisions of the Banking Regulation Act, 1949, particularly Sections 20(1) and 26A read with Section 56. Furthermore, the central bank extended regulatory directions under Section 35A read with Section 56 of the Banking Regulation Act for entities like The Gauhati Co-operative Urban Bank Limited and The Valsad Mahila Nagrik Sahakari Bank Limited. This brings to light the complex regulatory architecture governing cooperative banking in India, a core area under General Studies Paper II covering statutory, regulatory, and various quasi-judicial bodies, as well as issues relating to federalism and decentralized governance. The Banking Regulation Act, 1949, was made applicable to cooperative societies through an amendment in 1965, placing urban and multi-state cooperative banks under the dual regulatory oversight of the RBI and respective Registrar of Cooperative Societies. While the Registrar handles registration, management, and audit, the RBI maintains control over banking operations, capital adequacy, licensing, and liquidity management. For Mains answer writing, candidates should critically evaluate the structural vulnerabilities plaguing the cooperative banking sector, such as political interference, weak internal governance, concentration of credit risk, and limited capital-raising avenues. Reference can be made to the Malegam Committee recommendations on strengthening the primary urban cooperative banks. On the Prelims front, aspirants should note the exact provisions of Section 35A, which empowers the RBI to issue directives to banking companies in the public interest, to prevent the affairs of any bank being conducted in a manner detrimental to the interests of the depositors, or to secure the proper management of any banking company.\n\nTopic 3: GS Paper III, Environment and Ecology. Industrial Pollution and Judicial Oversight on the Palar River Basin. An important editorial from The Hindu examined the alarming ecological degradation of the Palar river basin, highlighting how Pollution Control Boards have increasingly become clearinghouses for cheap industrial development at the cost of environmental sustainability. The commentary underscores the persistent legal and administrative failure in regulating hazardous chemical pollutants, including polychlorinated biphenyls, discharged by tanneries and industrial clusters into river ecosystems. This topic directly feeds into General Studies Paper III under Conservation, Environmental Pollution and Degradation, and Environmental Impact Assessment. The Palar river, flowing through Karnataka, Andhra Pradesh, and Tamil Nadu, has historically faced severe pollution pressures from leather tanning industries concentrated around districts like Vellore and Ranipet. The legal framework governing this issue involves the Water Prevention and Control of Pollution Act, 1974, the Environment Protection Act, 1986, and the robust jurisprudence evolved by the Supreme Court of India through the 'Polluter Pays' principle and the 'Precautionary Principle,' famously articulated in the Vellore Citizens Welfare Forum versus Union of India case. For Mains enrichment, aspirants must argue how regulatory capture of State Pollution Control Boards undermines statutory mandates, leading to unchecked effluent discharge and groundwater contamination that cripples agrarian livelihoods and local public health. Candidates should suggest systemic reforms such as strengthening online continuous emission and effluent monitoring systems, empowering decentralized civil society audits, and upgrading common effluent treatment plants. Prelims questions from this domain frequently test statutory definitions under environmental acts, the constitutional mandate under Article 48A and Article 51A(g) pertaining to the protection of forests and wildlife, and the jurisdictional powers of the National Green Tribunal established under the National Green Tribunal Act, 2010.\n\nTopic 4: GS Paper II, International Relations. Divergence and Convergence in India’s Trade Diplomacy with the European Union and the United States. An insightful editorial analyzed India’s ongoing trade negotiations and economic engagements with the European Union and the United States, pointing out how these parallel tracks highlight distinct strategic opportunities as well as structural divergences. While India seeks comprehensive free trade agreements and market access, it faces stringent non-tariff barriers, such as the EU's Carbon Border Adjustment Mechanism and stringent environmental and labor standards, alongside complex geopolitical alignments. This discussion is vital for General Studies Paper II under Bilateral, Regional, and Global Groupings and Agreements involving India and affecting India's interests. India’s trade policy has transitioned from strategic autonomy and hesitation toward deep plurilateral and bilateral economic partnerships aimed at securing critical supply chains, technology transfers, and export diversification. However, negotiations with Western economies frequently encounter friction over issues like intellectual property rights, data localization, digital trade rules, and agricultural subsidies at the World Trade Organization. For Mains evaluation, aspirants should structure their answers around the matrix of strategic autonomy versus economic integration, examining how mechanisms like the India-US Trade Policy Forum and India-EU Trade and Technology Council function as institutional bridges. Mentioning concrete examples, such as navigating green protectionism and securing critical minerals partnerships under the Mineral Security Partnership, adds analytical depth. In terms of Prelims preparation, students should be well-versed with the nomenclature of major trade agreements, the structural mandate of the World Trade Organization, and the specific mechanics of preferential trade agreements versus comprehensive economic partnership agreements.",
   "sections": [
     {
-      "date": "16 Dec 2026",
-      "paper": "GS Paper I",
-      "title": "Chhattisgarh Adivasi Protests and Rehabilitation",
-      "explanation": "Discusses the displacement, land rights violations, and rehabilitation challenges faced by Adivasis in mineral-rich Chhattisgarh, invoking constitutional safeguards.",
-      "linkage": "Connects to Indian Society, vulnerable sections, Fifth Schedule, and PESA Act implementation."
+      "date": "17 Dec 2026",
+      "paper": "GS Paper III",
+      "title": "RBI Conducts 14-Day Variable Rate Repo Auction to Manage Systemic Liquidity",
+      "explanation": "The Reserve Bank of India conducted a 14-day Variable Rate Repo auction notifying 75,000 crore rupees to absorb excess systemic liquidity, with total bids reaching 76,777 crore rupees. The auction settled at a cut-off rate of 6.01 percent, demonstrating active liquidity management under the liquidity adjustment facility.",
+      "linkage": "Crucial for GS III Economy syllabus, specifically monetary policy instruments, liquidity management, and central banking functions."
     },
     {
-      "date": "16 Dec 2026",
+      "date": "17 Dec 2026",
       "paper": "GS Paper II",
-      "title": "The Trump-Hosted G20 Summit and Unilateralism",
-      "explanation": "Examines the shift in multilateralism toward transactional diplomacy and unilateral brute force at the G20 summit hosted by the US.",
-      "linkage": "Connects to International Relations, global governance, and India's strategic autonomy."
+      "title": "Regulatory Enforcement and Extension of Directions on Co-operative Banks",
+      "explanation": "The RBI imposed a monetary penalty on Sai Sanjivani Co-operative Bank and extended regulatory directions under Section 35A of the Banking Regulation Act, 1949, on entities like Gauhati Co-operative Urban Bank and Valsad Mahila Nagrik Sahakari Bank to safeguard depositor interests.",
+      "linkage": "Directly maps to GS II Governance and Statutory Bodies, highlighting the dual regulatory framework governing the urban cooperative banking sector in India."
     },
     {
-      "date": "16 Dec 2026",
+      "date": "17 Dec 2026",
       "paper": "GS Paper III",
-      "title": "Government Securities Conversion and Switch Operations",
-      "explanation": "Analyzes the RBI and government's debt management strategy to smooth liability profiles through security conversions.",
-      "linkage": "Connects to Indian Economy, fiscal management, and government borrowings."
+      "title": "Judicial Oversight and Environmental Degradation in the Palar River Basin",
+      "explanation": "An editorial highlighted the severe pollution of the Palar river basin by industrial pollutants and criticized Pollution Control Boards for inadequate enforcement, underscoring the ongoing tensions between industrial growth and environmental protection.",
+      "linkage": "Important for GS III Environment and Ecology, covering environmental pollution, regulatory failures, and judicial enforcement of the Polluter Pays principle."
     },
     {
-      "date": "16 Dec 2026",
-      "paper": "GS Paper III",
-      "title": "Treasury Bills Auction Results",
-      "explanation": "Reviews the auction outcomes for 91-day, 182-day, and 364-day T-Bills as short-term liquidity instruments.",
-      "linkage": "Connects to Money Market operations and monetary policy transmission."
-    },
-    {
-      "date": "16 Dec 2026",
-      "paper": "GS Paper III",
-      "title": "Variable Rate Repo Auction and Liquidity Management",
-      "explanation": "Details the 14-day VRR auction conducted by the RBI to manage systemic liquidity and bank funding costs.",
-      "linkage": "Connects to central banking operations and liquidity adjustment facility."
-    },
-    {
-      "date": "16 Dec 2026",
-      "paper": "GS Paper III",
-      "title": "Money Market Operations and Overnight Segment",
-      "explanation": "Examines daily turnover and weighted average rates across call money, triparty repo, and market repo segments.",
-      "linkage": "Connects to financial markets and short-term interest rate determination."
-    },
-    {
-      "date": "16 Dec 2026",
-      "paper": "GS Paper III",
-      "title": "Azure Cloud Outage and Mixed-Ownership Computing",
-      "explanation": "Analyzes systemic technological vulnerabilities exposed by the Azure outage and the need for indigenous cloud capacity.",
-      "linkage": "Connects to Science and Technology, cybersecurity, and critical infrastructure."
-    },
-    {
-      "date": "16 Dec 2026",
-      "paper": "GS Paper III",
-      "title": "Retail Inflation and Food Price Pressures",
-      "explanation": "Discusses November's retail inflation trends remaining above RBI's upper tolerance limit due to agricultural bottlenecks.",
-      "linkage": "Connects to inflation management, agricultural supply chains, and monetary policy."
-    },
-    {
-      "date": "16 Dec 2026",
-      "paper": "GS Paper III",
-      "title": "RBI Branch Authorisation Amendment Directions",
-      "explanation": "Highlights the updated RBI regulatory framework on branch authorization and Business Correspondent models.",
-      "linkage": "Connects to financial inclusion, banking sector regulation, and rural credit delivery."
+      "date": "17 Dec 2026",
+      "paper": "GS Paper II",
+      "title": "Strategic Divergence and Opportunities in India’s Trade Deals with the EU and US",
+      "explanation": "An analysis of India's parallel trade engagements with the European Union and the United States revealed complex negotiations involving market access, non-tariff barriers, green protectionism, and strategic economic partnerships.",
+      "linkage": "Essential for GS II International Relations, focusing on bilateral trade agreements, economic diplomacy, and geopolitical alignments."
     }
   ],
   "sources": [
     {
-      "title": "The Hindu (Editorial) (16 Dec 2026)",
-      "uri": "https://www.thehindu.com/opinion/editorial/bad-blood-on-chhattisgarhs-adivasi-protests/article71823242.ece"
+      "title": "RBI (Reserve Bank of India) (17 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64213"
     },
     {
-      "title": "The Hindu (Editorial) (16 Dec 2026)",
-      "uri": "https://www.thehindu.com/opinion/editorial/collective-failure-on-the-donald-trump-hosted-g-20-summit/article71823383.ece"
+      "title": "The Hindu (Editorial) (17 Dec 2026)",
+      "uri": "https://www.thehindu.com/opinion/editorial/dead-with-pollutants-on-the-court-and-palar-river-pollution/article71827283.ece"
     },
     {
-      "title": "RBI (Reserve Bank of India) (16 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206"
+      "title": "The Hindu (Editorial) (17 Dec 2026)",
+      "uri": "https://www.thehindu.com/opinion/editorial/different-tracks-on-indias-eu-and-us-trade-deals/article71827310.ece"
     },
     {
-      "title": "RBI (Reserve Bank of India) (16 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64205"
+      "title": "RBI (Reserve Bank of India) (17 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64212"
     },
     {
-      "title": "RBI (Reserve Bank of India) (16 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64204"
+      "title": "RBI (Reserve Bank of India) (17 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64211"
     },
     {
-      "title": "RBI (Reserve Bank of India) (16 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64203"
+      "title": "RBI (Reserve Bank of India) (17 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210"
     },
     {
-      "title": "RBI (Reserve Bank of India) (16 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202"
+      "title": "RBI (Reserve Bank of India) (17 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64209"
     },
     {
-      "title": "The Hindu (Editorial) (16 Dec 2026)",
-      "uri": "https://www.thehindu.com/opinion/editorial/stress-test-on-india-and-the-azure-outage/article71818491.ece"
+      "title": "RBI (Reserve Bank of India) (17 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64208"
     },
     {
-      "title": "The Hindu (Editorial) (16 Dec 2026)",
-      "uri": "https://www.thehindu.com/opinion/editorial/mend-the-farm-on-novembers-retail-inflation/article71818530.ece"
-    },
-    {
-      "title": "RBI (Reserve Bank of India) (16 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201"
+      "title": "RBI (Reserve Bank of India) (17 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64207"
     }
   ]
 }
