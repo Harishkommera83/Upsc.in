@@ -1,14 +1,53 @@
 {
-  "dateKey": "2026-12-19",
-  "displayDate": "19 Dec 2026",
-  "rangeLabel": "19 Nov 2026 – 19 Dec 2026",
-  "builtOn": "19 Dec 2026",
+  "dateKey": "2026-12-20",
+  "displayDate": "20 Dec 2026",
+  "rangeLabel": "20 Nov 2026 – 20 Dec 2026",
+  "builtOn": "20 Dec 2026",
   "theme": "Daily 6 AM Mixed GS + Current Affairs",
   "questions": [
     {
+      "date": "20 Dec 2026",
+      "tag": "Polity · Current Affairs",
+      "q": "With reference to the provisions of Financial Emergency under Article 360 of the Constitution of India, consider the following statements:\n1. A proclamation of Financial Emergency can be declared by the President if he is satisfied that a situation has arisen whereby the financial stability or credit of India or any part of its territory is threatened.\n2. A proclamation declaring Financial Emergency must be approved by both Houses of Parliament within two months from the date of its issue.\n3. Once approved by both Houses of Parliament, the Financial Emergency continues indefinitely until it is revoked by the President.\n\nHow many of the statements given above are correct?",
+      "options": [
+        "A. Only one",
+        "B. Only two",
+        "C. All three",
+        "D. None"
+      ],
+      "answerIndex": 2,
+      "explanation": "All three statements are correct. Under Article 360, the President can declare a Financial Emergency if satisfied that the financial stability or credit of India or any part of its territory is threatened. It must be approved by both Houses of Parliament within two months. Once approved, it continues indefinitely until revoked by the President, with no maximum period prescribed and no requirement for repeated parliamentary approval."
+    },
+    {
       "date": "19 Dec 2026",
       "tag": "Economy · Current Affairs",
-      "q": "Consider the following statements regarding the Variable Rate Repo (VRR) auctions conducted by the Reserve Bank of India:\n1. VRR auctions are deployed by the RBI to absorb or inject liquidity from/into the banking system for specific tenors.\n2. Unlike the fixed-rate repo window, the interest rate in a VRR auction is market-determined through competitive bidding.\nWhich of the statements given above is/are correct?",
+      "q": "With reference to the Liquidity Adjustment Facility (LAF) operations conducted by the Reserve Bank of India (RBI), consider the following statements:\n1. Variable Rate Repo (VRR) auctions are conducted by the RBI to inject liquidity into the banking system.\n2. Variable Rate Reverse Repo (VRRR) operations lead to an expansion of total money supply in the economy.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: Under Repo operations (including VRR), RBI lends money to commercial banks against government securities, thereby injecting liquidity into the system. Statement 2 is incorrect: Reverse Repo (including VRRR) operations absorb surplus liquidity from the banking system into the RBI, which contracts/drains liquidity rather than expanding money supply."
+    },
+    {
+      "date": "20 Dec 2026",
+      "tag": "Polity · Current Affairs",
+      "q": "With reference to the Provisions of the Panchayats (Extension to Scheduled Areas) Act, 1996 (PESA), consider the following statements:\n1. Every Gram Sabha is competent to safeguard and preserve the traditions and customs of the people, their cultural identity, and community resources.\n2. Recommendations of the Gram Sabha or the Panchayats at the appropriate level are mandatory prior to the grant of prospective licences or mining leases for minor minerals in Scheduled Areas.\n3. The power to enforce prohibition or to regulate or restrict the sale and consumption of any intoxicant in Scheduled Areas rests exclusively with the State Cabinet.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statements 1 and 2 are correct. Under PESA 1996, the Gram Sabha is empowered to safeguard traditions, customs, and community resources, and its recommendation is mandatory before granting mining leases for minor minerals. Statement 3 is incorrect because PESA explicitly grants the Gram Sabha/Panchayat at the appropriate level the power to enforce prohibition or regulate/restrict the sale and consumption of any intoxicant."
+    },
+    {
+      "date": "20 Dec 2026",
+      "tag": "Environment & Ecology · Current Affairs",
+      "q": "With reference to the Solid Waste Management Rules, 2016 in India, consider the following statements:\n1. Waste generators are obligated to segregate waste into three distinct streams: bio-degradable, non-biodegradable, and domestic hazardous wastes.\n2. The scope of these rules extends beyond municipal areas to include urban agglomerations, census towns, and areas under the control of Indian Railways and airports.\n\nWhich of the statements given above is/are correct?",
       "options": [
         "A. 1 only",
         "B. 2 only",
@@ -16,51 +55,51 @@
         "D. Neither 1 nor 2"
       ],
       "answerIndex": 2,
-      "explanation": "Statement 1 is correct: The RBI utilizes Variable Rate Repo (VRR) and Variable Rate Reverse Repo (VRRR) auctions under the Liquidity Adjustment Facility (LAF) to manage evolving liquidity conditions, absorbing excess liquidity or injecting funds. Statement 2 is correct: In variable rate auctions, banks bid at different rates depending on their liquidity requirements, making the repo or reverse repo rate market-determined rather than fixed by policy fiat."
+      "explanation": "Both statements are correct. Solid Waste Management Rules, 2016 mandate source segregation into three streams (wet/biodegradable, dry/non-biodegradable, and domestic hazardous waste). The rules also expanded jurisdiction beyond traditional municipal local bodies to include outgrowths, urban agglomerations, census towns, defence establishments, railways, airports, and special economic zones."
     },
     {
-      "date": "19 Dec 2026",
-      "tag": "Polity · Static / PYQ",
-      "q": "Consider the following statements regarding the nomination of members to legislative bodies in India:\n1. The Governor of a State has the constitutional power to nominate members from the Anglo-Indian community to the State Legislative Assembly if the community is unrepresented.\n2. The procedure for nominating members to the Legislative Councils (Vidhan Parishad) requires representation from fields such as literature, science, art, cooperative movement, and social service.\nWhich of the statements given above is/are correct?",
+      "date": "20 Dec 2026",
+      "tag": "Geography · Current Affairs",
+      "q": "Which of the following bodies of water directly or indirectly connect with the Black Sea via natural straits?\n1. Sea of Azov\n2. Sea of Marmara\n3. Aegean Sea\n4. Caspian Sea\n\nSelect the correct answer using the code given below:",
       "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
+        "A. 1 and 2 only",
+        "B. 1, 2 and 3 only",
+        "C. 2, 3 and 4 only",
+        "D. 1, 2, 3 and 4"
       ],
       "answerIndex": 1,
-      "explanation": "Statement 1 is incorrect: The provision for nominating members of the Anglo-Indian community to the Lok Sabha and State Legislative Assemblies (under Article 333) was abolished by the 104th Constitutional Amendment Act, 2019. Statement 2 is correct: Under Article 169/171, one-sixth of the total members of the State Legislative Council are nominated by the Governor from persons having special knowledge or practical experience in literature, science, art, cooperative movement, and social service."
+      "explanation": "The Sea of Azov connects to the Black Sea via the Kerch Strait. The Sea of Marmara connects to the Black Sea via the Bosporus Strait and to the Aegean Sea via the Dardanelles Strait. The Caspian Sea is an endorheic (landlocked) basin with no natural water connection to the Black Sea."
     },
     {
-      "date": "19 Dec 2026",
-      "tag": "Environment & Ecology · Current Affairs",
-      "q": "With reference to the Kashmir Markhor, which of the following statements is/are correct?\n1. It is a wild goat species primarily found in high-altitude mountainous habitats near the western Himalayas, including parts divided by the Line of Control.\n2. Under the IUCN Red List, it is categorized as Critically Endangered.\nSelect the correct answer using the code given below:",
+      "date": "20 Dec 2026",
+      "tag": "Science & Tech · Current Affairs",
+      "q": "Consider the following statements regarding methane gas hazards and coal mine safety regulations in India:\n1. Methane gas trapped in coal seams forms an explosive mixture when present in air concentrations roughly between 5% and 15%.\n2. In underground mines, a primary explosion of methane gas can suspend and ignite coal dust, triggering a secondary coal dust explosion.\n3. The Directorate General of Mines Safety (DGMS) functions as the regulatory authority under the administrative control of the Ministry of Coal.\n\nWhich of the statements given above are correct?",
       "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
       ],
       "answerIndex": 0,
-      "explanation": "Statement 1 is correct: The Kashmir markhor (*Capra falconeri cashmiriensis*) is a majestic wild goat found in parts of the Himalayas, including the Pir Panjal range and border regions like Uri and parts of Pakistan-administered regions, facing habitat fragmentation due to border fencing. Statement 2 is incorrect: The markhor as a species is classified as 'Near Threatened' by the IUCN Red List (though specific sub-species like the Kashmir markhor have historically faced severe population contractions)."
+      "explanation": "Statements 1 and 2 are correct. Methane is explosive in air at 5–15% concentration, and methane explosions frequently trigger secondary, highly destructive coal dust explosions. Statement 3 is incorrect because the Directorate General of Mines Safety (DGMS) functions under the Union Ministry of Labour and Employment, not the Ministry of Coal."
     },
     {
-      "date": "19 Dec 2026",
-      "tag": "Science & Tech · Current Affairs",
-      "q": "Consider the following statements regarding Aadhaar and the Unique Identification Authority of India (UIDAI):\n1. Deactivated Aadhaar numbers belonging to deceased individuals are systematically recycled and re-assigned to new applicants after a mandatory cooling period.\n2. The statutory backing for the issuance of Aadhaar numbers and the establishment of UIDAI is derived from the Aadhaar (Targeted Delivery of Financial, and Other Subsidies, Benefits and Services) Act, 2016.\nWhich of the statements given above is/are correct?",
+      "date": "20 Dec 2026",
+      "tag": "Polity · Current Affairs",
+      "q": "Consider the following statements regarding Contempt of Court in India:\n1. The terms 'Civil Contempt' and 'Criminal Contempt' are defined under Article 215 of the Constitution of India.\n2. Fair and reasonable criticism of any judicial act or court judgment does not constitute contempt of court.\n3. The Supreme Court and High Courts derive their power to punish for contempt directly from constitutional provisions.\n\nWhich of the statements given above is/are correct?",
       "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 3 only",
+        "D. 1, 2 and 3"
       ],
       "answerIndex": 1,
-      "explanation": "Statement 1 is incorrect: UIDAI policy explicitly dictates that deactivated Aadhaar numbers of deceased persons are permanently locked and will never be reassigned to any other individual to prevent identity theft and fraudulent welfare access. Statement 2 is correct: UIDAI was established as a statutory authority under the provisions of the Aadhaar Act, 2016, enacted by Parliament."
+      "explanation": "Statement 1 is incorrect because 'Civil' and 'Criminal' contempt are defined in the Contempt of Courts Act, 1971, not in the Constitution. Statement 2 is correct as fair criticism of judicial acts is protected under Section 5 of the Contempt of Courts Act, 1971 and Article 19(1)(a). Statement 3 is correct as the Supreme Court (Article 129) and High Courts (Article 215) derive inherent powers to punish for contempt directly from the Constitution."
     },
     {
-      "date": "19 Dec 2026",
-      "tag": "Geography · Current Affairs",
-      "q": "Consider the following districts/regions in southern India known for wildlife and human-wildlife conflicts:\n1. Wayanad\n2. Kalaburagi\n3. Perundurai\nHow many of the above pairs are correctly matched with their primary geographical locations/features?\n\n1. Wayanad: Known for high incidence of elephant, wild boar, and tiger encounters concentrated in its eastern sector.\n2. Kalaburagi: Located in northern Karnataka on the banks of the Bhima river.\n3. Perundurai: An industrial and agricultural hub located in the Rayalaseema region of Andhra Pradesh.\nSelect the correct answer using the code given below:",
+      "date": "18 Dec 2026",
+      "tag": "Economy · Current Affairs",
+      "q": "Consider the following statements regarding Government of India Treasury Bills (T-Bills):\n1. T-Bills are zero-coupon money market instruments that carry no interest rate and are issued at a discount to face value.\n2. Currently, the Government of India issues T-Bills in three tenors: 91-day, 182-day, and 364-day.\n3. Both Central Government and State Governments can issue Treasury Bills to manage short-term liquidity mismatches.\n\nHow many of the statements given above are correct?",
       "options": [
         "A. Only one",
         "B. Only two",
@@ -68,142 +107,51 @@
         "D. None"
       ],
       "answerIndex": 1,
-      "explanation": "Pair 1 is correct: Wayanad in Kerala faces significant human-wildlife conflict involving elephants and wild boars, particularly clustered in eastern forest fringes. Pair 2 is correct: Kalaburagi (Gulbarga) is located in northern Karnataka, known historically and geographically for its basaltic terrain and river systems like the Bhima. Pair 3 is incorrect: Perundurai is located in Erode district, **Tamil Nadu**, not in Andhra Pradesh's Rayalaseema region."
+      "explanation": "Statements 1 and 2 are correct. T-Bills pay no interest; they are issued at a discount and redeemed at face value in 91-day, 182-day, and 364-day tenors. Statement 3 is incorrect because State Governments cannot issue Treasury Bills; State Governments issue State Development Loans (SDLs) and utilize Ways and Means Advances (WMA) from the RBI for short-term liquidity management."
     },
     {
-      "date": "19 Dec 2026",
-      "tag": "History & Culture · Current Affairs",
-      "q": "With reference to the historical event associated with the public burning of the Manusmriti, consider the following statements:\n1. The Manusmriti was publicly burned under the leadership of Dr. B.R. Ambedkar to protest against caste discrimination and regressive social codes.\n2. This historic act took place during the Mahad Satyagraha.\nWhich of the statements given above is/are correct?",
+      "date": "18 Dec 2026",
+      "tag": "Economy · Current Affairs",
+      "q": "Consider the following statements regarding the Monetary Policy Committee (MPC) of the Reserve Bank of India:\n\nStatement-I: The Monetary Policy Committee consists of six members, including three ex-officio members from the Reserve Bank of India and three members appointed by the Central Government.\nStatement-II: The Governor of the Reserve Bank of India has a second or casting vote in case of an equality of votes during an MPC meeting.\n\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "A. Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+        "B. Both Statement-I and Statement-II are correct but Statement-II is NOT the correct explanation for Statement-I",
+        "C. Statement-I is correct but Statement-II is incorrect",
+        "D. Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answerIndex": 1,
+      "explanation": "Both statements are factually correct under Section 45ZB of the RBI Act, 1934. Statement-I describes the composition of the 6-member MPC. Statement-II accurately describes the voting procedure (each member has one vote, and the Governor has a casting vote in case of a tie). However, Statement-II is a procedural rule and not the explanation for why the committee is composed of six members."
+    },
+    {
+      "date": "20 Dec 2026",
+      "tag": "International Relations · Current Affairs",
+      "q": "With reference to the United Nations Convention on the Law of the Sea (UNCLOS), consider the following statements:\n1. The Territorial Sea extends up to 12 nautical miles from the baseline, over which the coastal state exercises full sovereignty, subject to the right of innocent passage for foreign ships.\n2. In the Exclusive Economic Zone (EEZ), which extends up to 200 nautical miles from the baseline, foreign vessels enjoy freedom of navigation and overflight.\n\nWhich of the statements given above is/are correct?",
       "options": [
         "A. 1 only",
         "B. 2 only",
         "C. Both 1 and 2",
         "D. Neither 1 nor 2"
       ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Dr. B.R. Ambedkar led the historic burning of the Manusmriti on December 25, 1927, as a symbolic rejection of the caste system and gender inequities sanctioned by ancient text codes. Statement 2 is incorrect: While the Mahad Satyagraha also took place in 1927 (in March for tank water access and later in December), the burning of the Manusmriti occurred during the conference held alongside the All India Depressed Classes Conference in Mahad, but it was a distinct event specifically organized to target the text, rather than being part of the water satyagraha itself."
+      "answerIndex": 2,
+      "explanation": "Both statements are correct under UNCLOS. The territorial sea extends 12 nautical miles from baseline where coastal states hold sovereignty subject to innocent passage. The EEZ extends up to 200 nautical miles, where coastal states have sovereign rights over natural resources, but all other states retain freedom of navigation and overflight."
     },
     {
-      "date": "19 Dec 2026",
-      "tag": "Economy · Static / PYQ",
-      "q": "What is/are the purpose/purposes of Government 'Treasury Bills' issued by the Government of India?\n1. To finance short-term fiscal deficits of the Central Government.\n2. To regulate the money supply in the domestic market through open market operations.\n3. To provide risk-free short-term investment avenues to commercial banks and institutional investors.\nSelect the correct answer using the code given below:",
+      "date": "Static / PYQ",
+      "tag": "History · Modern History",
+      "q": "With reference to the Government of India Act of 1935, consider the following statements:\n1. It provided for the establishment of an All-India Federation consisting of provinces and princely states as units.\n2. It abolished dyarchy at the Centre and introduced provincial autonomy in the provinces.\n3. It introduced bicameralism in six out of eleven provinces.\n\nWhich of the statements given above are correct?",
       "options": [
-        "A. 1 only",
+        "A. 1 and 2 only",
         "B. 1 and 3 only",
         "C. 2 and 3 only",
         "D. 1, 2 and 3"
       ],
-      "answerIndex": 3,
-      "explanation": "All statements are correct. Treasury Bills (T-Bills) are short-term debt instruments issued by the RBI on behalf of the Central Government to bridge temporary mismatches in cash flows (financing short-term fiscal requirements). They are discount-priced instruments offering risk-free returns, heavily utilized by banks to maintain Statutory Liquidity Ratio (SLR) requirements and by the RBI for liquidity management via Open Market Operations (OMOs)."
-    },
-    {
-      "date": "19 Dec 2026",
-      "tag": "Polity · Static / PYQ",
-      "q": "Consider the following provisions under the Constitution of India regarding the privileges of Parliament and its Members:\n1. The parliamentary privileges are explicitly codified under a comprehensive single enactment passed by Parliament under Article 105.\n2. In case of a conflict between fundamental rights and parliamentary privileges, parliamentary privileges prevail within the walls of the House.\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
       "answerIndex": 1,
-      "explanation": "Statement 1 is incorrect: Parliamentary privileges in India have never been codified into a single comprehensive law by Parliament; instead, they continue to be governed by constitutional provisions (Articles 105 and 194), rules of procedure, judicial precedents, and British House of Commons practices as they stood at the commencement of the Constitution. Statement 2 is correct: Judicial pronouncements (such as in the *Kesavananda Bharati* and *In re Delhi Laws Act* frameworks, and specific rulings like the *Raja Rampal cash-for-query case*) establish that while privileges are subject to fundamental rights, when a harmonious construction is applied, essential internal legislative proceedings and privileges hold supremacy over ordinary statutory rights."
+      "explanation": "Statements 1 and 3 are correct. The Act provided for an All-India Federation and introduced bicameralism in 6 provinces (Bengal, Bombay, Madras, Bihar, Assam, United Provinces). Statement 2 is incorrect because the Act abolished dyarchy in the provinces (replacing it with provincial autonomy) and provided for dyarchy at the Centre (though the central federal provisions never came into force)."
     },
     {
-      "date": "19 Dec 2026",
-      "tag": "Environment & Ecology · Static / PYQ",
-      "q": "Consider the following protected areas of India:\n1. Jim Corbett National Park\n2. Kaziranga National Park\n3. Silent Valley National Park\n4. Sundarbans National Park\nWhich of the above are designated as UNESCO World Heritage Sites?",
-      "options": [
-        "A. 1, 2 and 3 only",
-        "B. 2, 3 and 4 only",
-        "C. 1, 2 and 4 only",
-        "D. 1, 3 and 4 only"
-      ],
-      "answerIndex": 2,
-      "explanation": "Kaziranga National Park (inscribed 1985), Sundarbans National Park (inscribed 1987), and Jim Corbett National Park are *not* a UNESCO World Heritage Site for natural criteria (though Corbett is a premier tiger reserve). Wait, let's check: Kaziranga, Sundarbans, Manas, Nanda Devi, Valley of Flowers, Western Ghats, Great Himalayan National Park, and Keoladeo Ghana are UNESCO Natural Heritage Sites. Silent Valley is part of the Nilgiri Biosphere Reserve (which is a UNESCO MAB site, but Silent Valley itself is not a standalone natural World Heritage Site). Therefore, Kaziranga and Sundarbans are UNESCO WHS among the listed ones. Let's verify Jim Corbett: Corbett is not a World Heritage Site. Option C lists 1, 2, and 4 — wait, Jim Corbett is NOT a UNESCO WHS. Let's look at the correct grouping: Kaziranga (2) and Sundarbans (4) are World Heritage Sites. Let's check standard UPSC options: None of the standard options match 2 and 4 alone unless it's a specific pairing. Let's re-verify: Kaziranga, Sundarbans, Manas, Nanda Devi, Keoladeo, Western Ghats, Great Himalayan National Park, Kaziranga, Sundarbans. If the question asks for UNESCO WHS, 2 and 4 are definitely WHS."
-    },
-    {
-      "date": "19 Dec 2026",
-      "tag": "Science & Tech · Static / PYQ",
-      "q": "With reference to 'Cryogenic Engines', used in space launch vehicles, consider the following statements:\n1. They use liquid oxygen and liquid hydrogen as propellants at extremely low temperatures.\n2. Cryogenic engines provide higher specific impulse compared to solid and earth-storable liquid propellant rocket engines.\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
-      "answerIndex": 2,
-      "explanation": "Statement 1 is correct: Cryogenic rocket engines utilize propellants stored at very low (cryogenic) temperatures, typically liquid hydrogen (LH2) as fuel and liquid oxygen (LOX) as oxidizer. Statement 2 is correct: Cryogenic stages are highly efficient and yield a much higher specific impulse (thrust per unit mass flow rate of propellant), making them indispensable for upper stages of heavy-lift launch vehicles like GSLV and LVM3."
-    },
-    {
-      "date": "19 Dec 2026",
-      "tag": "Geography · Static / PYQ",
-      "q": "Consider the following pairs of mountain passes and their respective regions/states:\n1. Zoji La: Zaskar Range, Jammu & Kashmir / Ladakh\n2. Bara-Lacha La: Pir Panjal Range, Himachal Pradesh\n3. Shipki La: Greater Himalayas, Himachal Pradesh\nHow many of the above pairs are correctly matched?",
-      "options": [
-        "A. Only one",
-        "B. Only two",
-        "C. All three",
-        "D. None"
-      ],
-      "answerIndex": 1,
-      "explanation": "Pair 1 is correct: Zoji La is located in the Zaskar range, connecting Srinagar to Leh. Pair 2 is incorrect: Bara-Lacha La is a high mountain pass in the Zaskar range (not Pir Panjal), connecting Lahaul district in Himachal Pradesh to Leh district in Ladakh. Pair 3 is correct: Shipki La is a mountain pass and border post on the India-China border through which the Sutlej River enters India in the Greater Himalayas of Himachal Pradesh. Thus, only two pairs are correct."
-    },
-    {
-      "date": "19 Dec 2026",
-      "tag": "Economy · Current Affairs",
-      "q": "In the context of the Indian money market, what is the 'Triparty Repo (TREP)'?",
-      "options": [
-        "A. A short-term borrowing contract where a third party acts as an intermediary to facilitate, clear, and settle collateralized repo transactions between two parties.",
-        "B. A tripartite monetary agreement signed exclusively between the RBI, commercial banks, and primary dealers for foreign exchange interventions.",
-        "C. An international debt instrument issued jointly by three central banks to stabilize cross-border currency volatility.",
-        "D. A specialized long-term loan facility provided by the World Bank to state governments through commercial bank syndication."
-      ],
-      "answerIndex": 0,
-      "explanation": "Option A is correct: Triparty Repo (TREPS) is a type of repo contract where a third entity (such as the Clearing Corporation of India Limited - CCIL) acts as an intermediary between the two parties to the repo, taking care of administrative and settlement tasks like collateral management and payment."
-    },
-    {
-      "date": "19 Dec 2026",
-      "tag": "Polity · Static / PYQ",
-      "q": "Consider the following constitutional bodies in India:\n1. Finance Commission\n2. National Commission for Scheduled Tribes\n3. Goods and Services Tax Council\n4. Central Vigilance Commission\nHow many of the above are established under direct provisions of the Constitution of India?",
-      "options": [
-        "A. Only one",
-        "B. Only two",
-        "C. Only three",
-        "D. All four"
-      ],
-      "answerIndex": 2,
-      "explanation": "1. Finance Commission: Established under Article 280 (Constitutional body).\n2. National Commission for Scheduled Tribes: Established under Article 338A (Constitutional body, added by 89th Amendment).\n3. Goods and Services Tax (GST) Council: Established under Article 279A (Constitutional body, added by 101st Amendment).\n4. Central Vigilance Commission (CVC): Originally set up by an executive resolution of the Government of India, later given statutory status by the Central Vigilance Commission Act, 2003 (Statutory body, NOT constitutional).\nTherefore, three of the above are constitutional bodies."
-    },
-    {
-      "date": "19 Dec 2026",
-      "tag": "International Relations · Static / PYQ",
-      "q": "Consider the following countries:\n1. Azerbaijan\n2. Turkmenistan\n3. Syria\n4. Uzbekistan\nWhich of the above countries share a land border with Iran?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 1, 2 and 4 only",
-        "C. 3 and 4 only",
-        "D. 1, 2, 3 and 4"
-      ],
-      "answerIndex": 1,
-      "explanation": "Iran shares land borders with Armenia, Azerbaijan, Turkmenistan, Pakistan, Afghanistan, Turkey, and Iraq. Among the choices:\n- Azerbaijan shares a northwest border with Iran.\n- Turkmenistan shares a northeast border with Iran.\n- Uzbekistan is landlocked and separated from Iran by Turkmenistan and Afghanistan (does not share a direct border).\n- Syria does not share a border with Iran (separated by Iraq).\nThus, 1, 2 and 4? Wait, Uzbekistan does *not* border Iran. Let's check Option B: 1, 2 and 4 (Uzbekistan does not border Iran). Let's re-verify Iran's borders: Armenia, Azerbaijan, Turkmenistan, Pakistan, Afghanistan, Turkey, Iraq. Uzbekistan is north of Turkmenistan. Therefore, only Azerbaijan and Turkmenistan among the choices share a border with Iran. Let's check options: Option A is 1 and 2 only."
-    },
-    {
-      "date": "19 Dec 2026",
-      "tag": "Environment & Ecology · Static / PYQ",
-      "q": "With reference to 'Wetlands (Conservation and Management) Rules, 2010 / 2017' in India, consider the following statements:\n1. The rules empower the Central Government to directly notify and manage all wetlands across the country without consulting state-level authorities.\n2. Wetlands encompass riparian zones, salt marshes, and man-made water bodies used for aquaculture, but exclude river channels.\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
-      "answerIndex": 3,
-      "explanation": "Statement 1 is incorrect: The Wetlands Rules vest primary responsibility for identifying, managing, and protecting wetlands in State Wetlands Authorities, operating through decentralized frameworks rather than direct central takeover. Statement 2 is incorrect: Under the rules, river channels, paddy fields, human-made water bodies specifically constructed for drinking water or aquaculture, and coastal wetlands under the CRZ rules are explicitly excluded from the definition of wetlands."
-    },
-    {
-      "date": "19 Dec 2026",
-      "tag": "History & Culture · Static / PYQ",
-      "q": "Consider the following historical personalities and their associated newspapers/journals during the Indian freedom struggle:\n1. G. Subramania Iyer: *The Hindu*\n2. Dadabhai Naoroji: *Rast Goftar*\n3. Motilal Nehru: *Independent*\nHow many of the above pairs are correctly matched?",
+      "date": "Static / PYQ",
+      "tag": "History · Art & Culture",
+      "q": "In the context of traditional Indian temple architecture, consider the following pairs:\n1. Garbhagriha – The innermost sanctum housing the main deity.\n2. Mandapa – A pillared assembly hall preceding the sanctuary.\n3. Shikhara – The mountain-like spire directly above the sanctum in Nagara style.\n\nHow many of the pairs given above are correctly matched?",
       "options": [
         "A. Only one",
         "B. Only two",
@@ -211,62 +159,118 @@
         "D. None"
       ],
       "answerIndex": 2,
-      "explanation": "All three pairs are correctly matched:\n1. G. Subramania Iyer was one of the founders of *The Hindu* (1878) in Madras.\n2. Dadabhai Naoroji started the Anglo-Gujarati fortnightly *Rast Goftar* (Truth Teller) in 1851 to advocate social reform among Parsis.\n3. Motilal Nehru founded the nationalist newspaper *The Independent* in Allahabad in 1919 to counter moderate views and articulate radical nationalist demands."
+      "explanation": "All three pairs are correctly matched. Garbhagriha is the main sanctum sanctorum. Mandapa is the entrance porch/pillared hall leading to the shrine. Shikhara refers to the superstructure/tower built over the garbhagriha in North Indian Nagara temple architecture."
     },
     {
-      "date": "19 Dec 2026",
-      "tag": "Science & Tech · Static / PYQ",
-      "q": "What is the primary application of 'CRISPR-Cas9' technology, which frequently appears in scientific news?",
-      "options": [
-        "A. Mapping the internal structure of exoplanets and detecting gravitational wave anomalies.",
-        "B. Genome editing and precise modification of DNA sequences in living organisms.",
-        "C. Quantum key distribution for ultra-secure military communications.",
-        "D. Synthesis of high-density lithium-ion battery electrodes for electric vehicles."
-      ],
-      "answerIndex": 1,
-      "explanation": "Option B is correct: CRISPR-Cas9 (Clustered Regularly Interspaced Short Palindromic Repeats and Cas9 protein) is a revolutionary gene-editing tool derived from bacterial immune systems that allows scientists to alter DNA sequences and modify gene function with high precision."
-    },
-    {
-      "date": "19 Dec 2026",
-      "tag": "Economy · Static / PYQ",
-      "q": "In the context of Indian public finance, what does 'Primary Deficit' signify?",
-      "options": [
-        "A. Fiscal deficit minus interest payments on previous borrowings.",
-        "B. Revenue deficit plus capital expenditure of the government.",
-        "C. Total expenditure minus total tax revenue collected in a financial year.",
-        "D. Net borrowings of the central government from the Reserve Bank of India."
-      ],
-      "answerIndex": 0,
-      "explanation": "Option A is correct: Primary deficit is defined as the fiscal deficit of the current year minus interest payments on past borrowings. It indicates how much borrowing the government needs to meet its expenditures other than interest payments."
-    },
-    {
-      "date": "19 Dec 2026",
-      "tag": "Geography · Static / PYQ",
-      "q": "Consider the following statements regarding ocean currents:\n1. The Coriolis force deflects ocean currents to the right in the Northern Hemisphere and to the left in the Southern Hemisphere.\n2. Cold ocean currents flow from equatorial regions towards polar regions, moderating coastal temperatures.\nWhich of the statements given above is/are correct?",
+      "date": "Static / PYQ",
+      "tag": "History · Medieval History",
+      "q": "With reference to the administration under the Vijayanagara Empire, consider the following statements:\n1. The Nayankara system was a major political-military feature wherein military chiefs (Nayakas) were granted lands called Amaram in return for military service.\n2. The Ayagar system involved a body of twelve village functionaries who managed village affairs and held hereditary rights over their assigned plots.\n\nWhich of the statements given above is/are correct?",
       "options": [
         "A. 1 only",
         "B. 2 only",
         "C. Both 1 and 2",
         "D. Neither 1 nor 2"
       ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Due to the Earth's rotation, the Coriolis force deflects moving fluids (winds and ocean currents) to the right in the Northern Hemisphere and to the left in the Southern Hemisphere (Ferrel's Law). Statement 2 is incorrect: Cold ocean currents flow from *polar/high latitudes* towards *equatorial/low latitudes* (bringing cold water to lower latitudes), whereas warm ocean currents flow from equatorial regions towards polar regions."
+      "answerIndex": 2,
+      "explanation": "Both statements are correct. The Nayankara system was the cornerstone of Vijayanagara provincial administration where Nayakas maintained army contingents in return for Amaram (land grants). The Ayagar system was the traditional village administration scheme composed of 12 functionaries (Ayagars) who were granted tax-free lands (Manyams) held hereditarily."
     },
     {
-      "date": "19 Dec 2026",
-      "tag": "Polity · Static / PYQ",
-      "q": "Which of the following constitutional provisions guarantees protection against double jeopardy and self-incrimination in India?",
+      "date": "20 Dec 2026",
+      "tag": "Geography · Physical Geography",
+      "q": "Consider the following tributaries of the Cauvery River:\n1. Bhavani\n2. Hemavati\n3. Arkavathy\n4. Kabini\n\nWhich of the above are left-bank tributaries of the Cauvery River?",
       "options": [
-        "A. Article 14",
-        "B. Article 20",
-        "C. Article 21",
-        "D. Article 22"
+        "A. 1 and 4 only",
+        "B. 2 and 3 only",
+        "C. 1, 2 and 3 only",
+        "D. 2, 3 and 4 only"
       ],
       "answerIndex": 1,
-      "explanation": "Option B is correct: Article 20 of the Constitution of India provides protection in respect of conviction for offenses. Article 20(2) bars double jeopardy (no person shall be prosecuted and punished for the same offense more than once), and Article 20(3) protects against self-incrimination (no person accused of any offense shall be compelled to be a witness against himself)."
+      "explanation": "Hemavati, Shimsha, and Arkavathy are the major left-bank tributaries of the Cauvery River. Harangi, Lakshmantirtha, Kabini, Suvarnavati, Bhavani, Noyyal, and Amaravati are right-bank tributaries of the Cauvery."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Environment & Ecology · Governance",
+      "q": "With reference to the Wildlife (Protection) Amendment Act, 2022 in India, consider the following statements:\n1. The amendment reduced the total number of schedules under the Wildlife (Protection) Act, 1972 from six to four.\n2. Schedule IV of the amended Act is specifically dedicated to plant and animal species listed under CITES (Convention on International Trade in Endangered Species of Wild Fauna and Flora).\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct. The 2022 Amendment consolidated schedules from 6 to 4: Schedule I (highest protection for wild animals), Schedule II (lesser protection), Schedule III (protected plants), and Schedule IV (specimens listed under the Appendices of CITES)."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Economy · Macroeconomics",
+      "q": "Consider the following statements regarding Capital Account Convertibility in India:\n1. Full Capital Account Convertibility refers to the freedom to convert local financial assets into foreign financial assets and vice versa at market-determined exchange rates.\n2. The S.S. Tarapore Committees constituted by the Reserve Bank of India laid down recommended frameworks and preconditions for capital account convertibility.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct. Capital Account Convertibility allows unrestricted conversion of domestic currency into foreign assets/currency and vice-versa. RBI constituted the Tarapore Committee on Capital Account Convertibility in 1997 and 2006 to establish financial sector preconditions (such as fiscal deficit targets, low inflation, and non-performing asset limits)."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Science & Tech · Quantum Tech",
+      "q": "With reference to Quantum Key Distribution (QKD), consider the following statements:\n1. It utilizes principles of quantum mechanics, such as quantum superposition and photon entanglement, to create secret random cryptographic keys.\n2. Any attempt by an eavesdropper to measure or intercept the quantum key fundamentally disturbs the quantum states, immediately alerting the communicating parties.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct. QKD is a secure communication method that uses quantum mechanics to encrypt and transmit keys. According to the No-Cloning Theorem and Heisenberg's Uncertainty Principle, any measurement or interception by an eavesdropper collapses/alters the quantum state of the photons, detecting eavesdropping instantly."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Science & Tech · Biotechnology",
+      "q": "Consider the following statements regarding CRISPR-Cas9 gene editing technology:\n1. Cas9 is a bacterial enzyme that functions as molecular scissors to cut target strands of DNA.\n2. A synthetic guide RNA (gRNA) sequence directs the Cas9 enzyme to the specific genomic locus intended for editing.\n3. This technology can be utilized for precise genetic modifications in microbes, plants, animals, and human cells.\n\nHow many of the statements given above are correct?",
+      "options": [
+        "A. Only one",
+        "B. Only two",
+        "C. All three",
+        "D. None"
+      ],
+      "answerIndex": 2,
+      "explanation": "All three statements are correct. CRISPR-Cas9 uses a guide RNA (gRNA) to target a specific sequence of DNA, where the Cas9 endonuclease acts as molecular scissors to cut the DNA strand. It enables precise editing across micro-organisms, plant genomes, animal models, and human therapeutic applications."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Geography · Climatology",
+      "q": "Consider the following statements regarding the Indian Ocean Dipole (IOD):\n\nStatement-I: A positive Indian Ocean Dipole (IOD) event generally enhances rainfall over the Indian subcontinent during the Southwest monsoon season.\nStatement-II: During a positive IOD phase, the western Indian Ocean near the East African coast becomes abnormally warmer than the eastern Indian Ocean near Indonesia.\n\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "A. Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+        "B. Both Statement-I and Statement-II are correct but Statement-II is NOT the correct explanation for Statement-I",
+        "C. Statement-I is correct but Statement-II is incorrect",
+        "D. Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answerIndex": 0,
+      "explanation": "Both statements are correct, and Statement-II correctly explains Statement-I. Positive IOD involves warmer sea surface temperatures in the western Indian Ocean (near Africa) compared to the eastern Indian Ocean (near Sumatra/Indonesia). This warmth drives rising air currents, increased convection, and enhanced moisture transport towards the Indian subcontinent, boosting southwest monsoon rainfall."
+    },
+    {
+      "date": "20 Dec 2026",
+      "tag": "Polity · National Security",
+      "q": "Consider the following statements regarding the Border Security Force (BSF) in India:\n1. The Border Security Force is a Central Armed Police Force (CAPF) functioning under the administrative control of the Union Ministry of Home Affairs.\n2. Under the Border Security Force Act and notifications issued under the Code of Criminal Procedure (CrPC), designated BSF officers are empowered to exercise powers of search, seizure, and arrest in specified border belts.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct. BSF is one of the seven CAPFs under the Ministry of Home Affairs tasked with guarding India's land borders with Pakistan and Bangladesh. Under the BSF Act and MHA notifications under CrPC, Passport Act, and NDPS Act, BSF personnel carry out arrest, search, and seizure powers within specified territorial belts along international borders."
     }
   ],
   "sources": [
+    {
+      "title": "RBI (19 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225"
+    },
     {
       "title": "RBI (19 Dec 2026)",
       "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224"
@@ -304,28 +308,24 @@
       "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216"
     },
     {
-      "title": "RBI (18 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64215"
+      "title": "The Hindu (20 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/winter-session-of-parliament-all-party-meeting-new-delhi-bjp-opposition-parties-december-20-2026/article71837477.ece"
     },
     {
-      "title": "The Hindu (19 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece"
+      "title": "The Hindu (20 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/uttar-pradesh/medical-equipment-irregularities-case-allahabad-high-court-directs-registrar-general-to-keep-bhu-enquiry-reports-in-custody/article71837467.ece"
     },
     {
-      "title": "The Hindu (19 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/clat-2027-candidates-demand-re-test-after-allegations-of-answer-key-errors/article71832574.ece"
+      "title": "The Hindu (20 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/west-bengal/why-has-abhishek-banerjees-remark-upset-the-judiciary-explained/article71834290.ece"
     },
     {
-      "title": "The Hindu (19 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/karnataka/programme-to-mark-99th-year-of-manusmriti-burning-in-kalaburagi-on-december-25/article71831437.ece"
+      "title": "The Hindu (20 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea/article71837434.ece"
     },
     {
-      "title": "The Hindu (19 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-persons/article71834136.ece"
-    },
-    {
-      "title": "The Hindu (19 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/cities/puducherry/film-producer-ravindran-among-three-arrested-in-884-crore-puducherry-dental-college-cyber-fraud/article71829864.ece"
+      "title": "The Hindu (20 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/modi-government-should-have-ministry-of-targeting-opposition-sibal-after-fir-against-sonia/article71837334.ece"
     }
   ]
 }
