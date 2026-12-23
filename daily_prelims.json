@@ -1,27 +1,40 @@
 {
-  "dateKey": "2026-12-22",
-  "displayDate": "22 Dec 2026",
-  "rangeLabel": "22 Nov 2026 – 22 Dec 2026",
-  "builtOn": "22 Dec 2026",
+  "dateKey": "2026-12-23",
+  "displayDate": "23 Dec 2026",
+  "rangeLabel": "23 Nov 2026 – 23 Dec 2026",
+  "builtOn": "23 Dec 2026",
   "theme": "Daily 6 AM Mixed GS + Current Affairs",
   "questions": [
     {
-      "date": "22 Dec 2026",
-      "tag": "Polity · Current Affairs",
-      "q": "With reference to the nomination of members to the Jammu and Kashmir Legislative Assembly under the provisions of the Jammu and Kashmir Reorganisation Act, 2019, consider the following statements:\n1. The Lieutenant Governor of the Union Territory is empowered to nominate members to the Legislative Assembly to provide representation to specific disadvantaged communities.\n2. These nominated members possess the same voting rights in the election of the President of India as elected members of the Legislative Assembly.\n3. The total strength of the Legislative Assembly after such nominations includes both elected and nominated seats for determining the majority mark for forming the government.\nWhich of the statements given above are correct?",
+      "date": "23 Dec 2026",
+      "tag": "Economy · Current Affairs",
+      "q": "Consider the following statements regarding the Variable Rate Repo (VRR) auctions conducted by the Reserve Bank of India:\n1. VRR auctions are primarily used by the central bank to inject liquidity into the banking system under the Liquidity Adjustment Facility (LAF).\n2. The cut-off rate in a VRR auction is ex-ante fixed by the RBI, unlike the fixed-rate repo where banks bid at market-determined rates.\nWhich of the statements given above is/are correct?",
       "options": [
-        "A. 1 and 3 only",
-        "B. 2 and 3 only",
-        "C. 1 and 2 only",
-        "D. 1, 2 and 3"
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
       ],
       "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Under the Jammu and Kashmir Reorganisation Act, 2019, the LG can nominate members to represent specific groups (such as Kashmiri migrants or displaced persons) as amended or structured under statutory provisions. Statement 2 is incorrect: Nominated members of State or UT Legislative Assemblies do not participate in the electoral college for the election of the President of India (only elected members do, as per Article 54). Statement 3 is correct: The inclusion of nominated members alters the total formal strength of the House, thereby raising the absolute majority threshold required for proving a majority."
+      "explanation": "Statement 1 is correct: Variable Rate Repo (VRR) auctions are deployed by the RBI to manage liquidity conditions and inject short-term funds into the banking system under the LAF window. Statement 2 is incorrect: In a VRR auction, the rate is market-determined through bidding by banks (the amount and rate are quoted by banks, and RBI decides the cut-off rate), whereas the traditional repo rate is a policy rate ex-ante fixed by the Monetary Policy Committee (MPC)."
     },
     {
-      "date": "22 Dec 2026",
-      "tag": "Economy · Current Affairs",
-      "q": "Consider the following statements regarding the Variable Rate Repo (VRR) auctions conducted by the Reserve Bank of India (RBI):\n1. VRR auctions are primarily used by the RBI to inject short-term liquidity into the banking system at a rate determined by the market through competitive bidding.\n2. Unlike the fixed-rate repo window under the Liquidity Adjustment Facility (LAF), VRR allows the central bank to manage liquidity surpluses or deficits with specific tenors ranging from overnight to several days.\nWhich of the statements given above is/are correct?",
+      "date": "Static / PYQ",
+      "tag": "Polity · Static",
+      "q": "With reference to the Indian Parliamentary system, consider the following statements:\n1. A Bill pending in the Lok Sabha lapses on its prorogation.\n2. A Bill pending in the Rajya Sabha, which has not been passed by the Lok Sabha, lapses if the Lok Sabha is dissolved.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 3,
+      "explanation": "Statement 1 is incorrect: Prorogation of a House does not affect the pending bills or any other business pending before the House; only dissolution of the Lok Sabha causes bills to lapse under certain conditions. Statement 2 is incorrect: A bill pending in the Rajya Sabha which has not been passed by the Lok Sabha does NOT lapse on the dissolution of the Lok Sabha."
+    },
+    {
+      "date": "23 Dec 2026",
+      "tag": "Geography · Culture",
+      "q": "Consider the following statements regarding the Dhimsa dance, often seen in news relating to tribal cultural heritage:\n1. It is a traditional tribal dance predominantly performed in the hilly tracts of the Eastern Ghats region.\n2. Both men and women participate in this dance, which is usually performed during community festivals and weddings.\nWhich of the statements given above is/are correct?",
       "options": [
         "A. 1 only",
         "B. 2 only",
@@ -29,38 +42,103 @@
         "D. Neither 1 nor 2"
       ],
       "answerIndex": 2,
-      "explanation": "Both statements are correct. The RBI uses Variable Rate Repo (VRR) and Variable Rate Reverse Repo (VRRR) auctions as part of its Liquidity Adjustment Facility (LAF) toolkit to manage liquidity conditions more flexibly than fixed-rate operations. In VRR, banks bid for funds at varying rates, and allotments are made at cut-off rates discovered through competitive bidding, helping absorb or inject liquidity across varied tenors."
+      "explanation": "Both statements are correct. Dhimsa is an authentic tribal folk dance performed mainly by the native tribes (such as the Bagatas, Porjas, and Konda Doras) of the Ananthagiri and Araku valley regions in the Eastern Ghats (Andhra Pradesh and Odisha borderlands). It is characterized by community participation where both men and women form lines or circles holding hands."
     },
     {
-      "date": "22 Dec 2026",
-      "tag": "Environment & Ecology · Current Affairs",
-      "q": "Consider the following statements regarding the National Tiger Conservation Authority (NTCA):\n1. It is a statutory body established under the provisions of the Wildlife (Protection) Act, 1972.\n2. Its mandate is restricted strictly to notified Tiger Reserves and it has no legal locus standi in surrounding tiger corridors or non-reserve landscapes.\n3. The Prime Minister serves as the Chairperson of the NTCA.\nHow many of the statements given above are correct?",
+      "date": "Static / PYQ",
+      "tag": "Environment & Ecology · Static",
+      "q": "Which of the following protected areas is well-known for being the natural habitat of the endangered Sangai (brow-antlered deer), which lives on floating biomass locally known as 'phumdis'?",
+      "options": [
+        "A. Nokrek National Park",
+        "B. Keibul Lamjao National Park",
+        "C. Manas National Park",
+        "D. Namdapha National Park"
+      ],
+      "answerIndex": 1,
+      "explanation": "Keibul Lamjao National Park, situated in Manipur, is the only floating national park in the world. It is located on Loktak Lake and is famous as the last natural refuge of the endangered Sangai deer (Rucervus eldii eldii), which thrives on the unique floating vegetative and organic mass called phumdis."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Science & Tech · Static",
+      "q": "Consider the following statements regarding 'Light Emitting Diodes' (LEDs) commonly used in modern electronics:\n1. LEDs operate on the principle of electroluminescence in semiconductor materials.\n2. White light LEDs typically combine a blue LED chip with a yellow phosphor coating.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct. LEDs are semiconductor devices that emit light when an electric current passes through them, utilizing electroluminescence. Commercial white LEDs are commonly fabricated by coating a high-efficiency blue indium gallium nitride (InGaN) LED with a yellow phosphor (like yttrium aluminum garnet - YAG), where the combination of blue and yellow light creates the perception of white light."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "History & Culture · Static",
+      "q": "With reference to the art and architectural history of ancient India, which one of the following terms refers to the massive gateway structures leading into temple complexes, particularly prominent in South Indian temple architecture?",
+      "options": [
+        "A. Vimana",
+        "B. Gopuram",
+        "C. Mandapa",
+        "D. Amalaka"
+      ],
+      "answerIndex": 1,
+      "explanation": "Gopurams are monumental entrance towers, usually ornate, at the entrance of a temple compound, especially associated with the Dravidian architecture of Southern India. Vimana refers to the structure over the sanctum sanctorum; Mandapa is a pillared hall for public rituals; and Amalaka is the disk-like stone crowning the top of a North Indian shikhara."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "International Relations · Static",
+      "q": "The term 'Golden Triangle', frequently appearing in international narcotics control reports, refers to the opium-producing region overlapping the borders of which of the following countries?",
+      "options": [
+        "A. Iran, Afghanistan, and Pakistan",
+        "B. Myanmar, Laos, and Thailand",
+        "C. Colombia, Peru, and Bolivia",
+        "D. Lebanon, Syria, and Turkey"
+      ],
+      "answerIndex": 1,
+      "explanation": "The Golden Triangle is the area where the borders of Myanmar, Laos, and Thailand meet at the confluence of the Ruak and Mekong rivers. Historically, it has been one of the largest opium-producing regions in Asia and a major source for global illicit drug trafficking."
+    },
+    {
+      "date": "23 Dec 2026",
+      "tag": "Polity · Current Affairs",
+      "q": "Consider the following statements with reference to the Foreign Exchange Management Act (FEMA) in India:\n1. FEMA replaced the older Foreign Exchange Regulation Act (FERA) to facilitate external trade and promote orderly development of foreign exchange markets.\n2. Offences under FEMA are treated as civil offences rather than criminal offences, unlike its predecessor FERA.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct. Enacted in 1999 (effective from June 2000), FEMA replaced FERA, shifting the policy stance from stringent control to management of foreign exchange. Under FEMA, violations are civil offenses handled through monetary penalties, whereas under FERA, violations were treated as criminal offences carrying imprisonment."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Economy · Static",
+      "q": "What is the primary objective of introducing 'MCLR' (Marginal Cost of Funds based Lending Rate) by the Reserve Bank of India for commercial banks?",
+      "options": [
+        "A. To ensure that banks maintain a higher Statutory Liquidity Ratio during inflationary pressures",
+        "B. To improve the transmission of policy rate changes to lending rates charged to ultimate borrowers",
+        "C. To replace the Cash Reserve Ratio with a dynamic provisioning framework",
+        "D. To regulate foreign institutional investments in corporate debt instruments"
+      ],
+      "answerIndex": 1,
+      "explanation": "MCLR was introduced by the RBI in 2016 to replace the base rate system with the objective of improving the transmission of policy repo rate cuts into the lending rates offered by banks to borrowers, ensuring transparency and timely adjustments."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Environment & Ecology · Static",
+      "q": "Consider the following international conventions and protocols:\n1. Nagoya Protocol on Access to Genetic Resources and the Fair and Equitable Sharing of Benefits Arising from their Utilization\n2. Cartagena Protocol on Biosafety to the Convention on Biological Diversity\n3. Minamata Convention on Mercury\nHow many of the above are legally binding international instruments?",
       "options": [
         "A. Only one",
         "B. Only two",
         "C. All three",
         "D. None"
       ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: The NTCA is a statutory body constituted under Section 38L of the Wildlife (Protection) Act, 1972, amended in 2006. Statement 2 is incorrect: The NTCA also monitors tiger presence, corridors, and landscape connectivity outside notified tiger reserves (as observed in regions like Mekedatu). Statement 3 is incorrect: The Union Minister for Environment, Forest and Climate Change serves as the Chairperson of the NTCA, while the Minister of State is the Vice-Chairperson."
+      "answerIndex": 2,
+      "explanation": "All three are legally binding international treaties. The Cartagena and Nagoya Protocols are supplementary agreements under the legally binding Convention on Biological Diversity (CBD). The Minamata Convention is a distinct global treaty designed to protect human health and the environment from anthropogenic emissions and releases of mercury."
     },
     {
-      "date": "22 Dec 2026",
-      "tag": "Science & Tech · Current Affairs",
-      "q": "Consider the following oceanographic models used in meteorological forecasting:\n1. Global Ocean Data Assimilation System (GODAS)\n2. Hybrid Coordinate Ocean Model (HYCOM)\n3. Regional Ocean Modelling System (ROMS)\nWhich of the above models are frequently evaluated by scientific institutions like INCOIS for estimating Tropical Cyclone Heat Potential (TCHP) and cyclone intensification?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 3,
-      "explanation": "All three models—GODAS, HYCOM, and ROMS—are prominent ocean-atmosphere numerical models used by oceanographic institutions (such as INCOIS) for marine forecasting, tracking upper-ocean thermal structures, and estimating Tropical Cyclone Heat Potential (TCHP) to predict cyclone intensification."
-    },
-    {
-      "date": "22 Dec 2026",
-      "tag": "Polity · Static / PYQ",
-      "q": "Consider the following statements regarding the Supreme Court of India:\n1. The maximum sanctioned strength of the Supreme Court, including the Chief Justice of India, is fixed permanently by the Constitution of India.\n2. Parliament is empowered by law to regulate the constitution, jurisdiction, and powers of the Supreme Court.\nWhich of the statements given above is/are correct?",
+      "date": "Static / PYQ",
+      "tag": "Geography · Static",
+      "q": "Consider the following statements regarding oceanic trenches:\n1. Oceanic trenches are typically formed along divergent plate boundaries where sea-floor spreading occurs.\n2. The Mariana Trench, the deepest part of the world's oceans, is located in the Pacific Ocean.\nWhich of the statements given above is/are correct?",
       "options": [
         "A. 1 only",
         "B. 2 only",
@@ -68,205 +146,159 @@
         "D. Neither 1 nor 2"
       ],
       "answerIndex": 1,
-      "explanation": "Statement 1 is incorrect: Article 124(1) of the Constitution states that there shall be a Supreme Court of India consisting of a Chief Justice of India and, until Parliament by law prescribes a larger number, of not more than seven other judges. The Constitution does not fix the maximum strength permanently; Parliament enacts laws (Supreme Court (Number of Judges) Amendment Acts) to alter the sanctioned strength. Statement 2 is correct: Article 140 and various constitutional provisions empower Parliament to regulate its jurisdiction and powers."
+      "explanation": "Statement 1 is incorrect: Oceanic trenches are narrow, deep depressions formed along convergent plate boundaries (specifically subduction zones), where one tectonic plate plunges beneath another. Statement 2 is correct: The Mariana Trench is situated in the western Pacific Ocean and contains Challenger Deep, the deepest known point on Earth."
     },
     {
-      "date": "22 Dec 2026",
-      "tag": "Economy · Static / PYQ",
-      "q": "In the context of the Indian money market, which of the following best describes 'Triparty Repo' (TREP)?",
+      "date": "Static / PYQ",
+      "tag": "Science & Tech · Static",
+      "q": "In the context of modern biotechnology, what is the application of the 'CRISPR-Cas9' technology?",
       "options": [
-        "A. A repo contract where a third party acts as an intermediary between the borrower and lender, handling collateral management and settlement.",
-        "B. An agreement between three commercial banks to pool their reserves to meet the Cash Reserve Ratio (CRR) requirements.",
-        "C. A monetary policy instrument used exclusively by the RBI to lend foreign exchange reserves to domestic corporate entities.",
-        "D. A short-term loan facility provided by international financial institutions directly to state governments."
+        "A. Production of synthetic biofuels from microalgae",
+        "B. Targeted genome editing and gene modification",
+        "C. Rapid sequencing of ancient DNA fragments",
+        "D. Real-time monitoring of greenhouse gas emissions in forests"
+      ],
+      "answerIndex": 1,
+      "explanation": "CRISPR-Cas9 is a revolutionary gene-editing tool derived from the natural defense systems of bacteria. It allows scientists to alter DNA sequences and modify gene function with high precision by cutting specific strands of DNA and enabling targeted insertions or deletions."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "History & Culture · Static",
+      "q": "With reference to the Indian freedom struggle, the 'Lahore Session' of the Indian National Congress in 1929 is historically significant for which of the following reasons?",
+      "options": [
+        "A. Adoption of the resolution for 'Purna Swaraj' (Complete Independence)",
+        "B. Merger of the Moderate and Extremist factions within the Congress",
+        "C. Launch of the Non-Cooperation Movement under Mahatma Gandhi",
+        "D. Acceptance of the communal representation formula for provincial legislatures"
       ],
       "answerIndex": 0,
-      "explanation": "Triparty Repo (TREP) is a type of repo contract where a third party (such as the Clearing Corporation of India Limited - CCIL) acts as an intermediary between the two parties to the repo, taking care of administrative and management duties like collateral selection, custody, and settlement."
+      "explanation": "The Lahore Session of the INC held in December 1929 under the presidency of Jawaharlal Nehru is historic because it passed the 'Purna Swaraj' resolution, declaring complete independence as India's ultimate political goal, and hoisted the tricolor flag on the banks of the Ravi River."
     },
     {
-      "date": "22 Dec 2026",
-      "tag": "Environment & Ecology · Static / PYQ",
-      "q": "What is the primary ecological significance of 'Tropical Cyclone Heat Potential' (TCHP) compared to just measuring sea surface temperature (SST) in cyclone forecasting?",
+      "date": "Static / PYQ",
+      "tag": "Polity · Static",
+      "q": "Which of the following constitutional bodies are explicitly mentioned in the Constitution of India?\n1. National Human Rights Commission\n2. Finance Commission\n3. National Commission for Scheduled Tribes\n4. Goods and Services Tax Council\nHow many of the above are constitutional bodies?",
       "options": [
-        "A. TCHP measures the heat content of the upper ocean layer down to the depth of the 26°C isotherm, accounting for subsurface warmth that prevents cooling when a cyclone churns waters.",
-        "B. TCHP measures atmospheric humidity levels directly above the eye of the storm prior to landfall.",
-        "C. TCHP calculates the exact wind shear velocity vector interacting with ocean currents.",
-        "D. TCHP determines the chemical composition and salinity variations of coastal mangroves."
+        "A. Only one",
+        "B. Only two",
+        "C. Only three",
+        "D. All four"
+      ],
+      "answerIndex": 2,
+      "explanation": "Only three of the above are constitutional bodies. The Finance Commission (Article 280), National Commission for Scheduled Tribes (Article 338A), and GST Council (Article 279A) are established under specific provisions of the Constitution. The National Human Rights Commission (NHRC) is a statutory body established under the Protection of Human Rights Act, 1993."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Economy · Static",
+      "q": "Consider the following items that are included in the calculation of India's Balance of Payments (BoP):\n1. Remittances from Indian citizens working abroad\n2. External commercial borrowings by Indian corporations\n3. Foreign Portfolio Investment (FPI) inflows in domestic stock markets\nHow many of the above items are recorded under the 'Capital Account' of the Balance of Payments?",
+      "options": [
+        "A. Only one",
+        "B. Only two",
+        "C. All three",
+        "D. None"
+      ],
+      "answerIndex": 1,
+      "explanation": "Remittances from abroad are classified under the 'Current Account' (specifically under secondary income/transfer payments). External commercial borrowings and Foreign Portfolio Investment (FPI) inflows represent international capital transactions affecting assets and liabilities, and are therefore recorded under the 'Capital Account' (and Financial Account). Thus, only two are in the Capital Account."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Environment & Ecology · Static",
+      "q": "What is the primary purpose of the 'Bonn Convention' (Convention on the Conservation of Migratory Species of Wild Animals)?",
+      "options": [
+        "A. To regulate international trade in endangered flora and fauna species",
+        "B. To conserve terrestrial, aquatic, and avian migratory species across their global ranges",
+        "C. To prevent marine pollution caused by dumping of industrial wastes",
+        "D. To phase out the production of ozone-depleting chlorofluorocarbons"
+      ],
+      "answerIndex": 1,
+      "explanation": "The Bonn Convention is an intergovernmental treaty under the aegis of the United Nations Environment Programme concerned with the conservation of wildlife and habitats on a global scale, specifically targeting the protection of migratory animals across national jurisdictional boundaries."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Geography · Static",
+      "q": "Consider the following pairs of mountain passes and their corresponding locations/regions:\n1. Zoji La : Zanskar Range\n2. Shipki La : Pir Panjal Range\n3. Nathu La : Sikkim Himalaya\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "A. Only one pair",
+        "B. Only two pairs",
+        "C. All three pairs",
+        "D. None of the pairs"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pair 1 is correct: Zoji La is a high mountain pass in Ladakh, cutting through the Zanskar range. Pair 2 is incorrect: Shipki La is located on the India-China border in Himachal Pradesh (Sutlej gorge), not the Pir Panjal range. Pair 3 is correct: Nathu La is a mountain pass connecting Sikkim with China's Tibet Autonomous Region in the Eastern Himalaya. Thus, only two pairs are correct."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Science & Tech · Static",
+      "q": "Consider the following statements regarding 'Heavy Water' (Deuterium Oxide) used in nuclear reactors:\n1. It is used primarily as a moderator to slow down fast neutrons produced during nuclear fission.\n2. Unlike ordinary water, heavy water occurs naturally in oceans and rivers in pure unmixed form.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
       ],
       "answerIndex": 0,
-      "explanation": "Sea Surface Temperature (SST) only measures the very top layer of the ocean. When a severe tropical cyclone passes over, it stirs up the ocean and can bring up colder water from below, which normally weakens the storm. TCHP integrates the temperature of the water column down to the 26°C isotherm, revealing whether deep warm water exists to sustain or intensify the cyclone."
+      "explanation": "Statement 1 is correct: Heavy water is an effective moderator because deuterium nuclei slow down neutrons efficiently without absorbing them excessively, allowing a sustained chain reaction with natural uranium. Statement 2 is incorrect: Heavy water does not occur naturally in pure unmixed form; it is present in very small concentrations (about 1 part in 41,000) in ordinary natural water and must be extracted through complex industrial separation processes."
     },
     {
-      "date": "22 Dec 2026",
-      "tag": "Geography · Static / PYQ",
-      "q": "Consider the following river basins in Southern India:\n1. Cauvery\n2. Pennar\n3. Palk Bay river systems\n4. Periyar\nWhich of the above are classified as east-flowing rivers draining into the Bay of Bengal?",
+      "date": "Static / PYQ",
+      "tag": "History & Culture · Static",
+      "q": "With reference to the socio-religious reform movements in 19th-century India, who among the following founded the 'Atmiya Sabha' in Calcutta to propagate monotheistic ideals of Vedanta and campaign against social evils?",
       "options": [
-        "A. 1 and 2 only",
-        "B. 1, 2 and 4 only",
-        "C. 3 and 4 only",
+        "A. Keshab Chandra Sen",
+        "B. Raja Ram Mohan Roy",
+        "C. Debendranath Tagore",
+        "D. Dayanand Saraswati"
+      ],
+      "answerIndex": 1,
+      "explanation": "Raja Ram Mohan Roy founded the Atmiya Sabha in 1815 in Calcutta as a philosophical discussion circle to campaign against idolatry, caste rigidities, and prevalent social practices like Sati, marking the early beginning of modern socio-religious reform movements in India."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "International Relations · Static",
+      "q": "Which of the following countries share a land border with Myanmar (Burma)?\n1. Bangladesh\n2. Thailand\n3. Vietnam\n4. Laos\nSelect the correct answer using the code given below:",
+      "options": [
+        "A. 1, 2 and 4 only",
+        "B. 1 and 3 only",
+        "C. 2, 3 and 4 only",
         "D. 1, 2, 3 and 4"
       ],
       "answerIndex": 0,
-      "explanation": "The Cauvery and Pennar are major east-flowing rivers originating in the Western Ghats and Eastern Ghats respectively, draining into the Bay of Bengal. The Periyar is a west-flowing river draining into the Arabian Sea. Thus, 1 and 2 are east-flowing."
-    },
-    {
-      "date": "22 Dec 2026",
-      "tag": "History & Culture · Static / PYQ",
-      "q": "Consider the following statements regarding historical regional anthems, linguistic expressions, and literary heritage in South India:\n1. Classical Tamil poetry and regional literary works have historically held protected status under various state cultural protocols.\n2. The incorporation of regional invocations or state songs in official academic convocations is regulated entirely by executive orders of the Union Ministry of Education.\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Regional literary and classical works (such as Tamil Thai Vazhthu in Tamil Nadu) hold deep cultural and institutional significance in state-run domains. Statement 2 is incorrect: State universities fall under the State List (List II of Seventh Schedule) or are governed by State legislations where the Governor acts as Chancellor, and protocol matters like state songs are decided by State authorities rather than being exclusively mandated by Union Ministry executive orders."
-    },
-    {
-      "date": "22 Dec 2026",
-      "tag": "Science & Tech · Static / PYQ",
-      "q": "Which of the following best describes the term 'Data Assimilation', often referenced in numerical weather prediction and ocean modeling?",
-      "options": [
-        "A. The process of combining real-time observational data with mathematical model outputs to provide an accurate estimate of the true state of a system.",
-        "B. The long-term storage of climate archives in secure government cloud servers.",
-        "C. The compression of high-resolution satellite imagery into lightweight vector formats.",
-        "D. The conversion of analog meteorological sensor signals into digital binary code."
-      ],
-      "answerIndex": 0,
-      "explanation": "Data assimilation is a mathematical and computational technique that blends real-world observations (from satellites, buoys, radars) with numerical model forecasts to generate the most accurate possible starting point (initial conditions) for predicting future states of the atmosphere or ocean."
-    },
-    {
-      "date": "22 Dec 2026",
-      "tag": "Polity · Static / PYQ",
-      "q": "With reference to the Governor of a State in India, consider the following statements:\n1. The Governor has the power to reserve certain types of Bills passed by the State Legislature for the consideration of the President of India.\n2. When acting as the Chancellor of state-run universities, the Governor exercises executive powers derived strictly from the Union list of the Constitution.\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Under Article 200 of the Constitution, the Governor may reserve a Bill for the consideration of the President. Statement 2 is incorrect: Education (including universities) falls under the Concurrent List, and the Governor's role as Chancellor is established by specific State university acts passed by the State Legislature, not by the Union list."
-    },
-    {
-      "date": "22 Dec 2026",
-      "tag": "Economy · Static / PYQ",
-      "q": "What is the primary purpose of 'Dated Securities' issued by the Government of India?",
-      "options": [
-        "A. To finance the fiscal deficit of the government through medium-to-long-term borrowing instruments bearing fixed or floating coupon rates.",
-        "B. To provide short-term liquidity to commercial banks facing temporary cash crunches overnight.",
-        "C. To regulate foreign exchange reserves and maintain parity in the rupee-dollar exchange rate.",
-        "D. To fund microfinance institutions directly without routing through the banking sector."
-      ],
-      "answerIndex": 0,
-      "explanation": "Dated securities are long-term instruments (with a tenor exceeding one year, up to 40 years) issued by the Central Government or State Governments to raise debt from the market to bridge fiscal deficits."
-    },
-    {
-      "date": "22 Dec 2026",
-      "tag": "Environment & Ecology · Static / PYQ",
-      "q": "Consider the following protected species and their conservation status under the Wildlife (Protection) Act, 1972 (as amended):\n1. Panthera tigris (Tiger)\n2. Platanista gangetica (Ganges River Dolphin)\n3. Crocodylus palustris (Mugger Crocodile)\nWhich of the above are listed under Schedule I of the Wildlife (Protection) Act, 1972, affording them the highest degree of legal protection?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 3,
-      "explanation": "All three species—the Tiger, the Ganges River Dolphin, and the Mugger Crocodile—are accorded the highest level of strict legal protection under Schedule I of the Wildlife (Protection) Act, 1972, prohibiting any form of hunting, trade, or commercial exploitation."
-    },
-    {
-      "date": "22 Dec 2026",
-      "tag": "Geography · Static / PYQ",
-      "q": "Which of the following river basins is internationally recognized as a 'deficit river basin' in terms of water availability relative to heavy agricultural and urban demands, frequently giving rise to interstate water disputes?",
-      "options": [
-        "A. Cauvery River Basin",
-        "B. Brahmaputra River Basin",
-        "C. Barak River Basin",
-        "D. Mahanadi River Basin"
-      ],
-      "answerIndex": 0,
-      "explanation": "The Cauvery basin is characterized as a water-deficit basin because its heavy utilization for intensive agriculture (such as paddy cultivation in Karnataka and Tamil Nadu) and drinking water far exceeds its dependable natural yield, leading to prolonged interstate disputes."
-    },
-    {
-      "date": "22 Dec 2026",
-      "tag": "History & Culture · Static / PYQ",
-      "q": "Consider the following statements regarding citizenship acquisition in India under the Citizenship Act, 1955:\n1. Citizenship by naturalization can be acquired by a foreigner who is ordinarily resident in India for a prescribed period and fulfils qualifications specified in the Third Schedule.\n2. A person who acquires Indian citizenship automatically gains retrospective citizenship rights dating back to their birth or prior residency before naturalization.\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Section 6 of the Citizenship Act, 1955 allows for the acquisition of citizenship by naturalization if the applicant satisfies residency requirements and other conditions under the Third Schedule. Statement 2 is incorrect: Citizenship by naturalization takes effect only from the date on which the certificate of naturalization is granted; it does not apply retrospectively to periods prior to acquiring citizenship."
-    },
-    {
-      "date": "22 Dec 2026",
-      "tag": "Science & Tech · Static / PYQ",
-      "q": "In the context of computer networks and digital security, what does 'Data Assimilation' refer to when distinct from meteorological applications?",
-      "options": [
-        "A. The process of integrating data from multiple disparate databases or sources into a unified, consistent repository.",
-        "B. The encryption of network packets using asymmetric public-key cryptography.",
-        "C. The compression of software binaries to optimize CPU cache performance.",
-        "D. The automated deletion of redundant temporary internet files by operating systems."
-      ],
-      "answerIndex": 0,
-      "explanation": "In information technology and data management, data assimilation (often synonymous with data integration) involves combining data residing in different sources and providing users with a unified view of these data. (Note: In UPSC style, terms can have multi-disciplinary contexts, but meteorological data assimilation remains paramount)."
-    },
-    {
-      "date": "22 Dec 2026",
-      "tag": "Polity · Static / PYQ",
-      "q": "Consider the following statements regarding the Financial Stability and Development Council (FSDC):\n1. It is a statutory body established by an Act of Parliament under the Ministry of Finance.\n2. The Union Finance Minister acts as the Chairperson of the FSDC.\n3. It monitors macroprudential supervision of the economy and financial sector stability.\nWhich of the statements given above are correct?",
-      "options": [
-        "A. 2 and 3 only",
-        "B. 1 and 2 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is incorrect: The FSDC is NOT a statutory body; it was set up by an executive resolution of the Government of India in 2010. Statement 2 is correct: The Union Finance Minister is the Chairperson of the FSDC. Statement 3 is correct: Its key objectives include macroprudential supervision, financial stability, financial literacy, and inter-regulatory coordination."
-    },
-    {
-      "date": "22 Dec 2026",
-      "tag": "Economy · Static / PYQ",
-      "q": "What is the implication of a central bank conducting a 'Variable Rate Repo' (VRR) auction at a cutoff rate significantly higher than the policy repo rate?",
-      "options": [
-        "A. It indicates tight liquidity conditions in the banking system, where banks are willing to bid higher interest rates to secure short-term funds from the central bank.",
-        "B. It signals an expansionary monetary policy stance aimed at lowering commercial lending rates.",
-        "C. It reflects an abundant surplus of liquidity where banks are parking excess funds with the central bank.",
-        "D. It marks the permanent abolishment of the Standing Deposit Facility (SDF)."
-      ],
-      "answerIndex": 0,
-      "explanation": "When the banking system faces tight liquidity (deficit liquidity), banks compete aggressively for funds offered by the central bank through VRR auctions, bidding higher rates up to or above the standard repo rate to meet their liquidity needs."
-    },
-    {
-      "date": "22 Dec 2026",
-      "tag": "Environment & Ecology · Static / PYQ",
-      "q": "With reference to 'Tiger Reserves' in India, consider the following statements:\n1. Tiger Reserves are constituted under the Wildlife (Protection) Act, 1972 on the recommendations of the National Tiger Conservation Authority.\n2. A Tiger Reserve consists strictly of a 'Core/Critical Tiger Habitat' and cannot include any 'Buffer Area' where human activity is permitted.\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Tiger reserves are notified by State Governments on the recommendation of the NTCA under Section 38V of the Wildlife (Protection) Act, 1972. Statement 2 is incorrect: A tiger reserve comprises a core zone (kept free of biotic interference) AND a buffer zone (managed to promote co-existence with tribal/local communities and sustainable use)."
-    },
-    {
-      "date": "22 Dec 2026",
-      "tag": "Geography · Static / PYQ",
-      "q": "Which of the following mountain ranges or physical barriers separates the Cauvery river basin from the Periyar or west-flowing river systems in the southern Western Ghats?",
-      "options": [
-        "A. Anamalai and Cardamom Hills / Nilgiri massif region",
-        "B. Satpura and Vindhyan ranges",
-        "C. Rajmahal Hills and Chota Nagpur Plateau",
-        "D. Zanskar and Ladakh ranges"
-      ],
-      "answerIndex": 0,
-      "explanation": "The Western Ghats, specifically high elevation massifs like the Nilgiris, Anamalai, and Cardamom Hills, act as the major hydrological water divide separating east-flowing river systems like the Cauvery from west-flowing rivers draining into the Arabian Sea."
+      "explanation": "Myanmar shares land borders with India and Bangladesh to the west, China to the north and northeast, and Laos and Thailand to the east and southeast. Vietnam does not share a land border with Myanmar as Laos and Cambodia lie in between. Therefore, options 1, 2, and 4 are correct."
     }
   ],
   "sources": [
+    {
+      "title": "RBI (23 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243"
+    },
+    {
+      "title": "RBI (23 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64242"
+    },
+    {
+      "title": "RBI (23 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64241"
+    },
+    {
+      "title": "RBI (23 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64240"
+    },
+    {
+      "title": "RBI (23 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64239"
+    },
+    {
+      "title": "RBI (22 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64238"
+    },
+    {
+      "title": "RBI (22 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64237"
+    },
+    {
+      "title": "RBI (22 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236"
+    },
     {
       "title": "RBI (22 Dec 2026)",
       "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64235"
@@ -276,56 +308,24 @@
       "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64234"
     },
     {
-      "title": "RBI (22 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233"
+      "title": "The Hindu (23 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/odisha/workers-die-of-suffocation-in-odishas-kandhamal-district-updates/article71847840.ece"
     },
     {
-      "title": "RBI (22 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64232"
+      "title": "The Hindu (23 Dec 2026)",
+      "uri": "https://www.thehindu.com/the-huddle/videos/kannada-cinema-roundtable-how-was-2026-for-sandalwood/article71847848.ece"
     },
     {
-      "title": "RBI (21 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64231"
+      "title": "The Hindu (23 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/maharashtra/the-plan-is-to-transform-mtdc-resorts-into-star-category-properties-suggestions-from-stakeholders-investors-and-experts-will-be-considered-an-official-said/article71847836.ece"
     },
     {
-      "title": "RBI (21 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230"
+      "title": "The Hindu (23 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/andhra-pradesh/students-perform-dhimsa-as-rtc-bus-returns-to-anakapalli-tribal-village-after-a-decade/article71844140.ece"
     },
     {
-      "title": "RBI (21 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64229"
-    },
-    {
-      "title": "RBI (21 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64228"
-    },
-    {
-      "title": "RBI (21 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64226"
-    },
-    {
-      "title": "The Hindu (22 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-sexual-harassment-charges-by-woman-ias-officer-compilation/article71761071.ece"
-    },
-    {
-      "title": "The Hindu (22 Dec 2026)",
-      "uri": "https://www.thehindu.com/videos/jk-assembly-why-are-lgs-5-nominations-controversial-the-hindu-editorial/article71844125.ece"
-    },
-    {
-      "title": "The Hindu (22 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/kerala/pipeline-leak-reported-near-cochin-shipyard-amid-water-shortage-in-kochi/article71844048.ece"
-    },
-    {
-      "title": "The Hindu (22 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/tamil-nadu/tamil-thai-vazhthu-must-be-played-first-during-convocations-of-state-run-universities-justice-n-anand-venkatesh-of-madras-hc/article71841478.ece"
-    },
-    {
-      "title": "The Hindu (22 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/tamil-nadu/crop-failure-pushes-farmer-to-end-life-in-thanjavur-district/article71844036.ece"
-    },
-    {
-      "title": "The Hindu (22 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece"
+      "title": "The Hindu (23 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/punjab/ed-raids-premises-linked-to-punjabi-actor-singer-gippy-grewal/article71847842.ece"
     }
   ]
 }
