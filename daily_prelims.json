@@ -1,105 +1,53 @@
 {
-  "dateKey": "2026-12-23",
-  "displayDate": "23 Dec 2026",
-  "rangeLabel": "23 Nov 2026 – 23 Dec 2026",
-  "builtOn": "23 Dec 2026",
+  "dateKey": "2026-12-24",
+  "displayDate": "24 Dec 2026",
+  "rangeLabel": "24 Nov 2026 – 24 Dec 2026",
+  "builtOn": "24 Dec 2026",
   "theme": "Daily 6 AM Mixed GS + Current Affairs",
   "questions": [
     {
-      "date": "23 Dec 2026",
+      "date": "24 Dec 2026",
       "tag": "Economy · Current Affairs",
-      "q": "Consider the following statements regarding the Variable Rate Repo (VRR) auctions conducted by the Reserve Bank of India:\n1. VRR auctions are primarily used by the central bank to inject liquidity into the banking system under the Liquidity Adjustment Facility (LAF).\n2. The cut-off rate in a VRR auction is ex-ante fixed by the RBI, unlike the fixed-rate repo where banks bid at market-determined rates.\nWhich of the statements given above is/are correct?",
+      "q": "With reference to the money market operations and liquidity management by the Reserve Bank of India (RBI), consider the following statements:\n\n1. Variable Rate Repo (VRR) auctions are conducted by the RBI to inject liquidity into the banking system when liquidity turns into a deficit.\n2. Standalone Primary Dealers are eligible to participate in repo transactions under the Liquidity Adjustment Facility (LAF).\n3. In an underwriting auction for Government Securities, Primary Dealers are paid an underwriting commission set by the RBI.\n\nHow many of the above statements are correct?",
       "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
+        "A. Only one",
+        "B. Only two",
+        "C. All three",
+        "D. None"
       ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Variable Rate Repo (VRR) auctions are deployed by the RBI to manage liquidity conditions and inject short-term funds into the banking system under the LAF window. Statement 2 is incorrect: In a VRR auction, the rate is market-determined through bidding by banks (the amount and rate are quoted by banks, and RBI decides the cut-off rate), whereas the traditional repo rate is a policy rate ex-ante fixed by the Monetary Policy Committee (MPC)."
+      "answerIndex": 2,
+      "explanation": "Statement 1 is correct: Variable Rate Repo (VRR) auctions are market-based instruments used by the RBI under the Liquidity Adjustment Facility (LAF) to inject liquidity into the system when banking liquidity is tight or in deficit.\nStatement 2 is correct: Scheduled Commercial Banks (excluding RRBs) and Standalone Primary Dealers (SPDs) are eligible entities to participate in LAF operations including VRR and Variable Rate Reverse Repo (VRRR).\nStatement 3 is correct: Primary Dealers undertake underwriting commitments for the sale of Government Securities and receive an underwriting commission determined through auctions or cut-off rates set by the RBI."
     },
     {
-      "date": "Static / PYQ",
-      "tag": "Polity · Static",
-      "q": "With reference to the Indian Parliamentary system, consider the following statements:\n1. A Bill pending in the Lok Sabha lapses on its prorogation.\n2. A Bill pending in the Rajya Sabha, which has not been passed by the Lok Sabha, lapses if the Lok Sabha is dissolved.\nWhich of the statements given above is/are correct?",
+      "date": "24 Dec 2026",
+      "tag": "Polity · Current Affairs",
+      "q": "Consider the following statements regarding the National Commission for Minorities (NCM):\n\n1. It is a statutory body established under an Act of Parliament.\n2. While investigating matters related to safeguards for minorities, the Commission has all the powers of a civil court trying a suit.\n3. Currently, six communities—Muslims, Christians, Sikhs, Buddhists, Zoroastrians (Parsis), and Jains—are notified as minority communities at the national level.\n\nWhich of the statements given above are correct?",
       "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
       ],
       "answerIndex": 3,
-      "explanation": "Statement 1 is incorrect: Prorogation of a House does not affect the pending bills or any other business pending before the House; only dissolution of the Lok Sabha causes bills to lapse under certain conditions. Statement 2 is incorrect: A bill pending in the Rajya Sabha which has not been passed by the Lok Sabha does NOT lapse on the dissolution of the Lok Sabha."
+      "explanation": "Statement 1 is correct: The National Commission for Minorities was established as a statutory body under the National Commission for Minorities Act, 1992.\nStatement 2 is correct: Under Section 9(4) of the NCM Act, 1992, the Commission while investigating any matter has all the powers of a civil court trying a suit (e.g., summoning witnesses, requiring discovery of documents, receiving evidence on affidavits).\nStatement 3 is correct: Five communities (Muslims, Christians, Sikhs, Buddhists, Parsis) were notified in 1993, and Jains were added in 2014, making six notified national minority communities."
     },
     {
-      "date": "23 Dec 2026",
-      "tag": "Geography · Culture",
-      "q": "Consider the following statements regarding the Dhimsa dance, often seen in news relating to tribal cultural heritage:\n1. It is a traditional tribal dance predominantly performed in the hilly tracts of the Eastern Ghats region.\n2. Both men and women participate in this dance, which is usually performed during community festivals and weddings.\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
-      "answerIndex": 2,
-      "explanation": "Both statements are correct. Dhimsa is an authentic tribal folk dance performed mainly by the native tribes (such as the Bagatas, Porjas, and Konda Doras) of the Ananthagiri and Araku valley regions in the Eastern Ghats (Andhra Pradesh and Odisha borderlands). It is characterized by community participation where both men and women form lines or circles holding hands."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Environment & Ecology · Static",
-      "q": "Which of the following protected areas is well-known for being the natural habitat of the endangered Sangai (brow-antlered deer), which lives on floating biomass locally known as 'phumdis'?",
-      "options": [
-        "A. Nokrek National Park",
-        "B. Keibul Lamjao National Park",
-        "C. Manas National Park",
-        "D. Namdapha National Park"
-      ],
-      "answerIndex": 1,
-      "explanation": "Keibul Lamjao National Park, situated in Manipur, is the only floating national park in the world. It is located on Loktak Lake and is famous as the last natural refuge of the endangered Sangai deer (Rucervus eldii eldii), which thrives on the unique floating vegetative and organic mass called phumdis."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Science & Tech · Static",
-      "q": "Consider the following statements regarding 'Light Emitting Diodes' (LEDs) commonly used in modern electronics:\n1. LEDs operate on the principle of electroluminescence in semiconductor materials.\n2. White light LEDs typically combine a blue LED chip with a yellow phosphor coating.\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
-      "answerIndex": 2,
-      "explanation": "Both statements are correct. LEDs are semiconductor devices that emit light when an electric current passes through them, utilizing electroluminescence. Commercial white LEDs are commonly fabricated by coating a high-efficiency blue indium gallium nitride (InGaN) LED with a yellow phosphor (like yttrium aluminum garnet - YAG), where the combination of blue and yellow light creates the perception of white light."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "History & Culture · Static",
-      "q": "With reference to the art and architectural history of ancient India, which one of the following terms refers to the massive gateway structures leading into temple complexes, particularly prominent in South Indian temple architecture?",
-      "options": [
-        "A. Vimana",
-        "B. Gopuram",
-        "C. Mandapa",
-        "D. Amalaka"
-      ],
-      "answerIndex": 1,
-      "explanation": "Gopurams are monumental entrance towers, usually ornate, at the entrance of a temple compound, especially associated with the Dravidian architecture of Southern India. Vimana refers to the structure over the sanctum sanctorum; Mandapa is a pillared hall for public rituals; and Amalaka is the disk-like stone crowning the top of a North Indian shikhara."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "International Relations · Static",
-      "q": "The term 'Golden Triangle', frequently appearing in international narcotics control reports, refers to the opium-producing region overlapping the borders of which of the following countries?",
-      "options": [
-        "A. Iran, Afghanistan, and Pakistan",
-        "B. Myanmar, Laos, and Thailand",
-        "C. Colombia, Peru, and Bolivia",
-        "D. Lebanon, Syria, and Turkey"
-      ],
-      "answerIndex": 1,
-      "explanation": "The Golden Triangle is the area where the borders of Myanmar, Laos, and Thailand meet at the confluence of the Ruak and Mekong rivers. Historically, it has been one of the largest opium-producing regions in Asia and a major source for global illicit drug trafficking."
-    },
-    {
-      "date": "23 Dec 2026",
+      "date": "24 Dec 2026",
       "tag": "Polity · Current Affairs",
-      "q": "Consider the following statements with reference to the Foreign Exchange Management Act (FEMA) in India:\n1. FEMA replaced the older Foreign Exchange Regulation Act (FERA) to facilitate external trade and promote orderly development of foreign exchange markets.\n2. Offences under FEMA are treated as civil offences rather than criminal offences, unlike its predecessor FERA.\nWhich of the statements given above is/are correct?",
+      "q": "Consider the following statements regarding the Legislative Assemblies of Union Territories:\n\nStatement-I: The Lieutenant Governor of Jammu and Kashmir has statutory powers to nominate members to the Jammu and Kashmir Legislative Assembly.\nStatement-II: Under Article 239A of the Constitution of India, Parliament may by law create for a Union Territory a body, whether elected or partly nominated and partly elected, to function as a Legislature.\n\nWhich one of the following is correct in respect of the above statements?",
+      "options": [
+        "A. Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+        "B. Both Statement-I and Statement-II are correct but Statement-II is NOT the correct explanation for Statement-I",
+        "C. Statement-I is correct but Statement-II is incorrect",
+        "D. Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement-I is correct: Under the Jammu and Kashmir Reorganisation Act, 2019 (as amended in 2023), the Lieutenant Governor is empowered to nominate up to five members (including Kashmiri Migrants and displaced persons from PoJK) to the J&K Legislative Assembly.\nStatement-II is correct: Article 239A explicit empowers Parliament by law to create a Legislature for Union Territories that may be constitutionally created as entirely elected or partly nominated and partly elected.\nStatement-II provides the constitutional foundational framework that enables parliamentary legislation allowing nominated members in UT assemblies."
+    },
+    {
+      "date": "24 Dec 2026",
+      "tag": "Environment & Ecology · Current Affairs",
+      "q": "With reference to waste management in urban municipal bodies in India, consider the following statements regarding 'Bio-mining' of legacy waste:\n\n1. Bio-mining involves the mechanical screening and biological processing of accumulated legacy waste to separate soil, recyclables, and refuse-derived fuel (RDF).\n2. The Solid Waste Management Rules, 2016 mandate the bio-mining or bio-remediation of old open dumpsites as the preferred reclamation method.\n\nWhich of the statements given above is/are correct?",
       "options": [
         "A. 1 only",
         "B. 2 only",
@@ -107,90 +55,77 @@
         "D. Neither 1 nor 2"
       ],
       "answerIndex": 2,
-      "explanation": "Both statements are correct. Enacted in 1999 (effective from June 2000), FEMA replaced FERA, shifting the policy stance from stringent control to management of foreign exchange. Under FEMA, violations are civil offenses handled through monetary penalties, whereas under FERA, violations were treated as criminal offences carrying imprisonment."
+      "explanation": "Both statements are correct.\n1. Bio-mining is the process of extracting valuable materials, combustibles (RDF), and fine soil from legacy garbage dumps through stabilization, aeration, and mechanical screening.\n2. Under Rule 15 of the Solid Waste Management Rules, 2016, local authorities are mandated to investigate and analyze old open dumpsites and adopt bio-mining and bio-remediation for clearing legacy waste and reclaiming land."
     },
     {
       "date": "Static / PYQ",
       "tag": "Economy · Static",
-      "q": "What is the primary objective of introducing 'MCLR' (Marginal Cost of Funds based Lending Rate) by the Reserve Bank of India for commercial banks?",
+      "q": "With reference to Inflation-Indexed Bonds (IIBs) issued in India, consider the following statements:\n\n1. The principal value of Inflation-Indexed Bonds is adjusted periodically according to a chosen inflation index.\n2. Inflation-Indexed Bonds provide protection to investors against both principal and interest payments from inflation.\n3. The coupon interest received on Inflation-Indexed Bonds is completely exempt from income tax.\n\nWhich of the statements given above are correct?",
       "options": [
-        "A. To ensure that banks maintain a higher Statutory Liquidity Ratio during inflationary pressures",
-        "B. To improve the transmission of policy rate changes to lending rates charged to ultimate borrowers",
-        "C. To replace the Cash Reserve Ratio with a dynamic provisioning framework",
-        "D. To regulate foreign institutional investments in corporate debt instruments"
-      ],
-      "answerIndex": 1,
-      "explanation": "MCLR was introduced by the RBI in 2016 to replace the base rate system with the objective of improving the transmission of policy repo rate cuts into the lending rates offered by banks to borrowers, ensuring transparency and timely adjustments."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Environment & Ecology · Static",
-      "q": "Consider the following international conventions and protocols:\n1. Nagoya Protocol on Access to Genetic Resources and the Fair and Equitable Sharing of Benefits Arising from their Utilization\n2. Cartagena Protocol on Biosafety to the Convention on Biological Diversity\n3. Minamata Convention on Mercury\nHow many of the above are legally binding international instruments?",
-      "options": [
-        "A. Only one",
-        "B. Only two",
-        "C. All three",
-        "D. None"
-      ],
-      "answerIndex": 2,
-      "explanation": "All three are legally binding international treaties. The Cartagena and Nagoya Protocols are supplementary agreements under the legally binding Convention on Biological Diversity (CBD). The Minamata Convention is a distinct global treaty designed to protect human health and the environment from anthropogenic emissions and releases of mercury."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Geography · Static",
-      "q": "Consider the following statements regarding oceanic trenches:\n1. Oceanic trenches are typically formed along divergent plate boundaries where sea-floor spreading occurs.\n2. The Mariana Trench, the deepest part of the world's oceans, is located in the Pacific Ocean.\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
-      "answerIndex": 1,
-      "explanation": "Statement 1 is incorrect: Oceanic trenches are narrow, deep depressions formed along convergent plate boundaries (specifically subduction zones), where one tectonic plate plunges beneath another. Statement 2 is correct: The Mariana Trench is situated in the western Pacific Ocean and contains Challenger Deep, the deepest known point on Earth."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Science & Tech · Static",
-      "q": "In the context of modern biotechnology, what is the application of the 'CRISPR-Cas9' technology?",
-      "options": [
-        "A. Production of synthetic biofuels from microalgae",
-        "B. Targeted genome editing and gene modification",
-        "C. Rapid sequencing of ancient DNA fragments",
-        "D. Real-time monitoring of greenhouse gas emissions in forests"
-      ],
-      "answerIndex": 1,
-      "explanation": "CRISPR-Cas9 is a revolutionary gene-editing tool derived from the natural defense systems of bacteria. It allows scientists to alter DNA sequences and modify gene function with high precision by cutting specific strands of DNA and enabling targeted insertions or deletions."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "History & Culture · Static",
-      "q": "With reference to the Indian freedom struggle, the 'Lahore Session' of the Indian National Congress in 1929 is historically significant for which of the following reasons?",
-      "options": [
-        "A. Adoption of the resolution for 'Purna Swaraj' (Complete Independence)",
-        "B. Merger of the Moderate and Extremist factions within the Congress",
-        "C. Launch of the Non-Cooperation Movement under Mahatma Gandhi",
-        "D. Acceptance of the communal representation formula for provincial legislatures"
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
       ],
       "answerIndex": 0,
-      "explanation": "The Lahore Session of the INC held in December 1929 under the presidency of Jawaharlal Nehru is historic because it passed the 'Purna Swaraj' resolution, declaring complete independence as India's ultimate political goal, and hoisted the tricolor flag on the banks of the Ravi River."
+      "explanation": "Statement 1 is correct: IIBs have their principal amount linked to an inflation index (such as CPI or WPI), which is adjusted periodically.\nStatement 2 is correct: Because the coupon rate is applied to the inflation-adjusted principal, both the principal repayment at maturity and the periodic interest payouts grow with inflation, shielding investors.\nStatement 3 is incorrect: The coupon interest received on IIBs is subject to tax under income from other sources as per the investor's tax slab; it is not tax-exempt."
     },
     {
       "date": "Static / PYQ",
       "tag": "Polity · Static",
-      "q": "Which of the following constitutional bodies are explicitly mentioned in the Constitution of India?\n1. National Human Rights Commission\n2. Finance Commission\n3. National Commission for Scheduled Tribes\n4. Goods and Services Tax Council\nHow many of the above are constitutional bodies?",
+      "q": "Consider the following statements regarding the Anti-Defection Law contained in the Tenth Schedule of the Constitution of India:\n\n1. A nominated member of a House becomes disqualified if he or she joins any political party after the expiry of six months from taking his seat.\n2. The decision of the Presiding Officer on disqualification on grounds of defection is subject to judicial review.\n3. The original provision allowing a split in a political party (if one-third of members form a separate faction) has been omitted from the Tenth Schedule.\n\nHow many of the above statements are correct?",
       "options": [
         "A. Only one",
         "B. Only two",
-        "C. Only three",
-        "D. All four"
+        "C. All three",
+        "D. None"
       ],
       "answerIndex": 2,
-      "explanation": "Only three of the above are constitutional bodies. The Finance Commission (Article 280), National Commission for Scheduled Tribes (Article 338A), and GST Council (Article 279A) are established under specific provisions of the Constitution. The National Human Rights Commission (NHRC) is a statutory body established under the Protection of Human Rights Act, 1993."
+      "explanation": "All three statements are correct.\nStatement 1 is correct: Nominated members can join a political party within six months of taking their seat; joining after six months results in disqualification.\nStatement 2 is correct: In the landmark *Kihoto Hollohan v. Zachillhu* (1992) case, the Supreme Court ruled that the Speaker's/Chairman's decision under the 10th Schedule is subject to judicial review.\nStatement 3 is correct: The 91st Constitutional Amendment Act, 2003 removed the 'one-third split' exception. Now, only a merger agreed to by at least two-thirds of the members of the legislature party is protected from defection."
     },
     {
       "date": "Static / PYQ",
-      "tag": "Economy · Static",
-      "q": "Consider the following items that are included in the calculation of India's Balance of Payments (BoP):\n1. Remittances from Indian citizens working abroad\n2. External commercial borrowings by Indian corporations\n3. Foreign Portfolio Investment (FPI) inflows in domestic stock markets\nHow many of the above items are recorded under the 'Capital Account' of the Balance of Payments?",
+      "tag": "Environment & Ecology · Static",
+      "q": "With reference to the Montreux Record under the Ramsar Convention, consider the following statements:\n\n1. It is a register of wetland sites on the List of Wetlands of International Importance where changes in ecological character have occurred or are likely to occur.\n2. Keoladeo National Park and Loktak Lake are currently the two wetlands from India included in the Montreux Record.\n3. Inclusion of a site in the Montreux Record leads to its automatic removal from the Ramsar list of wetlands.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 1 and 2 only",
+        "C. 2 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "explanation": "Statement 1 is correct: The Montreux Record is a register of Ramsar sites where ecological character changes have occurred, are occurring, or are likely to occur due to technological developments, pollution, or human interference.\nStatement 2 is correct: Currently, two Indian sites are in the Montreux Record: Keoladeo National Park (Rajasthan) and Loktak Lake (Manipur). (Chilika Lake was included earlier but removed after successful restoration).\nStatement 3 is incorrect: Inclusion in Montreux Record does not remove a site from the Ramsar list; rather, it highlights the site for priority conservation attention and assistance."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Geography · Static",
+      "q": "Which of the following pairs of Ocean Currents and their nature is/are correctly matched?\n\n1. Humboldt Current — Cold Current\n2. Agulhas Current — Warm Current\n3. Canaries Current — Warm Current\n\nSelect the correct answer using the code given below:",
+      "options": [
+        "A. 1 only",
+        "B. 1 and 2 only",
+        "C. 2 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pair 1 is correctly matched: The Humboldt (Peru) Current is a cold ocean current that flows northwards along the western coast of South America.\nPair 2 is correctly matched: The Agulhas Current is a warm, swift ocean current flowing southwards along the east coast of Southern Africa.\nPair 3 is incorrectly matched: The Canaries Current is a cold ocean current flowing southwards along the northwest coast of Africa in the North Atlantic Ocean."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "History & Culture · Static",
+      "q": "With reference to Indian temple architecture, consider the following features:\n\n1. Elaborate high boundary walls enclosing the temple complex.\n2. A monumental entrance gateway known as a 'Gopuram'.\n3. Stepped pyramidical tower above the main sanctum known as a 'Vimana'.\n\nThe features described above are characteristic of which style of temple architecture?",
+      "options": [
+        "A. Nagara Style",
+        "B. Dravida Style",
+        "C. Vesara Style",
+        "D. Kalinga Style"
+      ],
+      "answerIndex": 1,
+      "explanation": "The features described—enclosed high boundary walls, monumental entrance gateways (Gopurams), and stepped pyramidical towers (Vimana) over the Garbhagriha—are defining architectural elements of the Dravida style, prominent in South India (patronized by Cholas, Pallavas, Pandyas, Vijayanagara)."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "History & Culture · Static",
+      "q": "In the context of the administrative structure of the Gupta Empire, consider the following pairs of administrative units/officials and their functions:\n\n1. Bhukti — Administrative unit equivalent to a Province\n2. Visaya — District-level administrative unit headed by Visayapati\n3. Gramika — Chief collector of royal revenues at the central level\n\nHow many of the above pairs are correctly matched?",
       "options": [
         "A. Only one",
         "B. Only two",
@@ -198,75 +133,160 @@
         "D. None"
       ],
       "answerIndex": 1,
-      "explanation": "Remittances from abroad are classified under the 'Current Account' (specifically under secondary income/transfer payments). External commercial borrowings and Foreign Portfolio Investment (FPI) inflows represent international capital transactions affecting assets and liabilities, and are therefore recorded under the 'Capital Account' (and Financial Account). Thus, only two are in the Capital Account."
+      "explanation": "Pair 1 is correctly matched: In the Gupta administration, the empire was divided into provinces called 'Bhuktis' (governed by Uparikas).\nPair 2 is correctly matched: Each Bhukti was subdivided into districts called 'Visayas' (headed by Visayapatis).\nPair 3 is incorrectly matched: Gramika was the head of the village administration (village level official), not the central revenue collector. Central revenue collection was overseen by officials like Samaharta in Mauryan times or specific revenue ministers in Guptas."
     },
     {
       "date": "Static / PYQ",
-      "tag": "Environment & Ecology · Static",
-      "q": "What is the primary purpose of the 'Bonn Convention' (Convention on the Conservation of Migratory Species of Wild Animals)?",
-      "options": [
-        "A. To regulate international trade in endangered flora and fauna species",
-        "B. To conserve terrestrial, aquatic, and avian migratory species across their global ranges",
-        "C. To prevent marine pollution caused by dumping of industrial wastes",
-        "D. To phase out the production of ozone-depleting chlorofluorocarbons"
-      ],
-      "answerIndex": 1,
-      "explanation": "The Bonn Convention is an intergovernmental treaty under the aegis of the United Nations Environment Programme concerned with the conservation of wildlife and habitats on a global scale, specifically targeting the protection of migratory animals across national jurisdictional boundaries."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Geography · Static",
-      "q": "Consider the following pairs of mountain passes and their corresponding locations/regions:\n1. Zoji La : Zanskar Range\n2. Shipki La : Pir Panjal Range\n3. Nathu La : Sikkim Himalaya\nHow many of the above pairs are correctly matched?",
-      "options": [
-        "A. Only one pair",
-        "B. Only two pairs",
-        "C. All three pairs",
-        "D. None of the pairs"
-      ],
-      "answerIndex": 1,
-      "explanation": "Pair 1 is correct: Zoji La is a high mountain pass in Ladakh, cutting through the Zanskar range. Pair 2 is incorrect: Shipki La is located on the India-China border in Himachal Pradesh (Sutlej gorge), not the Pir Panjal range. Pair 3 is correct: Nathu La is a mountain pass connecting Sikkim with China's Tibet Autonomous Region in the Eastern Himalaya. Thus, only two pairs are correct."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Science & Tech · Static",
-      "q": "Consider the following statements regarding 'Heavy Water' (Deuterium Oxide) used in nuclear reactors:\n1. It is used primarily as a moderator to slow down fast neutrons produced during nuclear fission.\n2. Unlike ordinary water, heavy water occurs naturally in oceans and rivers in pure unmixed form.\nWhich of the statements given above is/are correct?",
+      "tag": "Science & Technology · Static",
+      "q": "With reference to Quantum Key Distribution (QKD), consider the following statements:\n\n1. QKD uses the fundamental principles of quantum mechanics, rather than complex mathematical algorithms, to secure encryption keys.\n2. Any attempt by a third party to eavesdrop or measure the quantum signals irreversibly alters their quantum state, alerting the communicating parties.\n\nWhich of the statements given above is/are correct?",
       "options": [
         "A. 1 only",
         "B. 2 only",
         "C. Both 1 and 2",
         "D. Neither 1 nor 2"
       ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Heavy water is an effective moderator because deuterium nuclei slow down neutrons efficiently without absorbing them excessively, allowing a sustained chain reaction with natural uranium. Statement 2 is incorrect: Heavy water does not occur naturally in pure unmixed form; it is present in very small concentrations (about 1 part in 41,000) in ordinary natural water and must be extracted through complex industrial separation processes."
+      "answerIndex": 2,
+      "explanation": "Both statements are correct.\n1. Unlike classical public-key cryptography which relies on mathematical hardness (e.g., factoring large prime numbers), QKD relies on physics (quantum states of photons).\n2. According to quantum mechanics (Heisenberg's Uncertainty Principle and No-Cloning Theorem), measuring a quantum system perturbs it. Thus, eavesdropping introduces detectable errors, warning the legitimate sender and receiver."
     },
     {
-      "date": "Static / PYQ",
-      "tag": "History & Culture · Static",
-      "q": "With reference to the socio-religious reform movements in 19th-century India, who among the following founded the 'Atmiya Sabha' in Calcutta to propagate monotheistic ideals of Vedanta and campaign against social evils?",
+      "date": "24 Dec 2026",
+      "tag": "Science & Technology · Current Affairs",
+      "q": "Regarding the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021, consider the following statements:\n\n1. Grievance Appellate Committees (GAC) were introduced to enable social media users to appeal against decisions of intermediary Grievance Officers.\n2. Orders passed by a Grievance Appellate Committee are statutory in nature and legally binding on the concerned online intermediary.\n3. A user who avails the remedy before a GAC is barred from exercising constitutional writ remedies before the High Court.\n\nWhich of the statements given above are correct?",
       "options": [
-        "A. Keshab Chandra Sen",
-        "B. Raja Ram Mohan Roy",
-        "C. Debendranath Tagore",
-        "D. Dayanand Saraswati"
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
       ],
-      "answerIndex": 1,
-      "explanation": "Raja Ram Mohan Roy founded the Atmiya Sabha in 1815 in Calcutta as a philosophical discussion circle to campaign against idolatry, caste rigidities, and prevalent social practices like Sati, marking the early beginning of modern socio-religious reform movements in India."
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: GACs were created via amendments to the IT Rules, 2021 to provide an appellate mechanism for users dissatisfied with content moderation decisions made by platform Grievance Officers.\nStatement 2 is correct: Intermediaries are obligated under the IT Rules to comply with orders issued by the GAC.\nStatement 3 is incorrect: Recourse to GAC does not prevent an aggrieved citizen from invoking constitutional remedies (Articles 226/32) before the High Courts or Supreme Court."
     },
     {
       "date": "Static / PYQ",
       "tag": "International Relations · Static",
-      "q": "Which of the following countries share a land border with Myanmar (Burma)?\n1. Bangladesh\n2. Thailand\n3. Vietnam\n4. Laos\nSelect the correct answer using the code given below:",
+      "q": "With reference to the International Atomic Energy Agency (IAEA) Safeguards and its 'Additional Protocol', consider the following statements:\n\n1. The Additional Protocol provides the IAEA with expanded rights of access to information and locations in member states to verify peaceful nuclear activity.\n2. By signing an Additional Protocol with the IAEA, a non-weapon state loses its right to enrich uranium for civilian energy generation.\n3. India has signed and ratified a country-specific Additional Protocol with the IAEA for its declared civilian nuclear facilities.\n\nWhich of the statements given above are correct?",
       "options": [
-        "A. 1, 2 and 4 only",
+        "A. 1 and 2 only",
         "B. 1 and 3 only",
-        "C. 2, 3 and 4 only",
-        "D. 1, 2, 3 and 4"
+        "C. 2 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "explanation": "Statement 1 is correct: The Additional Protocol strengthens safeguards by giving IAEA broader access to information regarding nuclear programs and undeclared locations.\nStatement 2 is incorrect: The Additional Protocol does not prohibit peaceful nuclear activities such as uranium enrichment for energy purposes; it only enhances verification to prevent diversion to military uses.\nStatement 3 is correct: India signed an India-specific Safeguards Agreement and an Additional Protocol with the IAEA (in force since 2014) covering its civilian nuclear facilities."
+    },
+    {
+      "date": "15 Dec 2026",
+      "tag": "International Relations · Current Affairs",
+      "q": "Consider the following statements regarding the Alliance of Sahel States (Alliance des États du Sahel - AES):\n\n1. It is a mutual defense pact established by Mali, Burkina Faso, and Niger.\n2. The member states of the Alliance of Sahel States announced their formal exit from the Economic Community of West African States (ECOWAS).\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct.\n1. The Alliance of Sahel States (AES) is a confederation and mutual defense pact created by the military leaderships of Mali, Burkina Faso, and Niger in September 2023.\n2. In early 2024, all three member countries officially notified their joint withdrawal from ECOWAS, criticizing the regional body for imposing sanctions following military coups."
+    },
+    {
+      "date": "10 Dec 2026",
+      "tag": "Geography · Current Affairs",
+      "q": "Consider the following statements regarding the Great Nicobar Island:\n\n1. Galathea Bay National Park, located on Great Nicobar, is a major global nesting site for the endangered Leatherback Sea Turtle.\n2. The Shompen tribe, a Particularly Vulnerable Tribal Group (PVTG), inhabits the interior dense rainforests of Great Nicobar Island.\n3. Great Nicobar Island lies geographically closer to the Indonesian island of Sumatra than to the Indian mainland.\n\nHow many of the above statements are correct?",
+      "options": [
+        "A. Only one",
+        "B. Only two",
+        "C. All three",
+        "D. None"
+      ],
+      "answerIndex": 2,
+      "explanation": "All three statements are correct.\nStatement 1 is correct: Galathea Bay on Great Nicobar Island is one of the world's most important nesting sites for giant Leatherback sea turtles.\nStatement 2 is correct: The Shompen are an indigenous semi-nomadic PVTG inhabiting the interior forests of Great Nicobar Island.\nStatement 3 is correct: Indira Point on Great Nicobar is only about 150 km from Banda Aceh in Sumatra, Indonesia, whereas it is over 1,200 km from the Indian mainland."
+    },
+    {
+      "date": "24 Dec 2026",
+      "tag": "Economy · Current Affairs",
+      "q": "With reference to Treasury Bills (T-Bills) in India, consider the following statements:\n\n1. Both the Central Government and State Governments in India issue Treasury Bills to manage short-term cash mismatches.\n2. T-Bills are zero-coupon securities that pay no explicit interest, being issued at a discount and redeemed at face value.\n3. Currently, Treasury Bills in India are issued in three standard tenors: 91-day, 182-day, and 364-day.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "explanation": "Statement 1 is incorrect: Treasury Bills are issued ONLY by the Government of India (Central Government). State Governments do not issue T-Bills; they raise short-term/long-term funds through State Development Loans (SDLs) and Ways and Means Advances (WMA).\nStatement 2 is correct: T-Bills carry no coupon rate; they are issued at a discount to face value and redeemed at par upon maturity.\nStatement 3 is correct: The RBI regular auctions T-Bills in three distinct tenors: 91-day, 182-day, and 364-day."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Polity · Static",
+      "q": "Regarding the writ jurisdiction of courts under the Indian Constitution, consider the following statements about the Writ of Mandamus:\n\n1. Mandamus can be issued against a private individual or private entity to enforce a contractual obligation.\n2. Mandamus cannot be issued against the President of India or State Governors for the performance of their official duties.\n3. Mandamus can be issued to direct a administrative body to exercise its discretionary power in a specific manner.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 only",
+        "C. 2 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "explanation": "Statement 1 is incorrect: Mandamus cannot be issued against private individuals or private bodies to enforce private contractual rights; it is issued to public authorities performing public duties.\nStatement 2 is correct: Article 361 provides immunity to the President and Governors; Mandamus cannot be issued against them for exercising their powers and duties.\nStatement 3 is incorrect: Mandamus can compel an authority to *exercise* its discretionary power, but it cannot dictate *how* or in what specific manner that discretion should be exercised."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Environment & Ecology · Static",
+      "q": "With reference to Article 6 of the Paris Agreement, consider the following statements:\n\n1. Article 6 provides a framework for international carbon market mechanisms enabling countries to cooperate voluntarily to achieve their Nationally Determined Contributions (NDCs).\n2. Internationally Transferred Mitigation Outcomes (ITMOs) under Article 6.2 allow countries to trade carbon credits bilaterally while preventing double counting through corresponding adjustments.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct.\n1. Article 6 of the Paris Agreement outlines how countries can use international carbon markets and direct cooperation to meet and raise their emission reduction targets (NDCs).\n2. Under Article 6.2, emission reductions traded internationally are called ITMOs. To ensure environmental integrity, countries must apply 'corresponding adjustments' so that the same reduction is not claimed by both the selling and buying country (preventing double counting)."
+    },
+    {
+      "date": "24 Dec 2026",
+      "tag": "History & Culture · Current Affairs",
+      "q": "With reference to the 12th-century Virashaiva (Lingayat) movement in medieval Karnataka, consider the following statements:\n\n1. The movement was led by Basavanna, who opposed rigid caste divisions, gender discrimination, and ritualistic temple worship.\n2. Basavanna established the 'Anubhava Mantapa', a spiritual assembly for socio-philosophical discussions open to men and women of all castes.\n3. The devotional literary compositions of the Virashaiva movement were composed exclusively in classical Sanskrit under royal patronage.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
       ],
       "answerIndex": 0,
-      "explanation": "Myanmar shares land borders with India and Bangladesh to the west, China to the north and northeast, and Laos and Thailand to the east and southeast. Vietnam does not share a land border with Myanmar as Laos and Cambodia lie in between. Therefore, options 1, 2, and 4 are correct."
+      "explanation": "Statement 1 is correct: Basavanna led the Virashaiva movement promoting devotion to Shiva while rejecting caste hierarchy, Brahminical ritualism, and discrimination against women.\nStatement 2 is correct: He set up the 'Anubhava Mantapa' (Hall of Spiritual Experience) in Kalyani, which functioned as a democratic council for socio-religious dialogue open to all sections of society.\nStatement 3 is incorrect: The compositions of Virashaiva sharanas are known as 'Vachanas', composed in popular, everyday Kannada vernacular language, not classical Sanskrit."
+    },
+    {
+      "date": "Static / PYQ",
+      "tag": "Science & Technology · Static",
+      "q": "Consider the following statements regarding Messenger RNA (mRNA) vaccine technology:\n\n1. mRNA vaccines introduce a harmless piece of genetic code that instructs human host cells to temporarily produce a viral antigen protein.\n2. The synthetic mRNA introduced via the vaccine enters the host cell nucleus and integrates directly into the host genome DNA.\n3. mRNA vaccines do not contain live or inactivated pathogens, eliminating the risk of causing the disease in the recipient.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 1 and 3 only",
+        "C. 2 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "explanation": "Statement 1 is correct: mRNA vaccines work by delivering mRNA sequences into host cells to produce antigen proteins (e.g., spike protein), triggering an adaptive immune response.\nStatement 2 is incorrect: mRNA remains strictly in the cytoplasm of the cell; it never enters the cell nucleus and does not alter or integrate into human genomic DNA. It degrades rapidly after protein translation.\nStatement 3 is correct: Because mRNA vaccines use synthetically produced genetic code without using whole live or attenuated viruses, they cannot cause the actual viral disease."
     }
   ],
   "sources": [
+    {
+      "title": "RBI (24 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248"
+    },
+    {
+      "title": "RBI (24 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247"
+    },
+    {
+      "title": "RBI (23 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246"
+    },
+    {
+      "title": "RBI (23 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245"
+    },
+    {
+      "title": "RBI (23 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244"
+    },
     {
       "title": "RBI (23 Dec 2026)",
       "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243"
@@ -288,44 +308,24 @@
       "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64239"
     },
     {
-      "title": "RBI (22 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64238"
+      "title": "The Hindu (24 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece"
     },
     {
-      "title": "RBI (22 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64237"
+      "title": "The Hindu (24 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/andhra-pradesh/bhumi-puja-for-mrityunjayakunta-sivalayam-redevelopment-in-kadapa-on-december-25/article71849531.ece"
     },
     {
-      "title": "RBI (22 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236"
+      "title": "The Hindu (24 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/andhra-pradesh/police-begin-inquiry-into-demolition-of-anjaneya-statue-in-east-godavari-district/article71850003.ece"
     },
     {
-      "title": "RBI (22 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64235"
+      "title": "The Hindu (24 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/cities/bangalore/rajya-sabha-mp-mansoor-ali-khan-flags-rising-pendency-before-national-commission-for-minorities/article71849239.ece"
     },
     {
-      "title": "RBI (22 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64234"
-    },
-    {
-      "title": "The Hindu (23 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/odisha/workers-die-of-suffocation-in-odishas-kandhamal-district-updates/article71847840.ece"
-    },
-    {
-      "title": "The Hindu (23 Dec 2026)",
-      "uri": "https://www.thehindu.com/the-huddle/videos/kannada-cinema-roundtable-how-was-2026-for-sandalwood/article71847848.ece"
-    },
-    {
-      "title": "The Hindu (23 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/maharashtra/the-plan-is-to-transform-mtdc-resorts-into-star-category-properties-suggestions-from-stakeholders-investors-and-experts-will-be-considered-an-official-said/article71847836.ece"
-    },
-    {
-      "title": "The Hindu (23 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/andhra-pradesh/students-perform-dhimsa-as-rtc-bus-returns-to-anakapalli-tribal-village-after-a-decade/article71844140.ece"
-    },
-    {
-      "title": "The Hindu (23 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/punjab/ed-raids-premises-linked-to-punjabi-actor-singer-gippy-grewal/article71847842.ece"
+      "title": "The Hindu (24 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/tamil-nadu/customs-officials-seize-10-kg-of-cocaine-in-thoothukudi-one-detained/article71851546.ece"
     }
   ]
 }
