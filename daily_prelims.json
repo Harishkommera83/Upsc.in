@@ -1,14 +1,14 @@
 {
-  "dateKey": "2026-12-28",
-  "displayDate": "28 Dec 2026",
-  "rangeLabel": "28 Nov 2026 – 28 Dec 2026",
-  "builtOn": "28 Dec 2026",
+  "dateKey": "2026-12-29",
+  "displayDate": "29 Dec 2026",
+  "rangeLabel": "29 Nov 2026 – 29 Dec 2026",
+  "builtOn": "29 Dec 2026",
   "theme": "Daily 6 AM Mixed GS + Current Affairs",
   "questions": [
     {
-      "date": "28 Dec 2026",
-      "tag": "Economy · Money Markets",
-      "q": "With reference to the money market instruments in India, consider the following statements:\n1. Treasury Bills are zero-coupon securities and are issued by the Government of India to meet short-term liquidity mismatches.\n2. Triparty Repo (TREP) is a type of repo contract where a third entity acts as a central counterparty to handle administrative and settlement tasks.\n3. Call money market deals with overnight borrowing and lending of funds in which commercial banks, cooperative banks, and primary dealers participate.\nWhich of the statements given above are correct?",
+      "date": "29 Dec 2026",
+      "tag": "Economy · Money Markets & Banking",
+      "q": "Consider the following statements regarding the Triparty Repo (TREP) market in India:\n1. It is a type of repo contract where a third entity (the Triparty Repo Agent) acts as an intermediary between the two parties to the repo.\n2. It allows participants to borrow and lend funds secured against government securities without knowing the counterparty's identity.\n3. The Reserve Bank of India regulates Triparty Repo transactions, which typically form a significant share of the overnight money market segment.\nWhich of the statements given above are correct?",
       "options": [
         "A. 1 and 2 only",
         "B. 2 and 3 only",
@@ -16,12 +16,38 @@
         "D. 1, 2 and 3"
       ],
       "answerIndex": 3,
-      "explanation": "Statement 1 is correct: T-Bills are short-term money market instruments issued by the RBI on behalf of the Central Government. They are zero-coupon notes, meaning they do not pay interest but are issued at a discount and redeemed at face value. Statement 2 is correct: Triparty Repo (TREPS) facilitates borrowing and lending of funds in a repo transaction where a third-party intermediary (such as the Clearing Corporation of India Ltd.) acts as a central counterparty, providing anonymity and settlement guarantee. Statement 3 is correct: The call money market is an overnight market for uncollateralized lending and borrowing where banks, financial institutions, and primary dealers participate."
+      "explanation": "Statement 1 is correct: A Triparty Repo involves a third party (such as CCIL in India) acting as the custodian and agent for managing administrative and settlement tasks. Statement 2 is correct: It anonymizes counterparties, ensuring anonymity in bidding and lending. Statement 3 is correct: TREP transactions are a major component of the overnight money market regulated by the RBI, accounting for massive daily volumes."
     },
     {
       "date": "28 Dec 2026",
-      "tag": "History & Culture · Sikh History",
-      "q": "Consider the following statements regarding 'Veer Bal Diwas', which is commemorated annually on December 26:\n1. It is observed to mark the martyrdom of the four sons of Guru Gobind Singh Ji, known as the Sahibzadas.\n2. The martyrdom of Sahibzada Zorawar Singh and Sahibzada Fateh Singh took place at Anandpur Sahib.\n3. Guru Gobind Singh Ji was the tenth and last Sikh Guru in human form.\nWhich of the statements given above are correct?",
+      "tag": "Economy · Public Debt & Securities",
+      "q": "With reference to the Government of India Dated Securities, consider the following statements:\n1. Dated securities are long-term instruments carrying a fixed or floating coupon (interest rate) paid on specific dates.\n2. The re-issue of existing dated securities allows the government to borrow funds without creating new standalone securities, thereby enhancing market liquidity.\n3. State governments are legally barred from undertaking conversion or switches of their outstanding market securities.\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: Government of India Dated Securities are long-term debt instruments with a tenure exceeding one year, carrying fixed/floating coupons. Statement 2 is correct: Re-issuing existing securities consolidates debt into benchmark securities, improving market liquidity and depth. Statement 3 is incorrect: State governments can and do undertake conversion/switches of their State Development Loans (SDLs) through auctions managed by the RBI to manage debt maturity profiles."
+    },
+    {
+      "date": "24 Dec 2026",
+      "tag": "Economy · Cooperative Banking & Regulation",
+      "q": "Consider the following statements regarding District Central Co-operative Banks (DCCBs) in India:\n1. They operate at the intermediate level of the three-tier short-term cooperative credit structure in India.\n2. They are registered under the respective State Cooperative Societies Acts and are also regulated by the Reserve Bank of India under the Banking Regulation Act, 1949.\n3. The Reserve Bank of India lacks statutory authority to impose monetary penalties on cooperative banks for non-compliance with KYC norms.\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: The short-term cooperative credit structure comprises State Cooperative Banks at the apex level, DCCBs at the intermediate district level, and Primary Agricultural Credit Societies (PACS) at the base level. Statement 2 is correct: DCCBs have a dual regulatory framework—supervised by state registrars under cooperative acts and regulated by the RBI for banking operations. Statement 3 is incorrect: Amendments to the Banking Regulation Act granted the RBI robust powers to penalize cooperative banks for regulatory lapses, including KYC non-compliance."
+    },
+    {
+      "date": "29 Dec 2026",
+      "tag": "Environment & Ecology · Disaster Management",
+      "q": "With reference to India's disaster management framework and recent trends in extreme weather events, consider the following statements:\n1. Over the past decade, mortality figures due to tropical cyclones and heatwaves have witnessed a substantial downward trend owing to advanced forecasting and early warning systems.\n2. The National Disaster Management Authority (NDMA) functions under the aegis of the Ministry of Earth Sciences.\n3. The Sendai Framework for Disaster Risk Reduction explicitly aims to substantially reduce global disaster mortality by 2030.\nWhich of the statements given above are correct?",
       "options": [
         "A. 1 and 3 only",
         "B. 2 only",
@@ -29,129 +55,51 @@
         "D. 1, 2 and 3"
       ],
       "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Veer Bal Diwas is observed to honour the supreme sacrifice of the four Sahibzadas (sons of Guru Gobind Singh Ji)—Ajit Singh, Jujhar Singh, Zorawar Singh, and Fateh Singh. Statement 2 is incorrect: Sahibzada Zorawar Singh (aged 9) and Sahibzada Fateh Singh (aged 7) were bricked alive under the orders of Wazir Khan, the Mughal governor of Sirhind, at Sirhind (not Anandpur Sahib). Statement 3 is correct: Guru Gobind Singh Ji was the tenth Sikh Guru who institutionalized the Khalsa and passed the guruship permanently to the holy scripture, Guru Granth Sahib."
+      "explanation": "Statement 1 is correct: Enhanced meteorological modeling, early warnings, and rapid deployment of response teams have sharply brought down casualties from cyclones and heatwaves in India. Statement 2 is incorrect: The NDMA is chaired by the Prime Minister and functions under the administrative control of the Ministry of Home Affairs (MHA), not the Ministry of Earth Sciences. Statement 3 is correct: The Sendai Framework (2015–2030) targets a substantial reduction in global disaster mortality and economic losses."
     },
     {
-      "date": "28 Dec 2026",
-      "tag": "Polity · Judiciary & Reservations",
-      "q": "With reference to the constitutional provisions and judicial precedents regarding reservations for religious minorities in India, consider the following statements:\n1. The Constitution of India explicitly provides for a 50% reservation quota for religious minorities in public employment.\n2. According to judicial rulings, inclusion of specific communities in reservation schedules must be backed by quantifiable data demonstrating social backwardness and inadequate representation.\n3. Article 16(4) of the Constitution empowers the State to make provisions for the reservation of appointments in favor of any backward class of citizens which is not adequately represented in the services under the State.\nWhich of the statements given above are correct?",
+      "date": "29 Dec 2026",
+      "tag": "Polity · Parliamentary Procedures",
+      "q": "Consider the following statements regarding parliamentary privileges and rules of procedure in the Lok Sabha:\n1. Question Hour is the first hour of a sitting session where members ask questions to ministers, and prior notice under specific rule provisions is mandatory for making formal allegations against any minister.\n2. The Speaker of the Lok Sabha has the discretionary power to disallow questions that violate decorum or touch upon matters under adjudication.\n3. A cut motion is a special device introduced exclusively in the Rajya Sabha to curtail the budget demands presented by the government.\nWhich of the statements given above are correct?",
       "options": [
         "A. 1 and 2 only",
         "B. 2 and 3 only",
         "C. 1 and 3 only",
         "D. 1, 2 and 3"
       ],
-      "answerIndex": 1,
-      "explanation": "Statement 1 is incorrect: The Constitution does not provide reservation quotas specifically based on religion, nor does it mandate a 50% cap constitutionally (though judicial precedent from the Indra Sawhney case set a general 50% ceiling on total reservations). Statement 2 is correct: Courts have repeatedly held that any addition or continuation of reservation benefits for specific communities (including those with Christian or other religious backgrounds) must be justified through rigorous, quantifiable data establishing social backwardness. Statement 3 is correct: Article 16(4) provides the fundamental enabling framework for reservations for backward classes of citizens lacking adequate representation."
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: Question Hour requires strict adherence to notice rules, and members must give prior notice before leveling substantive allegations against ministers or fellow members. Statement 2 is correct: The Speaker is the final authority in deciding the admissibility of questions and can disallow them if they breach house rules. Statement 3 is incorrect: Cut motions are exclusive to the Lok Sabha, as financial demands and grants are voted upon only in the Lower House."
     },
     {
-      "date": "28 Dec 2026",
-      "tag": "Environment & Ecology · Biodiversity",
-      "q": "Consider the following statements regarding the Nilgiri Tahr:\n1. It is the state animal of Tamil Nadu.\n2. It is endemic to the Nilgiri Hills and parts of the Western Ghats only in the states of Tamil Nadu and Kerala.\n3. It is classified as 'Critically Endangered' on the IUCN Red List.\nWhich of the statements given above are correct?",
+      "date": "29 Dec 2026",
+      "tag": "Economy · Energy Subsidies & Pricing",
+      "q": "Consider the following statements regarding Liquefied Petroleum Gas (LPG) pricing and under-recoveries in India:\n1. Under-recovery on domestic LPG occurs when Oil Marketing Companies (OMCs) are forced to sell fuel below the cost determined by international benchmarks like the Saudi Aramco Contract Price (Saudi CP).\n2. The burden of petroleum under-recoveries is borne exclusively by private sector petroleum refiners without any fiscal support from the central government.\n3. Geographical Indication (GI) tags have direct implications on the international import price of fossil fuels.\nWhich of the statements given above are correct?",
       "options": [
         "A. 1 only",
         "B. 1 and 2 only",
         "C. 2 and 3 only",
         "D. 1, 2 and 3"
       ],
-      "answerIndex": 1,
-      "explanation": "Statement 1 is correct: The Nilgiri Tahr (*Nilgiritragus hylocrius*) is the state animal of Tamil Nadu. Statement 2 is correct: It is a wild ungulate endemic to the open montane grassland habitats of the South Western Ghats spanning the states of Tamil Nadu and Kerala. Statement 3 is incorrect: The Nilgiri Tahr is categorized as 'Endangered' (not Critically Endangered) on the IUCN Red List, though its population remains fragmented and vulnerable to habitat loss and poaching."
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: LPG under-recoveries represent the revenue loss incurred by OMCs when retail selling prices lag behind international import parity prices like the Saudi CP. Statement 2 is incorrect: Under-recoveries are typically shared among upstream public sector undertakings (ONGC/OIL), OMCs, and the central government through budgetary subsidies. Statement 3 is incorrect: GI tags pertain to intellectual property rights for goods originating from a specific geographical region and have no bearing on international fossil fuel import prices."
     },
     {
-      "date": "28 Dec 2026",
-      "tag": "Geography · Geomorphology",
-      "q": "Consider the following statements regarding earthquakes and tectonic activity in the Indian subcontinent:\n1. The Peninsular region of India is considered a stable shield area, completely immune to seismic activity of any magnitude.\n2. Micro-seismic activity and occasional tremors can occur in the interior of southern peninsular states due to intra-plate fault movements.\n3. The National Center for Seismology (NCS) under the Ministry of Earth Sciences is the nodal agency for monitoring earthquake activity in the country.\nWhich of the statements given above are correct?",
+      "date": "29 Dec 2026",
+      "tag": "Geography · Climatology & Monsoons",
+      "q": "With reference to the Northeast Monsoon (Winter Monsoon) in India, consider the following statements:\n1. The southern peninsula of India, particularly Tamil Nadu, receives a substantial portion of its annual rainfall during the Northeast monsoon season.\n2. The rainfall during this season is primarily associated with the retreat of the Southwest monsoon winds interacting with western disturbances over the Bay of Bengal.\n3. Interannual variability can lead to alternating phases of deficient and surplus northeast monsoon seasons across the southern peninsular states.\nWhich of the statements given above are correct?",
       "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 1,
-      "explanation": "Statement 1 is incorrect: While the Indian Peninsular Shield is historically more stable than the Himalayan belt, it is not immune to earthquakes. Major historic events like the Koyna (1967) and Latur (1993) earthquakes demonstrate that moderate-to-high magnitude earthquakes can occur in peninsular India. Statement 2 is correct: Minor tremors and micro-seismic events frequently occur in various southern states due to reactivation of ancient fault lines or reservoir-triggered seismicity. Statement 3 is correct: The National Center for Seismology (NCS) under the Ministry of Earth Sciences monitors earthquake activity across the country on a 24/7 basis."
-    },
-    {
-      "date": "28 Dec 2026",
-      "tag": "Science & Tech · Cybersecurity",
-      "q": "With reference to cybersecurity frameworks and institutions in India, consider the following statements:\n1. CERT-In (Indian Computer Emergency Response Team) is the national nodal agency for responding to cybersecurity incidents and is operational under the Ministry of Electronics and Information Technology (MeitY).\n2. Under the Information Technology Act, organizations are legally mandated to report certain types of cyber incidents to CERT-In within a specified timeframe.\n3. Banks and financial institutions are exempt from reporting cyber incidents to CERT-In because they report exclusively to the Securities and Exchange Board of India (SEBI).\nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
+        "A. 1 and 3 only",
+        "B. 1 and 2 only",
+        "C. 2 and 3 only",
         "D. 1, 2 and 3"
       ],
       "answerIndex": 0,
-      "explanation": "Statement 1 is correct: CERT-In is the national nodal agency under MeitY charged with combating cyber attacks, issuing advisories, and coordinating emergency response. Statement 2 is correct: Under Section 35BC of the IT Act and associated directions, entities are required to report cyber incidents (such as data breaches and ransomware attacks) to CERT-In within mandatory timelines. Statement 3 is incorrect: Banks and financial institutions are not exempt; they must report cyber incidents to CERT-In alongside sector-specific regulators like the RBI, SEBI, or IRDAI."
+      "explanation": "Statement 1 is correct: States like Tamil Nadu, coastal Andhra Pradesh, and Kerala receive a major share of their annual rainfall during the October–December northeast monsoon. Statement 2 is incorrect: Northeast monsoon winds are driven by high-pressure conditions over the Siberian region causing northeasterly trade winds to pick up moisture from the Bay of Bengal, distinct from retreating southwest monsoon dynamics. Statement 3 is correct: The region experiences significant decadal and interannual variability, alternating between deficient and surplus monsoon years."
     },
     {
-      "date": "28 Dec 2026",
-      "tag": "International Relations · Treaties & Ports",
-      "q": "Consider the following pairs regarding major land ports and international border crossings between India and its neighbors:\n1. Petrapole : India-Bangladesh border\n2. Attari : India-Pakistan border\n3. Raxaul : India-Nepal border\nHow many of the above pairs are correctly matched?",
-      "options": [
-        "A. Only one pair",
-        "B. Only two pairs",
-        "C. All three pairs",
-        "D. None of the pairs"
-      ],
-      "answerIndex": 2,
-      "explanation": "Pair 1 is correctly matched: Petrapole, located in West Bengal, is the largest land port on the India-Bangladesh border and a critical hub for bilateral trade and passenger movement. Pair 2 is correctly matched: Attari, near Amritsar in Punjab, is the only operational land transit route for international passengers and trade between India and Pakistan. Pair 3 is correctly matched: Raxaul, located in Bihar, serves as a major gateway and land port for transit and trade between India and Nepal."
-    },
-    {
-      "date": "28 Dec 2026",
-      "tag": "Polity · Parliament",
-      "q": "With reference to the Parliamentary procedures in India, consider the following statements:\n1. The 'Zero Hour' is an explicit feature explicitly mentioned in the Rules of Procedure and Conduct of Business in Lok Sabha.\n2. Raising matters during Zero Hour starts immediately after the Question Hour without requiring prior notice to the Speaker.\n3. Rajya Sabha members enjoy the right to move adjournment motions to draw attention to urgent matters of public importance.\nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. 1 and 3 only",
-        "D. 2 and 3 only"
-      ],
-      "answerIndex": 1,
-      "explanation": "Statement 1 is incorrect: Zero Hour is an Indian parliamentary innovation dating back to 1962, but it does *not* find any mention in the official Rules of Procedure and Conduct of Business in Parliament. It is an informal mechanism. Statement 2 is correct: Members can raise urgent issues during Zero Hour immediately after the Question Hour, usually without the mandatory advance notice required for other motions. Statement 3 is incorrect: The Adjournment Motion involves an element of censure against the government and is available *only* in the Lok Sabha, not in the Rajya Sabha."
-    },
-    {
-      "date": "28 Dec 2026",
-      "tag": "Economy · Public Finance",
-      "q": "Consider the following statements regarding State Government Securities (SGS) and borrowings in India:\n1. State Governments borrow funds from the market by issuing State Development Loans (SDLs), which are marketable securities.\n2. The Reserve Bank of India manages the borrowing program of State Governments through auctions conducted on its Core Banking Solution platform (E-Kuber).\n3. State Governments can borrow directly from external international markets in foreign currencies without requiring approval from the Central Government.\nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: State Governments raise domestic market loans through the issuance of State Development Loans (SDLs), which function as dated securities traded in the secondary market. Statement 2 is correct: RBI acts as the banker and debt manager to State Governments, conducting auctions for SDLs through its E-Kuber platform. Statement 3 is incorrect: Under Article 293(3) of the Constitution, a State Government cannot raise any foreign loan without the consent of the Government of India if there is any outstanding loan made to the State by the Centre or its predecessor."
-    },
-    {
-      "date": "28 Dec 2026",
-      "tag": "Geography · Rivers & Irrigation",
-      "q": "Consider the following statements regarding the Cauvery River basin and its interstate dynamics:\n1. The Cauvery River originates in the Brahmagiri Hills of the Western Ghats in Karnataka and flows into the Bay of Bengal.\n2. The Krishnarajasagara (KRS) Dam and the Mettur Dam are major water storage structures built across the Cauvery River.\n3. The Mekedatu balancing reservoir project has been a subject of interstate water-sharing disputes between Karnataka and Kerala.\nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: The Cauvery River rises at Talakaveri in the Brahmagiri range of the Western Ghats in Kodagu district of Karnataka and empties into the Bay of Bengal through Tamil Nadu. Statement 2 is correct: Krishnarajasagara Dam (Karnataka) and Mettur Dam (Tamil Nadu) are two prominent landmark dams constructed across the Cauvery River. Statement 3 is incorrect: The Mekedatu project dispute is primarily between Karnataka and *Tamil Nadu* (not Kerala), as Tamil Nadu opposes the construction citing potential reduction in downstream flows mandated by tribunal awards."
-    },
-    {
-      "date": "28 Dec 2026",
-      "tag": "History & Culture · Ancient Architecture",
-      "q": "With reference to Indian rock-cut architecture and temple construction styles, consider the following statements:\n1. The Pallava architecture at Mahabalipuram features monolithic rock-cut shrines known as 'Rathas'.\n2. The Dravidian style of temple architecture typically features a pyramidal tower known as a 'Vimana' over the sanctum sanctorum.\n3. Rock-cut cave architecture in Western India (such as Ajanta and Ellora) was exclusively patronized by Buddhist dynasties, with no Hindu or Jain influence.\nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: The monuments at Mahabalipuram built by the Pallava dynasty include monolithic rock-cut rathas (such as the Pancha Rathas). Statement 2 is correct: In the classical Dravidian architectural style, the main shrine features a multi-tiered pyramidal tower called a Vimana, accompanied by monumental gateway towers called Gopurams. Statement 3 is incorrect: Western Indian cave complexes like Ellora contain monuments belonging to *all three* major Indian religions—Buddhism, Hinduism, and Jainism (e.g., the monolithic Kailash Temple at Ellora is a masterpiece of Hindu rock-cut architecture)."
-    },
-    {
-      "date": "28 Dec 2026",
-      "tag": "Environment & Ecology · Climate",
-      "q": "Consider the following statements regarding the El Niño phenomenon:\n1. El Niño is characterized by the unusual warming of surface waters in the eastern and central tropical Pacific Ocean.\n2. During an El Niño year, the trade winds blowing from east to west across the Pacific typically become stronger than normal.\n3. In India, an active El Niño phase is historically often associated with deficient monsoon rainfall and drought conditions.\nWhich of the statements given above are correct?",
+      "date": "29 Dec 2026",
+      "tag": "Environment & Ecology · Waste Management",
+      "q": "Consider the following statements regarding plastic waste management and pilgrimage site preservation in India:\n1. Under the Plastic Waste Management Rules, single-use plastic items exhibiting low utility and high littering potential have been systematically notified for bans.\n2. Special sanitation drives at ecologically fragile religious and trekking sites are strictly outside the purview of local district administrative bodies.\n3. Extended Producer Responsibility (EPR) mandates producers, importers, and brand-owners to ensure environmentally sound management of plastic packaging waste.\nWhich of the statements given above are correct?",
       "options": [
         "A. 1 and 3 only",
         "B. 2 only",
@@ -159,173 +107,225 @@
         "D. 1, 2 and 3"
       ],
       "answerIndex": 0,
-      "explanation": "Statement 1 is correct: El Niño is the warm phase of the El Niño-Southern Oscillation (ENSO), marked by sustained warming of sea surface temperatures across the central and eastern tropical Pacific. Statement 2 is incorrect: During El Niño, the Walker circulation weakens, and the normal easterly trade winds weaken or even reverse to blow from west to east. Statement 3 is correct: El Niño events disrupt atmospheric circulation patterns, often resulting in suppressed rainfall and drought-like conditions over the Indian subcontinent during the southwest monsoon season."
+      "explanation": "Statement 1 is correct: The Plastic Waste Management Rules target identified single-use plastic items with low utility and high littering index. Statement 2 is incorrect: District administrations play a pivotal frontline role in organizing special cleaning and waste-clearing campaigns (e.g., in fragile zones like Sabarimala). Statement 3 is correct: EPR is a core pillar of India's plastic waste regulations, placing the onus on commercial brand-owners for post-consumer waste recovery."
     },
     {
-      "date": "28 Dec 2026",
-      "tag": "Science & Tech · Space",
-      "q": "With reference to astronomical bodies and deep space missions, consider the following statements:\n1. Lagrange points are positions in space where the gravitational forces of a two-body system (like the Sun and the Earth) produce enhanced regions of gravitational stability.\n2. The James Webb Space Telescope is positioned in a halo orbit around the Sun-Earth L1 Lagrange point.\n3. ISRO's Aditya-L1 mission is placed in a halo orbit around the Sun-Earth L1 point to study the solar corona continuously without occultation.\nWhich of the statements given above are correct?",
+      "date": "29 Dec 2026",
+      "tag": "Polity · Constitutional Provisions & Tribes",
+      "q": "Consider the following provisions relating to scheduled areas and tribal rights in India under the Constitution:\n1. The Fifth Schedule of the Constitution applies to the tribal areas of any State other than the States of Assam, Meghalaya, Tripura, and Mizoram.\n2. The Governor of a State having Scheduled Areas is empowered to direct that any particular Act of Parliament or of the Legislature of the State shall not apply to a Scheduled Area or shall apply subject to specified modifications.\n3. Land acquisition or transfer of mining leases in Scheduled Areas does not require consultation with the Gram Sabhas under any statutory framework.\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: The Fifth Schedule covers tribal-dominated areas in states outside Assam, Meghalaya, Tripura, and Mizoram (which fall under the Sixth Schedule). Statement 2 is correct: Article 244(1) read with the Fifth Schedule vests sweeping powers in the Governor to modify or restrict central/state laws in Scheduled Areas to safeguard tribal interests. Statement 3 is incorrect: Under provisions like the PESA Act (1996) and Forest Rights Act, consultation with Gram Sabhas is mandatory for land acquisition and resource allocation in scheduled domains."
+    },
+    {
+      "date": "29 Dec 2026",
+      "tag": "Art & Culture · Intellectual Property Rights",
+      "q": "With reference to Geographical Indication (GI) tags in India, consider the following statements:\n1. A GI tag is an insignia granted to agricultural, natural, or manufactured goods originating from a distinct territorial region that possess unique qualities linked to that geography.\n2. The registration and protection of GIs in India are governed by the Geographical Indications of Goods (Registration and Protection) Act, 1999.\n3. Once granted, a GI registration remains valid in perpetuity without any requirement for periodic renewals.\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: GI tags identify products possessing qualities or reputation tied strictly to their place of origin. Statement 2 is correct: The statute implementing this in India is the GI Act of 1999, administered by the Controller General of Patents, Designs and Trademarks. Statement 3 is incorrect: A GI registration is valid for 10 years, but unlike patents, it can be renewed indefinitely for further periods of 10 years."
+    },
+    {
+      "date": "29 Dec 2026",
+      "tag": "Economy · Banking Sector Statistics & Review",
+      "q": "Consider the following statements regarding the annual publications of the Reserve Bank of India on the banking sector:\n1. The 'Report on Trend and Progress of Banking in India' is a statutory publication released in compliance with the Banking Regulation Act, 1949.\n2. 'Statistical Tables Relating to Banks in India' provides comprehensive, entity-wise financial data covering assets, liabilities, and maturity profiles across commercial and cooperative banks.\n3. The Reserve Bank of India has statutory powers to inspect commercial banks but has no jurisdiction over cooperative credit institutions.\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: Released under Section 36(2) of the Banking Regulation Act, 1949, the Report on Trend and Progress of Banking in India details the performance of commercial and cooperative banks. Statement 2 is correct: 'Statistical Tables Relating to Banks in India' compiles granular entity-level balance sheet and operational statistics. Statement 3 is incorrect: Following legislative amendments, cooperative banks are fully under the regulatory and supervisory purview of the RBI regarding banking functions."
+    },
+    {
+      "date": "29 Dec 2026",
+      "tag": "Economy · Financial Sector Penalties",
+      "q": "Consider the following statements regarding the regulatory powers of the Reserve Bank of India (RBI) over Non-Banking Financial Companies (NBFCs) and Co-operative Banks:\n1. The RBI can impose monetary penalties on cooperative banks and NBFCs for non-compliance with statutory directions or KYC guidelines.\n2. Penalties imposed by the RBI on financial institutions extinguish the criminal liability of the institution's management under all circumstances.\n3. Section 45N of the Reserve Bank of India Act, 1934 empowers the central bank to collect information from non-banking institutions.\nWhich of the statements given above are correct?",
       "options": [
         "A. 1 and 3 only",
-        "B. 2 only",
-        "C. 1 and 2 only",
+        "B. 1 and 2 only",
+        "C. 2 and 3 only",
         "D. 1, 2 and 3"
       ],
       "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Lagrange points are points of equilibrium in space where gravitational pull of two large masses precisely equals the centripetal force required for a small object to move with them. Statement 2 is incorrect: The James Webb Space Telescope (JWST) is positioned around the Sun-Earth *L2* point, whereas the SOHO and Aditya-L1 spacecraft are positioned at the *L1* point. Statement 3 is correct: Aditya-L1 orbits the Sun-Earth L1 point (about 1.5 million km from Earth), providing an uninterrupted view of the Sun without being blocked by Earth's shadow."
+      "explanation": "Statement 1 is correct: The RBI exercises statutory authority to penalize NBFCs and co-operative banks for regulatory infractions, including KYC norms. Statement 2 is incorrect: Regulatory monetary penalties imposed by the RBI for administrative non-compliance do not automatically bar or extinguish separate criminal investigations or liabilities under other penal statutes. Statement 3 is correct: Section 45N of the RBI Act empowers the bank to call for information from non-banking financial institutions."
     },
     {
-      "date": "28 Dec 2026",
-      "tag": "Economy · Banking",
-      "q": "Consider the following statements regarding the types of bank accounts and deposits in commercial banks:\n1. Current accounts are demand deposits that typically offer high interest rates to encourage long-term household savings.\n2. Savings bank accounts have restrictions on the number and amount of withdrawals permitted within a specific time period to discourage commercial usage.\n3. Certificate of Deposit (CD) is a negotiable money market instrument issued in dematerialized form by scheduled commercial banks against term deposits.\nWhich of the statements given above are correct?",
+      "date": "29 Dec 2026",
+      "tag": "Polity · Transport & Road Safety Legislation",
+      "q": "With reference to road safety regulations and traffic violation management in India, consider the following statements:\n1. The Motor Vehicles Act empowers the central government to formulate nationwide frameworks, while implementation and traffic enforcement rest primarily with state governments.\n2. A points-based license violation system penalizes drivers by accumulating demerit points for repeated traffic infractions, potentially leading to license suspension.\n3. State governments are prohibited from introducing any digital portals or electronic challan systems for traffic monitoring.\nWhich of the statements given above are correct?",
       "options": [
         "A. 1 and 2 only",
         "B. 2 and 3 only",
         "C. 1 and 3 only",
         "D. 1, 2 and 3"
       ],
-      "answerIndex": 1,
-      "explanation": "Statement 1 is incorrect: Current accounts are transactional demand deposits used primarily by businesses and do *not* pay any interest to the account holder. Statement 2 is correct: Savings accounts are meant for individual savings and carry regulatory guidelines limiting the frequency of transactions and withdrawals to prevent commercial exploitation. Statement 3 is correct: Certificates of Deposit are short-term negotiable term deposit receipts issued by banks in demat form, functioning as prominent money market instruments."
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: Road transport legislation is framed centrally under the Motor Vehicles Act, while state police and transport departments execute enforcement. Statement 2 is correct: Points-based systems assign demerit points for offenses like speeding or dangerous driving, leading to progressive penalties or cancellation. Statement 3 is incorrect: Digital e-challan systems and centralized databases (like VAHAN and SARATHI) are actively integrated across states to streamline enforcement."
     },
     {
-      "date": "28 Dec 2026",
-      "tag": "Polity · Federalism",
-      "q": "Consider the following statements regarding the legislative powers of the Union and States under the Seventh Schedule of the Constitution:\n1. The Union List contains subjects of national importance where Parliament has exclusive power to make laws.\n2. In the event of a repugnancy between a Central law and a State law on a matter enumerated in the Concurrent List, the State law shall always prevail within that State regardless of parliamentary assent.\n3. Residuary powers—matters not enumerated in any of the three lists—are vested exclusively in the Parliament.\nWhich of the statements given above are correct?",
+      "date": "29 Dec 2026",
+      "tag": "International Relations · Diplomatic Norms",
+      "q": "With reference to diplomatic practices and the Vienna Convention on Diplomatic Relations, 1961, consider the following statements:\n1. Diplomatic immunity protects diplomatic agents from the criminal jurisdiction of the receiving State under all conditions, without any exceptions.\n2. Summoning a foreign envoy by a Ministry of Foreign Affairs is a formal diplomatic instrument used to convey displeasure, register protests, or seek clarifications on bilateral issues.\n3. The host state is under an international obligation to protect diplomatic premises from any intrusion or damage.\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 2 and 3 only",
+        "B. 1 and 2 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is incorrect: While diplomatic agents enjoy immunity from criminal jurisdiction, the sending State can waive this immunity, and certain civil suits under specific commercial or professional activities outside official functions can have exceptions. Statement 2 is correct: Summoning an envoy is a standard diplomatic practice to register formal protests or communicate diplomatic positions. Statement 3 is correct: Article 22 of the Vienna Convention establishes the inviolability of diplomatic missions and mandates host states to take steps to protect them."
+    },
+    {
+      "date": "29 Dec 2026",
+      "tag": "International Relations · Global Geopolitics",
+      "q": "Consider the following statements regarding international law, non-intervention, and foreign policy stances of India:\n1. The principle of non-intervention in the domestic affairs of sovereign states is a cornerstone of customary international law and the United Nations Charter.\n2. India's traditional foreign policy emphasizes strategic autonomy, advocating for peaceful dialogue and restraint in regions experiencing domestic political turmoil or external military intervention.\n3. India is a permanent member of the United Nations Security Council with veto power over regional conflict resolutions.\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: Article 2(7) of the UN Charter enshrines the principle of non-intervention in matters essentially within domestic jurisdiction. Statement 2 is correct: India consistently champions strategic autonomy, urging restraint and dialogue during international crises rather than aligning with unilateral interventions. Statement 3 is incorrect: India is not a permanent member of the UNSC (the P5 consists of the US, UK, France, Russia, and China)."
+    },
+    {
+      "date": "29 Dec 2026",
+      "tag": "Science & Tech · Infrastructure Engineering",
+      "q": "Consider the following statements regarding urban mass transit systems (such as Metro Rail projects) in India:\n1. Metro rail projects in India are executed under the broad technical and safety frameworks specified by the Metro Railways (Operation and Maintenance) Act and oversight by the Commissioner of Railway Safety (CRS).\n2. Precision alignment and structural integrity of metro pillars are critical engineering parameters governed by strict tolerance limits to prevent structural failures.\n3. Private entities are barred from undertaking any construction or consultancy work in urban transit infrastructure across India.\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: Metro railways operate under dedicated central legislation and safety certifications managed by the CRS or designated safety commissioners. Statement 2 is correct: Structural tolerances for metro pillars and viaducts demand high engineering precision; deviations require immediate remediation or rebuilding. Statement 3 is incorrect: Public-Private Partnerships (PPP) and private engineering firms are extensively engaged in constructing and operating metro projects in India."
+    },
+    {
+      "date": "29 Dec 2026",
+      "tag": "Geography · Mineral Resources & Mining",
+      "q": "Consider the following statements regarding major mineral resources and mining regulation in India:\n1. Major minerals such as iron ore, bauxite, and coal are regulated primarily under the Mines and Minerals (Development and Regulation) Act (MMDR Act), 1957.\n2. Mineral concessions for major minerals are granted by respective State Governments through auction processes, with prior approval of the Central Government where mandated.\n3. The Central Government holds exclusive ownership of all mineral deposits found within the territorial waters and Exclusive Economic Zone (EEZ) of India.\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1, 2 and 3",
+        "B. 1 and 2 only",
+        "C. 2 and 3 only",
+        "D. 1 and 3 only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: The MMDR Act governs the regulatory framework for mining of major minerals in India. Statement 2 is correct: State governments grant mining leases through competitive transparent auctions as per MMDR provisions, often requiring central clearances for specific minerals. Statement 3 is correct: Under Article 297 of the Constitution, all lands, minerals, and other things of value underlying the ocean within the territorial waters or the continental shelf/EEZ of India vest in the Union and are held for the purposes of the Union."
+    },
+    {
+      "date": "29 Dec 2026",
+      "tag": "Economy · Transport & Public Logistics",
+      "q": "With reference to public road transport corporations and seasonal passenger rush management in India, consider the following statements:\n1. State Road Transport Undertakings (SRTUs) are established under the Road Transport Corporations Act to provide efficient passenger transport services.\n2. Operation of special festival transport services by state transport corporations requires explicit prior sanction from the Reserve Bank of India.\n3. Digital reservation platforms integrated with state transport networks help optimize seat allocation and passenger load management during peak seasonal rushes.\nWhich of the statements given above are correct?",
       "options": [
         "A. 1 and 3 only",
-        "B. 2 only",
-        "C. 1 and 2 only",
+        "B. 1 and 2 only",
+        "C. 2 and 3 only",
         "D. 1, 2 and 3"
       ],
       "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Article 246 and the Seventh Schedule grant Parliament exclusive legislative jurisdiction over subjects listed in List I (Union List). Statement 2 is incorrect: Under Article 254, if a State law on a Concurrent List subject is repugnant to a Central law, the Central law prevails. The State law can prevail only if it received the prior assent of the President, and even then, Parliament can subsequently override it by making a law on the same matter. Statement 3 is correct: Under Article 248, residuary powers of legislation (matters not covered in Union, State, or Concurrent lists) are vested entirely in the Parliament."
+      "explanation": "Statement 1 is correct: SRTUs are statutory corporations formed under the Road Transport Corporations Act, 1950, to operate public transport. Statement 2 is incorrect: The RBI has no regulatory role in scheduling festival buses or managing operational logistics of state road transport. Statement 3 is correct: Digital portals and reservation systems facilitate advance seat booking and efficient deployment of special fleets during high-demand festival seasons."
     },
     {
-      "date": "28 Dec 2026",
-      "tag": "Geography · Geomorphology",
-      "q": "Consider the following pairs of mountain ranges and their geographic locations:\n1. Zanskar Range : Trans-Himalayas\n2. Pir Panjal Range : Lesser Himalayas\n3. Dhaulagiri Range : Greater Himalayas\nHow many of the above pairs are correctly matched?",
-      "options": [
-        "A. Only one pair",
-        "B. Only two pairs",
-        "C. All three pairs",
-        "D. None of the pairs"
-      ],
-      "answerIndex": 2,
-      "explanation": "Pair 1 is correctly matched: The Zanskar Range is a mountain range in the Himalayas/Trans-Himalayas that separates Zanskar from Ladakh. Pair 2 is correctly matched: The Pir Panjal is the largest and most prominent range of the Lesser Himalayas (Himachal system), running from east-southeast to west-northwest. Pair 3 is correctly matched: Dhaulagiri is a major mountain massif forming part of the Greater Himalayas (Himadri) located in north-central Nepal."
-    },
-    {
-      "date": "28 Dec 2026",
-      "tag": "History & Culture · Modern Indian History",
-      "q": "With reference to the freedom struggle and legislative milestones in British India, consider the following statements:\n1. The Government of India Act of 1919 introduced Dyarchy at the provincial level, dividing executive subjects into 'Transferred' and 'Reserved'.\n2. The Government of India Act of 1935 abolished provincial dyarchy and introduced dyarchy at the Central level (though it never came into operation).\n3. The Cripps Mission (1942) proposed immediate complete independence for India upon the conclusion of the Second World War.\nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: The Montagu-Chelmsford Reforms (Government of India Act, 1919) instituted dyarchy in provinces, splitting subjects into reserved (administered by Governor and executive council) and transferred (by ministers responsible to the legislature). Statement 2 is correct: The 1935 Act dismantled provincial dyarchy and introduced it at the federal/central level, but the federation part was never implemented due to princely states withholding accession. Statement 3 is incorrect: The Cripps Mission proposed Dominion Status (not immediate complete independence) after the end of the war, along with provisions for a constitution-making body."
-    },
-    {
-      "date": "28 Dec 2026",
-      "tag": "Environment & Ecology · Wetlands",
-      "q": "Consider the following statements regarding the Ramsar Convention on Wetlands:\n1. It is an intergovernmental treaty dedicated to the conservation and wise use of wetlands and their resources.\n2. Under the convention, the Montreux Record is maintained as a register of wetland sites on the List of Wetlands of International Importance where changes in ecological character have occurred, are occurring, or are likely to occur.\n3. India has zero Ramsar sites designated under this convention as of 2026.\nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: The Ramsar Convention, signed in Ramsar, Iran, in 1971, is the landmark global treaty focused on wetland conservation and sustainable utilization. Statement 2 is correct: The Montreux Record is a specialized register maintained under the Ramsar mechanism highlighting sites facing adverse ecological transformations due to anthropogenic or natural pressures. Statement 3 is incorrect: India has dozens of designated Ramsar sites distributed across multiple states (such as Keoladeo National Park and Loktak Lake, which have also featured in the Montreux Record)."
-    },
-    {
-      "date": "28 Dec 2026",
-      "tag": "Science & Tech · Biotechnology",
-      "q": "With reference to modern gene editing technologies, consider the following statements:\n1. CRISPR-Cas9 technology utilizes an engineered guide RNA molecule to locate and bind to specific target sequences in DNA.\n2. The Cas9 enzyme acts as molecular scissors to cut the DNA strand at the targeted location.\n3. CRISPR technology can only be used for gene deletion and cannot be used to insert or replace specific DNA sequences.\nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: CRISPR-Cas9 systems use a custom-designed guide RNA (gRNA) that matches the target DNA sequence to direct the protein machinery to the exact spot. Statement 2 is correct: The Cas9 protein functions as an endonuclease (molecular scissors) to make precise double-stranded breaks in the DNA. Statement 3 is incorrect: CRISPR is highly versatile; beyond gene knockout (deletion), it can be used for gene insertion, correction of point mutations, and targeted epigenetic regulation."
-    },
-    {
-      "date": "28 Dec 2026",
-      "tag": "International Relations · Global Groupings",
-      "q": "Consider the following statements regarding the Indian Ocean Rim Association (IORA):\n1. It is a regional intergovernmental organization established to strengthen regional cooperation and sustainable development within the Indian Ocean region.\n2. Membership of IORA is strictly restricted to sovereign island nations located inside the waters of the Indian Ocean, excluding landlocked or transcontinental countries.\n3. India is a founding member of IORA.\nWhich of the statements given above are correct?",
+      "date": "29 Dec 2026",
+      "tag": "Polity · Land Acquisition & Agrarian Laws",
+      "q": "Consider the following statements regarding land acquisition and consent mechanisms in India:\n1. The Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement (LARR) Act, 2013 mandates social impact assessments and consent thresholds for private and public-private partnership projects.\n2. Signing a preliminary consent form or participating in dialogue for land purchase voluntarily binds a landholder to compulsory immediate alienation of property under all circumstances.\n3. The Inspector General of Registration in a state oversees the registration of documents, including sale deeds and land transfers, under the Registration Act, 1908.\nWhich of the statements given above are correct?",
       "options": [
         "A. 1 and 3 only",
-        "B. 2 only",
-        "C. 1 and 2 only",
+        "B. 1 and 2 only",
+        "C. 2 and 3 only",
         "D. 1, 2 and 3"
       ],
       "answerIndex": 0,
-      "explanation": "Statement 1 is correct: IORA is an intergovernmental forum established in 1997 to promote economic cooperation, maritime safety, and sustainable development among Indian Ocean littoral states. Statement 2 is incorrect: Membership is open to all sovereign states of the Indian Ocean rim whose shores wash into the ocean; it includes countries from Africa, Asia, and Australasia (e.g., Australia, South Africa, Iran, India), and does not exclude nations based on littoral status as long as they border the basin. Statement 3 is correct: India was one of the driving forces behind the establishment of IORA and is a founding member."
+      "explanation": "Statement 1 is correct: The LARR Act, 2013 requires mandatory Social Impact Assessment (SIA) and specified percentages of landowner consent for PPP and private projects. Statement 2 is incorrect: Initial consent forms or preliminary discussions do not legally alienate title or force a sale until formal registered conveyance deeds are executed. Statement 3 is correct: The Inspector General of Registration administers the Registration Act, overseeing official registration of property transactions and valuation guidelines."
+    },
+    {
+      "date": "29 Dec 2026",
+      "tag": "History & Culture · Biographies & Administration",
+      "q": "Consider the following statements regarding the administrative structure and governance traditions in modern Indian states:\n1. The Chief Secretary of a State is the senior-most civil servant heading the state civil service and acts as the principal advisor to the Chief Minister on administrative matters.\n2. State-level administrative bodies governing religious institutions, trusts, and endowments operate under specific state legislative enactments rather than central ecclesiastical laws.\n3. Civil servants in India are barred from holding cultural, literary, or non-administrative honorary advisory positions after retirement under constitutional provisions.\nWhich of_the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: The Chief Secretary is the administrative head of the state secretariat, heading the state bureaucracy and advising the executive. Statement 2 is correct: Temples, religious trusts, and endowments (such as Devaswom Boards) are administered via state-specific statutory acts. Statement 3 is incorrect: Retired civil servants frequently engage in literary, cultural, or public advisory roles, subject to standard post-retirement cooling-off rules regarding commercial employment and sensitive government interactions."
     }
   ],
   "sources": [
     {
-      "title": "RBI (28 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64261"
+      "title": "RBI (29 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272"
     },
     {
       "title": "RBI (28 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64260"
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271"
     },
     {
       "title": "RBI (28 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64259"
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270"
     },
     {
       "title": "RBI (28 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64258"
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64269"
     },
     {
       "title": "RBI (28 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257"
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64268"
     },
     {
-      "title": "RBI (25 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256"
+      "title": "RBI (28 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64267"
     },
     {
-      "title": "RBI (25 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255"
+      "title": "RBI (28 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64266"
     },
     {
-      "title": "RBI (24 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254"
+      "title": "RBI (28 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64265"
     },
     {
-      "title": "RBI (24 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253"
+      "title": "RBI (28 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264"
     },
     {
-      "title": "RBI (24 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252"
+      "title": "RBI (28 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263"
     },
     {
-      "title": "The Hindu (28 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece"
+      "title": "The Hindu (29 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/disaster-preparedness-measures-led-to-sharp-decline-in-deaths-nityanand-rai/article71867735.ece"
     },
     {
-      "title": "The Hindu (28 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/kerala/cpim-blames-keralam-govt-for-tdb-presidents-death-congress-terms-charges-political-bankruptcy/article71864267.ece"
+      "title": "The Hindu (29 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/kerala/k-jayakumar-former-keralam-chief-secretary-and-tdb-president-cremated-with-full-state-honours/article71867836.ece"
     },
     {
-      "title": "The Hindu (28 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/west-bengal/as-west-bengal-enters-2027-the-ruling-bjp-looks-firmly-in-control-with-209-seats-in-the-294-member-house-and-eager-to-take-over-about-128-municipalities-in-the-stat/article71864067.ece"
+      "title": "The Hindu (29 Dec 2026)",
+      "uri": "https://www.thehindu.com/entertainment/movies/top-10-best-tamil-films-2026-dorothy-baththa-irandu-vaanam-makkal-kaavalan/article71864573.ece"
     },
     {
-      "title": "The Hindu (28 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/andhra-pradesh/vizianagaram-to-spend-200-crore-on-irrigation-works-under-jala-dhara-jala-harathi/article71863803.ece"
+      "title": "The Hindu (29 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/west-bengal/transport-services-begin-going-back-to-normal-in-west-bengal/article71867743.ece"
     },
     {
-      "title": "The Hindu (28 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/pm-modi-interacts-with-bal-puraskar-winners-urges-them-to-learn-about-sahibzadas-sacrifice/article71864218.ece"
+      "title": "The Hindu (29 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece"
     }
   ]
 }
