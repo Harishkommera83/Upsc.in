@@ -1,209 +1,66 @@
 {
-  "dateKey": "2026-12-30",
-  "displayDate": "30 Dec 2026",
-  "rangeLabel": "30 Nov 2026 – 30 Dec 2026",
-  "builtOn": "30 Dec 2026",
+  "dateKey": "2026-12-31",
+  "displayDate": "31 Dec 2026",
+  "rangeLabel": "01 Dec 2026 – 31 Dec 2026",
+  "builtOn": "31 Dec 2026",
   "theme": "Daily 6 AM Mixed GS + Current Affairs",
   "questions": [
     {
-      "date": "30 Dec 2026",
-      "tag": "Current Affairs · RBI",
-      "q": "With reference to recent policy and governance developments:\n\"Result of the 14-day Variable Rate Repo (VRR) auction held on December 30, 2026\"\nWhich of the following best describes the core context of this development?",
-      "options": [
-        "A. Tenor 14-day Notified Amount (in &#8377; crore) 1,50,000 Total amount of bids received (in &#8377; crore) 84,625 Amount allotted (in &#8377;",
-        "B. A constitutional amendment bill passed under Article 368",
-        "C. A bilateral defence logistics agreement outside India",
-        "D. None of the above"
-      ],
-      "answerIndex": 0,
-      "explanation": "Source (RBI, 30 Dec 2026): Tenor 14-day Notified Amount (in &#8377; crore) 1,50,000 Total amount of bids received (in &#8377; crore) 84,625 Amount allotted (in &#8377; crore) 84,625 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&"
-    },
-    {
-      "date": "30 Dec 2026",
-      "tag": "Current Affairs · RBI",
-      "q": "With reference to recent policy and governance developments:\n\"Money Market Operations as on December 29, 2026\"\nWhich of the following best describes the core context of this development?",
-      "options": [
-        "A. (Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment ",
-        "B. A constitutional amendment bill passed under Article 368",
-        "C. A bilateral defence logistics agreement outside India",
-        "D. None of the above"
-      ],
-      "answerIndex": 0,
-      "explanation": "Source (RBI, 30 Dec 2026): (Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 6,60,377.97 5.94 4.80-8.40 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I. Call Money 15,970.49 5.99 4.80-6.10 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II. Triparty Repo 4,70,534.05 5.90 5.70-"
-    },
-    {
-      "date": "30 Dec 2026",
-      "tag": "Current Affairs · RBI",
-      "q": "With reference to recent policy and governance developments:\n\"RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026\"\nWhich of the following best describes the core context of this development?",
-      "options": [
-        "A. On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, De",
-        "B. A constitutional amendment bill passed under Article 368",
-        "C. A bilateral defence logistics agreement outside India",
-        "D. None of the above"
-      ],
-      "answerIndex": 0,
-      "explanation": "Source (RBI, 30 Dec 2026): On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 30, 2026, as under: Sl. No. Notified Amount (&#8377; crore) Tenor (day) Window Timing Date of Reversal 1 1,50,000 14 09:30 AM to 10:00 AM January 13, 2027 (Wednesday) 2. The"
-    },
-    {
-      "date": "30 Dec 2026",
-      "tag": "Current Affairs · RBI",
-      "q": "With reference to recent policy and governance developments:\n\"RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka\"\nWhich of the following best describes the core context of this development?",
-      "options": [
-        "A. The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of &#8377;15 lakh (Rupees Fifteen lakh ",
-        "B. A constitutional amendment bill passed under Article 368",
-        "C. A bilateral defence logistics agreement outside India",
-        "D. None of the above"
-      ],
-      "answerIndex": 0,
-      "explanation": "Source (RBI, 30 Dec 2026): The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of &#8377;15 lakh (Rupees Fifteen lakh only) on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka (the bank) for contravention of provisions of Section 31 read with Section 56 of the Banking Re"
-    },
-    {
-      "date": "30 Dec 2026",
-      "tag": "Current Affairs · RBI",
-      "q": "With reference to recent policy and governance developments:\n\"RBI imposes monetary penalty on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka\"\nWhich of the following best describes the core context of this development?",
-      "options": [
-        "A. The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of &#8377;10 lakh (Rupees Ten lakh only",
-        "B. A constitutional amendment bill passed under Article 368",
-        "C. A bilateral defence logistics agreement outside India",
-        "D. None of the above"
-      ],
-      "answerIndex": 0,
-      "explanation": "Source (RBI, 30 Dec 2026): The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of &#8377;10 lakh (Rupees Ten lakh only) on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka (the bank) for contravention of provisions of Section 31 read with Section 56 of the Banking Regulation"
-    },
-    {
-      "date": "30 Dec 2026",
-      "tag": "Current Affairs · RBI",
-      "q": "With reference to recent policy and governance developments:\n\"RBI imposes monetary penalty on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka\"\nWhich of the following best describes the core context of this development?",
-      "options": [
-        "A. The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of &#8377;5 lakh (Rupees Five lakh only",
-        "B. A constitutional amendment bill passed under Article 368",
-        "C. A bilateral defence logistics agreement outside India",
-        "D. None of the above"
-      ],
-      "answerIndex": 0,
-      "explanation": "Source (RBI, 30 Dec 2026): The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of &#8377;5 lakh (Rupees Five lakh only) on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka (the bank) for contravention of provisions of Section 31 read with Section 56 of the Banking Regulation Act, 19"
-    },
-    {
-      "date": "30 Dec 2026",
-      "tag": "Current Affairs · RBI",
-      "q": "With reference to recent policy and governance developments:\n\"RBI imposes monetary penalty on The Belagavi District Central Co-operative Bank Ltd., Karnataka\"\nWhich of the following best describes the core context of this development?",
-      "options": [
-        "A. The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of &#8377;35 lakh (Rupees Thirty five l",
-        "B. A constitutional amendment bill passed under Article 368",
-        "C. A bilateral defence logistics agreement outside India",
-        "D. None of the above"
-      ],
-      "answerIndex": 0,
-      "explanation": "Source (RBI, 30 Dec 2026): The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of &#8377;35 lakh (Rupees Thirty five lakh only) on The Belagavi District Central Co-operative Bank Ltd., Karnataka (the bank) for contravention of provisions of Section 20 read with Section 56 of the Banking Regulation"
-    },
-    {
-      "date": "29 Dec 2026",
-      "tag": "Current Affairs · RBI",
-      "q": "With reference to recent policy and governance developments:\n\"RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions\"\nWhich of the following best describes the core context of this development?",
-      "options": [
-        "A. The Reserve Bank had issued the Reserve Bank of India (Non-Banking Financial Companies &ndash; Branch Authorisation) Directions, 2025 (herea",
-        "B. A constitutional amendment bill passed under Article 368",
-        "C. A bilateral defence logistics agreement outside India",
-        "D. None of the above"
-      ],
-      "answerIndex": 0,
-      "explanation": "Source (RBI, 29 Dec 2026): The Reserve Bank had issued the Reserve Bank of India (Non-Banking Financial Companies &ndash; Branch Authorisation) Directions, 2025 (hereafter referred as the &lsquo;Master Directions&rsquo;), on November 28, 2025 (updated as on April 15, 2026), which inter alia prescribes regulations on opening and closure of branch"
-    },
-    {
-      "date": "29 Dec 2026",
-      "tag": "Current Affairs · RBI",
-      "q": "With reference to recent policy and governance developments:\n\"State Government Securities - Full Auction Result\"\nWhich of the following best describes the core context of this development?",
-      "options": [
-        "A. The result of the auction of State Government Securities held on December 29, 2026 is as under: (Amount in &#8377; Crore) &nbsp; DELHI SGS 2",
-        "B. A constitutional amendment bill passed under Article 368",
-        "C. A bilateral defence logistics agreement outside India",
-        "D. None of the above"
-      ],
-      "answerIndex": 0,
-      "explanation": "Source (RBI, 29 Dec 2026): The result of the auction of State Government Securities held on December 29, 2026 is as under: (Amount in &#8377; Crore) &nbsp; DELHI SGS 2035 DELHI SGS 2041 GOA SGS 2036* KARNATAKA SGS 2040 Notified Amount 500 1000 100 2000 Tenor Re-issue of 7.95% DELHI SGS 2035 issued on 02-DEC-2026 Re-issue of 8.12% DELHI SGS 2041 "
-    },
-    {
-      "date": "29 Dec 2026",
-      "tag": "Current Affairs · RBI",
-      "q": "With reference to recent policy and governance developments:\n\"RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025\"\nWhich of the following best describes the core context of this development?",
-      "options": [
-        "A. The Reserve Bank has issued the entity-wise Digital Banking Channels Authorisation, Directions, 2025 by consolidating and updating the exist",
-        "B. A constitutional amendment bill passed under Article 368",
-        "C. A bilateral defence logistics agreement outside India",
-        "D. None of the above"
-      ],
-      "answerIndex": 0,
-      "explanation": "Source (RBI, 29 Dec 2026): The Reserve Bank has issued the entity-wise Digital Banking Channels Authorisation, Directions, 2025 by consolidating and updating the existing instructions on use of digital channels for providing banking services. 2. In view of the consolidated technological guidelines issued by Department of Supervision, the Chapter"
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Polity · Constitutional Bodies",
-      "q": "Consider the following statements regarding the Finance Commission of India:\n1. Its recommendations are advisory in nature and not legally binding on the Union Government.\n2. The Constitution specifies the exact qualifications of the Chairman and members of the Finance Commission.\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Finance Commission recommendations are advisory. Statement 2 is incorrect: Article 280(2) empowers Parliament by law to determine the qualifications of members and the manner of their selection (Finance Commission Act, 1951)."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Polity · Parliament",
-      "q": "With reference to Money Bills under the Constitution of India, consider the following statements:\n1. A Money Bill can be introduced in either House of Parliament with the prior recommendation of the President.\n2. The Rajya Sabha cannot amend or reject a Money Bill, and must return it within 14 days.\n3. The decision of the Speaker of the Lok Sabha on whether a Bill is a Money Bill is final.\nHow many of the above statements are correct?",
-      "options": [
-        "A. Only one",
-        "B. Only two",
-        "C. All three",
-        "D. None"
-      ],
-      "answerIndex": 1,
-      "explanation": "Statement 1 is incorrect: A Money Bill can only be introduced in the Lok Sabha (Article 109). Statements 2 and 3 are correct under Articles 109 and 110(3)."
-    },
-    {
-      "date": "Static / PYQ",
-      "tag": "Economy · Monetary Policy",
-      "q": "If the Reserve Bank of India decides to adopt an expansionist monetary policy, which of the following would it NOT do?\n1. Cut and optimize the Statutory Liquidity Ratio (SLR)\n2. Increase the Marginal Standing Facility (MSF) Rate\n3. Cut the Bank Rate and Repo Rate\nSelect the correct answer using the code given below:",
+      "date": "31 Dec 2026",
+      "tag": "Polity · Current Affairs",
+      "q": "Consider the following statements regarding the Delimitation Commission in India:\n1. The orders of the Delimitation Commission have the force of law and cannot be called in question before any court of law.\n2. The Chief Election Commissioner of India serves as an ex-officio member of the Delimitation Commission.\n3. The orders of the Delimitation Commission come into force on such date as specified by the President of India.\n\nWhich of the statements given above are correct?",
       "options": [
         "A. 1 and 2 only",
-        "B. 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 3,
+      "explanation": "Statement 1 is correct: Under Article 82 and relevant statutory provisions, orders of the Delimitation Commission have the force of law and cannot be challenged in any court. Statement 2 is correct: The Delimitation Commission consists of a retired Supreme Court judge as Chairperson, the Chief Election Commissioner (ex-officio), and State Election Commissioners of the concerned states (ex-officio). Statement 3 is correct: The orders are laid before the Lok Sabha and State Legislative Assemblies, but no modifications are permissible, and they take effect from a date specified by the President."
+    },
+    {
+      "date": "31 Dec 2026",
+      "tag": "Environment · Current Affairs",
+      "q": "With reference to the National Tiger Conservation Authority (NTCA), consider the following statements:\n1. It is a statutory body constituted under the provisions of the Environment (Protection) Act, 1986.\n2. The Union Minister of Environment, Forest and Climate Change serves as the ex-officio Chairperson of the NTCA.\n3. No alteration in the boundaries of a tiger reserve shall be made except on a recommendation of the NTCA and the approval of the National Board for Wild Life (NBWL).\n\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
         "C. 1 and 3 only",
         "D. 1, 2 and 3"
       ],
       "answerIndex": 1,
-      "explanation": "Increasing the MSF rate tightens liquidity (contractionary), whereas cutting SLR, Bank Rate, and Repo Rate injects liquidity (expansionary)."
+      "explanation": "Statement 1 is incorrect: NTCA is a statutory body established under the Wildlife (Protection) Act, 1972 (amended in 2006), not the Environment (Protection) Act, 1986. Statement 2 is correct: The Union Environment Minister heads the NTCA as its ex-officio Chairperson. Statement 3 is correct: Under Section 38V of the Wildlife Protection Act, 1972, no boundary alteration of a tiger reserve can occur without the NTCA's recommendation and NBWL approval."
     },
     {
-      "date": "Static / PYQ",
-      "tag": "Environment · Protected Areas",
-      "q": "Consider the following pairs of Ramsar Sites and their respective States:\n1. Chilika Lake : Odisha\n2. Keoladeo National Park : Rajasthan\n3. Loktak Lake : Manipur\n4. Deepor Beel : Tripura\nHow many of the above pairs are correctly matched?",
+      "date": "31 Dec 2026",
+      "tag": "Economy · Current Affairs",
+      "q": "Which of the following statements best describes the primary objective of a Variable Rate Repo (VRR) operation conducted by the Reserve Bank of India?",
       "options": [
-        "A. Only one pair",
-        "B. Only two pairs",
-        "C. Only three pairs",
-        "D. All four pairs"
+        "A. To permanently absorb excess durable liquidity from the banking system via market auctions.",
+        "B. To inject liquidity into the banking system at market-determined variable interest rates to ease temporary liquidity tightness.",
+        "C. To regulate long-term government bond yields by purchasing government securities in open market operations.",
+        "D. To provide short-term foreign exchange swap windows to commercial banks during currency volatility."
       ],
-      "answerIndex": 2,
-      "explanation": "Pairs 1, 2, and 3 are correctly matched. Pair 4 is incorrect: Deepor Beel is located in Assam, not Tripura."
+      "answerIndex": 1,
+      "explanation": "Variable Rate Repo (VRR) operations are conducted by the RBI under the Liquidity Adjustment Facility (LAF) to inject liquidity into the banking system at market-determined rates during times of temporary liquidity stress. Variable Rate Reverse Repo (VRRR), on the other hand, is used to absorb excess liquidity."
     },
     {
-      "date": "Static / PYQ",
-      "tag": "Modern History · National Movement",
-      "q": "With reference to the Swadeshi Movement, consider the following statements:\n1. It contributed to the revival of indigenous artisan crafts and industries.\n2. The National Council of Education was established as a part of the Swadeshi Movement.\nWhich of the statements given above is/are correct?",
+      "date": "30 Dec 2026",
+      "tag": "Economy · Static",
+      "q": "With reference to the Financial Stability and Development Council (FSDC), consider the following statements:\n1. FSDC is a statutory body created by an Act of Parliament following the 2008 global financial crisis.\n2. The Council is chaired by the Governor of the Reserve Bank of India.\n3. The Chairperson of the Insolvency and Bankruptcy Board of India (IBBI) is a member of the Council.\n\nWhich of the statements given above is/are correct?",
       "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
+        "A. 1 and 2 only",
+        "B. 3 only",
+        "C. 2 and 3 only",
+        "D. 1, 2 and 3"
       ],
-      "answerIndex": 2,
-      "explanation": "Both statements are correct. The Swadeshi Movement (1905) spurred indigenous enterprises (like Bengal Chemicals) and led to the National Council of Education (1906)."
+      "answerIndex": 1,
+      "explanation": "Statement 1 is incorrect: FSDC is a non-statutory executive council set up by the Government of India in 2010. Statement 2 is incorrect: It is chaired by the Union Finance Minister, not the RBI Governor (the RBI Governor heads the FSDC Sub-Committee). Statement 3 is correct: The members include heads of financial sector regulators (RBI, SEBI, PFRDA, IRDAI, IBBI) along with key economic ministry secretaries."
     },
     {
-      "date": "Static / PYQ",
-      "tag": "Geography · Indian Rivers",
-      "q": "Consider the following tributaries:\n1. Kabini\n2. Bhavani\n3. Hemavati\n4. Sabari\nHow many of the above are tributaries of the Kaveri River?",
+      "date": "31 Dec 2026",
+      "tag": "Geography · Current Affairs",
+      "q": "Consider the following tributaries of the Godavari River:\n1. Indravati\n2. Pranhita\n3. Manjira\n4. Sabari\n\nHow many of the above are left-bank tributaries of the Godavari River?",
       "options": [
         "A. Only one",
         "B. Only two",
@@ -211,62 +68,237 @@
         "D. All four"
       ],
       "answerIndex": 2,
-      "explanation": "Kabini, Bhavani, and Hemavati are tributaries of the Kaveri. Sabari is a major tributary of the Godavari River."
+      "explanation": "Indravati, Pranhita, and Sabari are major left-bank tributaries of the Godavari River. Manjira is a major right-bank tributary of the Godavari River originating in the Balaghat range. Therefore, exactly three of the listed rivers are left-bank tributaries."
     },
     {
-      "date": "Static / PYQ",
-      "tag": "Polity · Fundamental Rights",
-      "q": "Statement-I: Under Article 32, the Supreme Court can issue writs only for the enforcement of Fundamental Rights.\nStatement-II: The writ jurisdiction of High Courts under Article 226 is narrower than that of the Supreme Court under Article 32.\nWhich one of the following is correct in respect of the above statements?",
+      "date": "31 Dec 2026",
+      "tag": "International Relations · Current Affairs",
+      "q": "Consider the following pairs of maritime geographic features and their location:\n1. Neduntheevu (Delft Island) : Palk Strait\n2. Barren Island : Andaman Sea\n3. Minicoy Island : Eight Degree Channel\n\nHow many of the above pairs are correctly matched?",
       "options": [
-        "A. Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
-        "B. Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
-        "C. Statement-I is correct but Statement-II is incorrect",
-        "D. Statement-I is incorrect but Statement-II is correct"
+        "A. Only one pair",
+        "B. Only two pairs",
+        "C. All three pairs",
+        "D. None"
       ],
-      "answerIndex": 2,
-      "explanation": "Statement-I is correct. Statement-II is incorrect: High Courts under Article 226 have wider writ jurisdiction because they can issue writs for both Fundamental Rights and other legal rights."
+      "answerIndex": 1,
+      "explanation": "Pair 1 is correctly matched: Neduntheevu (also known as Delft Island) is located in the Palk Strait near Northern Sri Lanka. Pair 2 is correctly matched: Barren Island, India's only active volcano, is located in the Andaman Sea. Pair 3 is incorrectly matched: Minicoy Island is separated from the Maldives by the Eight Degree Channel, but Minicoy is separated from the main Lakshadweep archipelago by the Nine Degree Channel."
     },
     {
-      "date": "Static / PYQ",
-      "tag": "Economy · External Sector",
-      "q": "With reference to Balance of Payments (BoP), which of the following constitute the Current Account?\n1. Balance of trade in goods\n2. Balance of invisibles (services, remittances)\n3. Foreign Direct Investment (FDI)\n4. Special Drawing Rights (SDRs)\nSelect the correct answer using the code given below:",
+      "date": "31 Dec 2026",
+      "tag": "Polity · Static",
+      "q": "With reference to the Economically Weaker Sections (EWS) reservation under the Indian Constitution, consider the following statements:\n1. The 103rd Constitutional Amendment Act inserted Article 15(6) and Article 16(6) into the Constitution.\n2. EWS reservation applies to all educational institutions including minority educational institutions covered under Article 30(1).\n3. The criteria for identifying EWS can be determined by the respective State Governments for state government jobs and admissions.\n\nWhich of the statements given above are correct?",
       "options": [
         "A. 1 and 2 only",
-        "B. 1, 2 and 3 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 2,
+      "explanation": "Statement 1 is correct: The 103rd Amendment Act introduced Articles 15(6) and 16(6) allowing up to 10% reservation for EWS. Statement 2 is incorrect: Article 15(6) explicitly exempts minority educational institutions referred to in Article 30(1) from EWS reservations. Statement 3 is correct: States have the power to define administrative guidelines and income criteria for EWS reservation in state institutions."
+    },
+    {
+      "date": "31 Dec 2026",
+      "tag": "History & Culture · Static",
+      "q": "With reference to Advaita Vedanta and Adi Shankaracharya, consider the following statements:\n1. Advaita Vedanta postulates that the ultimate reality (Brahman) is non-dual, absolute, and devoid of attributes (Nirguna).\n2. Adi Shankaracharya established four principal Mathas (monastic centers) at Sringeri, Puri, Dwarka, and Badrinath.\n3. He authored the 'Bhashyas' (commentaries) on the Brahma Sutras, Principal Upanishads, and the Bhagavad Gita.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 3,
+      "explanation": "All three statements are correct: 1. Advaita (non-dualism) emphasizes that Atman and Nirguna Brahman are identical. 2. Adi Shankara founded four cardinal Mathas: Sringeri (South), Puri (East), Dwarka (West), and Badrinath/Jyotirmath (North). 3. His commentaries on the Prasthanatrayi (Brahma Sutras, Upanishads, Bhagavad Gita) form the foundation of classical Advaita literature."
+    },
+    {
+      "date": "31 Dec 2026",
+      "tag": "Science & Tech · Current Affairs",
+      "q": "With reference to Adaptive Traffic Control Systems (ATCS) being adopted in smart cities, consider the following statements:\n1. Unlike traditional fixed-time traffic signals, ATCS dynamically adjusts green light timings based on real-time vehicle flow captured by sensors.\n2. ATCS leverages computer vision and edge-computing algorithms to optimize traffic throughput across multiple interconnected intersections.\n3. In India, an indigenous adaptive traffic control system named 'CoSiCoSt' was developed by the Centre for Development of Advanced Computing (C-DAC).\n\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 3,
+      "explanation": "All three statements are correct: 1. ATCS replaces rigid fixed timer traffic cycles with real-time adaptive signal control based on actual queue length and vehicle counts. 2. It utilizes AI/ML edge processing and camera/radar inputs to synchronize corridor signals. 3. CoSiCoSt (Composite Signal Control Strategy) was developed indigenously by C-DAC for Indian urban traffic conditions."
+    },
+    {
+      "date": "31 Dec 2026",
+      "tag": "Environment · Static",
+      "q": "With reference to Compressed Bio-Gas (CBG) under the SATAT (Sustainable Alternative Towards Affordable Transportation) initiative, consider the following statements:\n1. CBG has chemical composition and calorific value similar to commercially available Compressed Natural Gas (CNG).\n2. The production process of CBG yields Fermented Organic Manure (FOM) as a high-value byproduct for agricultural soil enrichment.\n3. The SATAT scheme is implemented by the Ministry of New and Renewable Energy (MNRE).\n\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: Purified bio-gas (>90% methane) has properties identical to CNG and can directly power natural gas vehicles. Statement 2 is correct: Anaerobic digestion yields Fermented Organic Manure (FOM) and Liquid FOM which act as bio-fertilizers. Statement 3 is incorrect: SATAT was launched and is implemented by the Ministry of Petroleum and Natural Gas (MoPNG), not MNRE."
+    },
+    {
+      "date": "31 Dec 2026",
+      "tag": "Economy · Current Affairs",
+      "q": "With reference to Primary Dealers (PDs) in the Indian Government Securities Market, consider the following statements:\n1. Primary Dealers are registered financial intermediaries institutionalized by the Reserve Bank of India to strengthen the primary market for G-Secs.\n2. Standalone Primary Dealers are required to provide underwriting commitments in auctions of dated Central Government Securities.\n3. Non-Banking Financial Companies (NBFCs) are strictly prohibited from applying for Standalone Primary Dealer status.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: Primary Dealers were established by the RBI to support government borrowing and enhance market liquidity in primary auctions. Statement 2 is correct: PDs must submit bidding and underwriting commitments for government dated securities auctions under extant RBI schemes. Statement 3 is incorrect: Subsidiaries of NBFCs and financial institutions are eligible to set up Standalone Primary Dealers subject to RBI regulatory criteria."
+    },
+    {
+      "date": "31 Dec 2026",
+      "tag": "History & Culture · Static",
+      "q": "Which of the following ancient ports were located along the Coromandel (East) coast of South India?\n1. Arikamedu\n2. Korkai\n3. Kaveripoompattinam\n4. Muziris\n\nSelect the correct answer using the code given below:",
+      "options": [
+        "A. 1, 2 and 3 only",
+        "B. 1 and 3 only",
         "C. 2 and 4 only",
         "D. 1, 2, 3 and 4"
       ],
       "answerIndex": 0,
-      "explanation": "Trade in goods and invisibles (services, transfers, income) form the Current Account. FDI and portfolio investments are part of the Capital Account."
+      "explanation": "Arikamedu (Puducherry), Korkai (Pandyan port at the mouth of Thamirabarani), and Kaveripoompattinam/Puhar (Chola port at the mouth of Kaveri) were located on the East (Coromandel) coast of India. Muziris (Muchiri) was a famous ancient port located on the West (Malabar) coast in modern-day Kerala."
     },
     {
-      "date": "Static / PYQ",
-      "tag": "Science & Tech · Space",
-      "q": "With reference to Lagrange Points in space missions, consider the following statements:\n1. At a Lagrange Point, the gravitational pull of two large bodies equals the centripetal force required for a small object to move with them.\n2. The L1 point of the Sun-Earth system allows uninterrupted observation of the Sun without occultation or eclipses.\nWhich of the statements given above is/are correct?",
+      "date": "31 Dec 2026",
+      "tag": "Geography · Static",
+      "q": "Consider the following statements:\nStatement-I: The Western coastal plain of India receives significantly higher rainfall from the South-West Monsoon than the Coromandel Coast.\nStatement-II: The Western Ghats act as an unbroken topographic barrier running almost perpendicular to the moisture-laden Arabian Sea branch of the South-West Monsoon.\n\nWhich one of the following is correct in respect of the above statements?",
       "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
+        "A. Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+        "B. Both Statement-I and Statement-II are correct but Statement-II is NOT the correct explanation for Statement-I",
+        "C. Statement-I is correct but Statement-II is incorrect",
+        "D. Statement-I is incorrect but Statement-II is correct"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement-I is correct: The western coast gets heavy relief rainfall during the SW monsoon (>200 cm), whereas the Coromandel coast remains relatively dry as it lies parallel to the Bay of Bengal branch and in the rain-shadow of the Arabian Sea branch. Statement-II is correct and provides the exact physical explanation: The continuous Western Ghats force the moist Arabian Sea winds to rise, causing extensive orographic precipitation on the windward western slope."
+    },
+    {
+      "date": "31 Dec 2026",
+      "tag": "Polity · Static",
+      "q": "Consider the following statements regarding administration under the Fifth and Sixth Schedules of the Indian Constitution:\n1. The Fifth Schedule provisions apply to Scheduled Areas in states other than Assam, Meghalaya, Tripura, and Mizoram.\n2. The Governor of a state with Fifth Schedule areas is empowered to direct that a specific Act of Parliament does not apply to a Scheduled Area in that state.\n3. Autonomous District Councils established under the Sixth Schedule possess legislative authority to enact laws regarding land, forests, and village administration.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 3,
+      "explanation": "All three statements are correct: 1. The 5th Schedule governs tribal areas in 10 states excluding the 4 Sixth Schedule states (Assam, Meghalaya, Tripura, Mizoram). 2. Under Para 5 of the 5th Schedule, the Governor may by public notification direct that any Act of Parliament or State Legislature shall not apply to a Scheduled Area or apply with modifications. 3. Sixth Schedule Autonomous District Councils (ADCs) have legislative powers over land, forests, agriculture, and local customs."
+    },
+    {
+      "date": "31 Dec 2026",
+      "tag": "Science & Tech · Static",
+      "q": "With reference to 'Quantum Key Distribution' (QKD), consider the following statements:\n1. QKD relies on fundamental laws of quantum physics rather than computational complexity to secure communication channels.\n2. Any unauthorized attempt by an eavesdropper to measure quantum key signals inherently alters the quantum states of the photons, revealing the interception.\n3. QKD can only be implemented using physical copper coaxial cables and cannot be transmitted through optical fiber or free-space satellite links.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: QKD uses principles of quantum mechanics (such as the No-Cloning Theorem and Heisenberg Uncertainty Principle) to guarantee information-theoretic security. Statement 2 is correct: Measuring a quantum state disturbs it, detecting eavesdropping instantly. Statement 3 is incorrect: QKD is routinely transmitted via optical fiber cables and free-space laser/satellite optical links, not copper cables."
+    },
+    {
+      "date": "31 Dec 2026",
+      "tag": "International Relations · Static",
+      "q": "Consider the following statements regarding Maritime Zones under the United Nations Convention on the Law of the Sea (UNCLOS):\n1. The Territorial Sea extends up to 12 nautical miles from the baseline, where the coastal state exercises full sovereignty over air space, water column, and seabed.\n2. Foreign ships enjoy the right of innocent passage through the Territorial Sea of a coastal state.\n3. The Contiguous Zone extends up to 24 nautical miles from the baseline, within which a coastal state can enforce fiscal, customs, immigration, and sanitary laws.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 3,
+      "explanation": "All three statements are correct: 1. The Territorial Sea (up to 12 nautical miles) is subject to full coastal sovereignty. 2. Ships of all states enjoy the right of innocent passage through territorial waters under UNCLOS. 3. The Contiguous Zone (up to 24 nautical miles) allows coastal states to prevent and punish infringements of customs, fiscal, immigration, or sanitary regulations within its territory."
+    },
+    {
+      "date": "31 Dec 2026",
+      "tag": "Environment · Static",
+      "q": "Consider the following pairs of Ramsar Wetlands and their corresponding States:\n1. Point Calimere Wildlife Sanctuary : Tamil Nadu\n2. Kolleru Lake : Andhra Pradesh\n3. Vembanad-Kol Wetland : Kerala\n4. Ashtamudi Wetland : Karnataka\n\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "A. Only one pair",
+        "B. Only two pairs",
+        "C. Only three pairs",
+        "D. All four pairs"
       ],
       "answerIndex": 2,
-      "explanation": "Both statements are correct. Aditya-L1 is placed in a halo orbit around the Sun-Earth L1 point for continuous solar observation."
+      "explanation": "Pairs 1, 2, and 3 are correctly matched. Pair 4 is incorrectly matched: Ashtamudi Wetland is an estuary and Ramsar site located in Kerala (Kollam district), not Karnataka. Thus, exactly three pairs are correctly matched."
     },
     {
-      "date": "Static / PYQ",
-      "tag": "Environment · Legislation",
-      "q": "Under the Wildlife (Protection) Act, 1972 (as amended), which of the following authorities has the power to notify a Tiger Reserve?",
+      "date": "31 Dec 2026",
+      "tag": "Economy · Current Affairs",
+      "q": "With reference to Agricultural Debt Restructuring and Priority Sector Lending (PSL) in India, consider the following statements:\n1. When natural calamities occur, banks can convert short-term crop loans into medium-term loans and provide a moratorium period based on RBI guidelines.\n2. Regional Rural Banks (RRBs) and Small Finance Banks (SFBs) have a higher overall Priority Sector Lending target of 75% of ANBC compared to domestic commercial banks.\n3. Direct farm credit extended to individual farmers is exempt from counting towards Priority Sector Lending targets.\n\nWhich of the statements given above are correct?",
       "options": [
-        "A. Union Ministry of Environment, Forest and Climate Change unilaterally",
-        "B. State Government on the recommendation of the National Tiger Conservation Authority (NTCA)",
-        "C. National Board for Wildlife directly",
-        "D. Central Zoo Authority in consultation with the State Forest Department"
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
       ],
-      "answerIndex": 1,
-      "explanation": "Under Section 38V of the Wildlife (Protection) Act, 1972, the State Government notifies an area as a Tiger Reserve on the recommendation of the NTCA."
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: Under RBI master directions for natural calamities, banks can restructure short-term production loans into term loans with moratorium periods of 1 to 5 years depending on severity. Statement 2 is correct: RRBs and SFBs have a PSL target of 75% of ANBC, whereas Commercial Banks have a 40% target. Statement 3 is incorrect: Direct farm credit is an essential primary component of the agricultural PSL target (18% target for commercial banks)."
+    },
+    {
+      "date": "31 Dec 2026",
+      "tag": "History & Culture · Current Affairs",
+      "q": "With reference to the indigenous traditional architecture of Kerala temples (a distinctive sub-style of South Indian architecture), consider the following statements:\n1. Kerala temples feature steep sloping roofs made of timber and tiles designed to shed torrential monsoon rains.\n2. The sanctum sanctorum (Sri Kovil) housing the main deity can be circular, square, or rectangular in plan.\n3. Unlike classical Dravidian temples of Tamil Nadu, traditional Kerala temples generally lack massive multi-tiered gopurams at the main entrance.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 3,
+      "explanation": "All three statements are correct: 1. Kerala temple architecture utilizes timber extensively with steep conical or gabled roofs tailored for heavy rainfall. 2. The central shrine (Sri Kovil) exhibits varied plans including circular (Vritta), square (Chaturasra), and apsidal (Hastiprishta). 3. Traditional Kerala temples emphasize low-slung, landscape-integrated wooden structures rather than towering stone Dravidian Gopurams."
+    },
+    {
+      "date": "31 Dec 2026",
+      "tag": "Science & Tech · Static",
+      "q": "Consider the following statements regarding biotechnology tools—CRISPR-Cas9 and RNA Interference (RNAi):\n1. CRISPR-Cas9 is a targeted genome-editing technique that directly alters cellular DNA sequences.\n2. RNA interference (RNAi) functions by silencing post-transcriptional gene expression using double-stranded RNA without modifying the organism's genomic DNA.\n3. Both CRISPR-Cas9 and RNAi mechanisms depend exclusively on the Cas9 endonuclease enzyme to target nucleic acids.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: CRISPR-Cas9 acts at the DNA level by making precise double-strand breaks to insert, delete, or modify genomic DNA. Statement 2 is correct: RNAi operates at the post-transcriptional mRNA level, destroying target mRNA to prevent protein synthesis without altering the host genome. Statement 3 is incorrect: RNAi utilizes cellular enzymes such as Dicer and the RISC complex, not the bacterial Cas9 enzyme used in CRISPR."
     }
   ],
   "sources": [
+    {
+      "title": "RBI (31 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64293"
+    },
+    {
+      "title": "RBI (31 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64292"
+    },
+    {
+      "title": "RBI (31 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64291"
+    },
+    {
+      "title": "RBI (31 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64290"
+    },
+    {
+      "title": "RBI (31 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64289"
+    },
+    {
+      "title": "RBI (30 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288"
+    },
+    {
+      "title": "RBI (30 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287"
+    },
+    {
+      "title": "RBI (30 Dec 2026)",
+      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286"
+    },
     {
       "title": "RBI (30 Dec 2026)",
       "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285"
@@ -276,56 +308,24 @@
       "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284"
     },
     {
-      "title": "RBI (30 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283"
+      "title": "The Hindu (31 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/cities/Delhi/jnu-murder-roommate-confesses-to-killing-btech-student-with-dumbbells-after-month-of-frequent-fights/article71875148.ece"
     },
     {
-      "title": "RBI (30 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282"
+      "title": "The Hindu (31 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/cities/Delhi/jnu-student-found-dead-with-head-injury-at-barak-hostel-police-probe-under-way/article71872087.ece"
     },
     {
-      "title": "RBI (30 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281"
+      "title": "The Hindu (31 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national//article71875600.ece"
     },
     {
-      "title": "RBI (30 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280"
+      "title": "The Hindu (31 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/uttar-pradesh/hc-directs-up-government-to-implement-reservation-order-for-mbbs-admissions-in-4-medical-colleges/article71875562.ece"
     },
     {
-      "title": "RBI (30 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64279"
-    },
-    {
-      "title": "RBI (29 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278"
-    },
-    {
-      "title": "RBI (29 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64277"
-    },
-    {
-      "title": "RBI (29 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276"
-    },
-    {
-      "title": "The Hindu (30 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-30-2026/article71871175.ece"
-    },
-    {
-      "title": "The Hindu (30 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/andhra-pradesh/srisailam-temple-gets-record-hundi-collection-of-more-than-844-crore-in-33-days/article71871248.ece"
-    },
-    {
-      "title": "The Hindu (30 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/newsmakers-of-2026/article71864029.ece"
-    },
-    {
-      "title": "The Hindu (30 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/jharkhand/cracks-develop-in-20-houses-after-land-subsidence-in-jharkhands-palamu/article71871644.ece"
-    },
-    {
-      "title": "The Hindu (30 Dec 2026)",
-      "uri": "https://www.thehindu.com/life-and-style/when-fort-kochis-viral-christmas-tree-glows-blue-with-more-than-200000-lights/article71868357.ece"
+      "title": "The Hindu (31 Dec 2026)",
+      "uri": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-seer-vijayendra-saraswati-calls-for-spiritually-enriching-godavari-pushkarams/article71875369.ece"
     }
   ]
 }
