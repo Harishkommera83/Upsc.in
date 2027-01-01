@@ -1,105 +1,14 @@
 {
-  "dateKey": "2026-12-31",
-  "displayDate": "31 Dec 2026",
-  "rangeLabel": "01 Dec 2026 – 31 Dec 2026",
-  "builtOn": "31 Dec 2026",
+  "dateKey": "2027-01-01",
+  "displayDate": "01 Jan 2027",
+  "rangeLabel": "02 Dec 2026 – 01 Jan 2027",
+  "builtOn": "01 Jan 2027",
   "theme": "Daily 6 AM Mixed GS + Current Affairs",
   "questions": [
     {
-      "date": "31 Dec 2026",
-      "tag": "Polity · Current Affairs",
-      "q": "Consider the following statements regarding the Delimitation Commission in India:\n1. The orders of the Delimitation Commission have the force of law and cannot be called in question before any court of law.\n2. The Chief Election Commissioner of India serves as an ex-officio member of the Delimitation Commission.\n3. The orders of the Delimitation Commission come into force on such date as specified by the President of India.\n\nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 3,
-      "explanation": "Statement 1 is correct: Under Article 82 and relevant statutory provisions, orders of the Delimitation Commission have the force of law and cannot be challenged in any court. Statement 2 is correct: The Delimitation Commission consists of a retired Supreme Court judge as Chairperson, the Chief Election Commissioner (ex-officio), and State Election Commissioners of the concerned states (ex-officio). Statement 3 is correct: The orders are laid before the Lok Sabha and State Legislative Assemblies, but no modifications are permissible, and they take effect from a date specified by the President."
-    },
-    {
-      "date": "31 Dec 2026",
+      "date": "01 Jan 2027",
       "tag": "Environment · Current Affairs",
-      "q": "With reference to the National Tiger Conservation Authority (NTCA), consider the following statements:\n1. It is a statutory body constituted under the provisions of the Environment (Protection) Act, 1986.\n2. The Union Minister of Environment, Forest and Climate Change serves as the ex-officio Chairperson of the NTCA.\n3. No alteration in the boundaries of a tiger reserve shall be made except on a recommendation of the NTCA and the approval of the National Board for Wild Life (NBWL).\n\nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 1,
-      "explanation": "Statement 1 is incorrect: NTCA is a statutory body established under the Wildlife (Protection) Act, 1972 (amended in 2006), not the Environment (Protection) Act, 1986. Statement 2 is correct: The Union Environment Minister heads the NTCA as its ex-officio Chairperson. Statement 3 is correct: Under Section 38V of the Wildlife Protection Act, 1972, no boundary alteration of a tiger reserve can occur without the NTCA's recommendation and NBWL approval."
-    },
-    {
-      "date": "31 Dec 2026",
-      "tag": "Economy · Current Affairs",
-      "q": "Which of the following statements best describes the primary objective of a Variable Rate Repo (VRR) operation conducted by the Reserve Bank of India?",
-      "options": [
-        "A. To permanently absorb excess durable liquidity from the banking system via market auctions.",
-        "B. To inject liquidity into the banking system at market-determined variable interest rates to ease temporary liquidity tightness.",
-        "C. To regulate long-term government bond yields by purchasing government securities in open market operations.",
-        "D. To provide short-term foreign exchange swap windows to commercial banks during currency volatility."
-      ],
-      "answerIndex": 1,
-      "explanation": "Variable Rate Repo (VRR) operations are conducted by the RBI under the Liquidity Adjustment Facility (LAF) to inject liquidity into the banking system at market-determined rates during times of temporary liquidity stress. Variable Rate Reverse Repo (VRRR), on the other hand, is used to absorb excess liquidity."
-    },
-    {
-      "date": "30 Dec 2026",
-      "tag": "Economy · Static",
-      "q": "With reference to the Financial Stability and Development Council (FSDC), consider the following statements:\n1. FSDC is a statutory body created by an Act of Parliament following the 2008 global financial crisis.\n2. The Council is chaired by the Governor of the Reserve Bank of India.\n3. The Chairperson of the Insolvency and Bankruptcy Board of India (IBBI) is a member of the Council.\n\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 3 only",
-        "C. 2 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 1,
-      "explanation": "Statement 1 is incorrect: FSDC is a non-statutory executive council set up by the Government of India in 2010. Statement 2 is incorrect: It is chaired by the Union Finance Minister, not the RBI Governor (the RBI Governor heads the FSDC Sub-Committee). Statement 3 is correct: The members include heads of financial sector regulators (RBI, SEBI, PFRDA, IRDAI, IBBI) along with key economic ministry secretaries."
-    },
-    {
-      "date": "31 Dec 2026",
-      "tag": "Geography · Current Affairs",
-      "q": "Consider the following tributaries of the Godavari River:\n1. Indravati\n2. Pranhita\n3. Manjira\n4. Sabari\n\nHow many of the above are left-bank tributaries of the Godavari River?",
-      "options": [
-        "A. Only one",
-        "B. Only two",
-        "C. Only three",
-        "D. All four"
-      ],
-      "answerIndex": 2,
-      "explanation": "Indravati, Pranhita, and Sabari are major left-bank tributaries of the Godavari River. Manjira is a major right-bank tributary of the Godavari River originating in the Balaghat range. Therefore, exactly three of the listed rivers are left-bank tributaries."
-    },
-    {
-      "date": "31 Dec 2026",
-      "tag": "International Relations · Current Affairs",
-      "q": "Consider the following pairs of maritime geographic features and their location:\n1. Neduntheevu (Delft Island) : Palk Strait\n2. Barren Island : Andaman Sea\n3. Minicoy Island : Eight Degree Channel\n\nHow many of the above pairs are correctly matched?",
-      "options": [
-        "A. Only one pair",
-        "B. Only two pairs",
-        "C. All three pairs",
-        "D. None"
-      ],
-      "answerIndex": 1,
-      "explanation": "Pair 1 is correctly matched: Neduntheevu (also known as Delft Island) is located in the Palk Strait near Northern Sri Lanka. Pair 2 is correctly matched: Barren Island, India's only active volcano, is located in the Andaman Sea. Pair 3 is incorrectly matched: Minicoy Island is separated from the Maldives by the Eight Degree Channel, but Minicoy is separated from the main Lakshadweep archipelago by the Nine Degree Channel."
-    },
-    {
-      "date": "31 Dec 2026",
-      "tag": "Polity · Static",
-      "q": "With reference to the Economically Weaker Sections (EWS) reservation under the Indian Constitution, consider the following statements:\n1. The 103rd Constitutional Amendment Act inserted Article 15(6) and Article 16(6) into the Constitution.\n2. EWS reservation applies to all educational institutions including minority educational institutions covered under Article 30(1).\n3. The criteria for identifying EWS can be determined by the respective State Governments for state government jobs and admissions.\n\nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 2,
-      "explanation": "Statement 1 is correct: The 103rd Amendment Act introduced Articles 15(6) and 16(6) allowing up to 10% reservation for EWS. Statement 2 is incorrect: Article 15(6) explicitly exempts minority educational institutions referred to in Article 30(1) from EWS reservations. Statement 3 is correct: States have the power to define administrative guidelines and income criteria for EWS reservation in state institutions."
-    },
-    {
-      "date": "31 Dec 2026",
-      "tag": "History & Culture · Static",
-      "q": "With reference to Advaita Vedanta and Adi Shankaracharya, consider the following statements:\n1. Advaita Vedanta postulates that the ultimate reality (Brahman) is non-dual, absolute, and devoid of attributes (Nirguna).\n2. Adi Shankaracharya established four principal Mathas (monastic centers) at Sringeri, Puri, Dwarka, and Badrinath.\n3. He authored the 'Bhashyas' (commentaries) on the Brahma Sutras, Principal Upanishads, and the Bhagavad Gita.\n\nWhich of the statements given above are correct?",
+      "q": "With reference to the National Tiger Conservation Authority (NTCA), consider the following statements:\n1. It is a statutory body constituted under the provisions of the Wildlife Protection Act, 1972.\n2. The Union Minister of Environment, Forest and Climate Change acts as its ex-officio Chairperson.\n3. No alteration in the boundaries of a tiger reserve can be made except on a recommendation of the NTCA and the approval of the National Board for Wildlife.\n\nWhich of the statements given above are correct?",
       "options": [
         "A. 1 and 2 only",
         "B. 2 and 3 only",
@@ -107,12 +16,12 @@
         "D. 1, 2 and 3"
       ],
       "answerIndex": 3,
-      "explanation": "All three statements are correct: 1. Advaita (non-dualism) emphasizes that Atman and Nirguna Brahman are identical. 2. Adi Shankara founded four cardinal Mathas: Sringeri (South), Puri (East), Dwarka (West), and Badrinath/Jyotirmath (North). 3. His commentaries on the Prasthanatrayi (Brahma Sutras, Upanishads, Bhagavad Gita) form the foundation of classical Advaita literature."
+      "explanation": "All three statements are correct. The NTCA was established under Section 38 IV-B of the Wildlife (Protection) Act, 1972, as amended in 2006. The Union Environment Minister is its ex-officio Chairperson. Under Section 38V, boundary alterations of tiger reserves require NTCA recommendation and approval from the National Board for Wildlife (NBWL)."
     },
     {
-      "date": "31 Dec 2026",
-      "tag": "Science & Tech · Current Affairs",
-      "q": "With reference to Adaptive Traffic Control Systems (ATCS) being adopted in smart cities, consider the following statements:\n1. Unlike traditional fixed-time traffic signals, ATCS dynamically adjusts green light timings based on real-time vehicle flow captured by sensors.\n2. ATCS leverages computer vision and edge-computing algorithms to optimize traffic throughput across multiple interconnected intersections.\n3. In India, an indigenous adaptive traffic control system named 'CoSiCoSt' was developed by the Centre for Development of Advanced Computing (C-DAC).\n\nWhich of the statements given above are correct?",
+      "date": "01 Jan 2027",
+      "tag": "Polity · Current Affairs",
+      "q": "Consider the following statements regarding the Delimitation Commission in India:\n1. The orders of the Delimitation Commission have the force of law and cannot be called in question before any court.\n2. The Commission is set up under an Act of Parliament enacted after every census.\n3. A representative of the State Election Commission of the concerned State is an ex-officio member of the Delimitation Commission.\n\nWhich of the statements given above are correct?",
       "options": [
         "A. 1 and 2 only",
         "B. 2 and 3 only",
@@ -120,51 +29,25 @@
         "D. 1, 2 and 3"
       ],
       "answerIndex": 3,
-      "explanation": "All three statements are correct: 1. ATCS replaces rigid fixed timer traffic cycles with real-time adaptive signal control based on actual queue length and vehicle counts. 2. It utilizes AI/ML edge processing and camera/radar inputs to synchronize corridor signals. 3. CoSiCoSt (Composite Signal Control Strategy) was developed indigenously by C-DAC for Indian urban traffic conditions."
+      "explanation": "All three statements are correct. Under Article 82 of the Constitution, Parliament enacts a Delimitation Act after every census. The orders of the Delimitation Commission, once laid before the Lok Sabha and State Legislative Assemblies, have the force of law and cannot be challenged in any court. The Commission consists of a retired Supreme Court judge, the Chief Election Commissioner (or an EC nominated by him), and the concerned State Election Commissioner as ex-officio members."
     },
     {
-      "date": "31 Dec 2026",
-      "tag": "Environment · Static",
-      "q": "With reference to Compressed Bio-Gas (CBG) under the SATAT (Sustainable Alternative Towards Affordable Transportation) initiative, consider the following statements:\n1. CBG has chemical composition and calorific value similar to commercially available Compressed Natural Gas (CNG).\n2. The production process of CBG yields Fermented Organic Manure (FOM) as a high-value byproduct for agricultural soil enrichment.\n3. The SATAT scheme is implemented by the Ministry of New and Renewable Energy (MNRE).\n\nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Purified bio-gas (>90% methane) has properties identical to CNG and can directly power natural gas vehicles. Statement 2 is correct: Anaerobic digestion yields Fermented Organic Manure (FOM) and Liquid FOM which act as bio-fertilizers. Statement 3 is incorrect: SATAT was launched and is implemented by the Ministry of Petroleum and Natural Gas (MoPNG), not MNRE."
-    },
-    {
-      "date": "31 Dec 2026",
+      "date": "01 Jan 2027",
       "tag": "Economy · Current Affairs",
-      "q": "With reference to Primary Dealers (PDs) in the Indian Government Securities Market, consider the following statements:\n1. Primary Dealers are registered financial intermediaries institutionalized by the Reserve Bank of India to strengthen the primary market for G-Secs.\n2. Standalone Primary Dealers are required to provide underwriting commitments in auctions of dated Central Government Securities.\n3. Non-Banking Financial Companies (NBFCs) are strictly prohibited from applying for Standalone Primary Dealer status.\n\nWhich of the statements given above is/are correct?",
+      "q": "With reference to the statutory and enforcement mechanisms under Goods and Services Tax (GST) legislation in India, consider the following statements:\n1. Decriminalization of GST offences generally involves raising the minimum threshold of tax evasion for initiating criminal prosecution, except in cases of fake invoices.\n2. Compounding of offences under GST laws is permissible both before and after the institution of prosecution proceedings.\n\nWhich of the statements given above is/are correct?",
       "options": [
-        "A. 1 and 2 only",
+        "A. 1 only",
         "B. 2 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
       ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Primary Dealers were established by the RBI to support government borrowing and enhance market liquidity in primary auctions. Statement 2 is correct: PDs must submit bidding and underwriting commitments for government dated securities auctions under extant RBI schemes. Statement 3 is incorrect: Subsidiaries of NBFCs and financial institutions are eligible to set up Standalone Primary Dealers subject to RBI regulatory criteria."
+      "answerIndex": 2,
+      "explanation": "Both statements are correct. Under GST law reforms, the monetary threshold for initiating criminal prosecution has been raised to ₹2 crore (and further proposed higher thresholds for minor offences), except for offences involving fake invoices without actual supply of goods/services. Under Section 138 of the CGST Act, compounding of offences is allowed either before or after prosecution proceedings are initiated, subject to payment of compounding fees."
     },
     {
-      "date": "31 Dec 2026",
-      "tag": "History & Culture · Static",
-      "q": "Which of the following ancient ports were located along the Coromandel (East) coast of South India?\n1. Arikamedu\n2. Korkai\n3. Kaveripoompattinam\n4. Muziris\n\nSelect the correct answer using the code given below:",
-      "options": [
-        "A. 1, 2 and 3 only",
-        "B. 1 and 3 only",
-        "C. 2 and 4 only",
-        "D. 1, 2, 3 and 4"
-      ],
-      "answerIndex": 0,
-      "explanation": "Arikamedu (Puducherry), Korkai (Pandyan port at the mouth of Thamirabarani), and Kaveripoompattinam/Puhar (Chola port at the mouth of Kaveri) were located on the East (Coromandel) coast of India. Muziris (Muchiri) was a famous ancient port located on the West (Malabar) coast in modern-day Kerala."
-    },
-    {
-      "date": "31 Dec 2026",
-      "tag": "Geography · Static",
-      "q": "Consider the following statements:\nStatement-I: The Western coastal plain of India receives significantly higher rainfall from the South-West Monsoon than the Coromandel Coast.\nStatement-II: The Western Ghats act as an unbroken topographic barrier running almost perpendicular to the moisture-laden Arabian Sea branch of the South-West Monsoon.\n\nWhich one of the following is correct in respect of the above statements?",
+      "date": "01 Jan 2027",
+      "tag": "Geography · Current Affairs",
+      "q": "Consider the following statements regarding snow avalanches in high-altitude Himalayan terrain:\n\nStatement-I: Powder snow avalanches generally travel at significantly higher velocities compared to wet snow avalanches.\nStatement-II: Powder snow avalanches consist of dry, uncompacted snow particles suspended in air, creating a dense turbulent cloud with negligible ground friction.\n\nWhich one of the following is correct in respect of the above statements?",
       "options": [
         "A. Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
         "B. Both Statement-I and Statement-II are correct but Statement-II is NOT the correct explanation for Statement-I",
@@ -172,12 +55,12 @@
         "D. Statement-I is incorrect but Statement-II is correct"
       ],
       "answerIndex": 0,
-      "explanation": "Statement-I is correct: The western coast gets heavy relief rainfall during the SW monsoon (>200 cm), whereas the Coromandel coast remains relatively dry as it lies parallel to the Bay of Bengal branch and in the rain-shadow of the Arabian Sea branch. Statement-II is correct and provides the exact physical explanation: The continuous Western Ghats force the moist Arabian Sea winds to rise, causing extensive orographic precipitation on the windward western slope."
+      "explanation": "Statement-I is correct: Powder snow avalanches move at speeds up to 300 km/h, far exceeding wet snow avalanches (20-50 km/h). Statement-II is also correct and directly explains Statement-I: the suspension of fine dry snow in air creates an powder-gas suspension cloud that minimizes friction with the underlying ground surface."
     },
     {
-      "date": "31 Dec 2026",
-      "tag": "Polity · Static",
-      "q": "Consider the following statements regarding administration under the Fifth and Sixth Schedules of the Indian Constitution:\n1. The Fifth Schedule provisions apply to Scheduled Areas in states other than Assam, Meghalaya, Tripura, and Mizoram.\n2. The Governor of a state with Fifth Schedule areas is empowered to direct that a specific Act of Parliament does not apply to a Scheduled Area in that state.\n3. Autonomous District Councils established under the Sixth Schedule possess legislative authority to enact laws regarding land, forests, and village administration.\n\nWhich of the statements given above are correct?",
+      "date": "01 Jan 2027",
+      "tag": "Science & Tech · Current Affairs",
+      "q": "With reference to Coalbed Methane (CBM) and safety hazards in underground coal mines, consider the following statements:\n1. Methane present in unmined coal seams is primarily stored via physical adsorption on the internal surfaces of the coal matrix.\n2. Dewatering of coal seams reduces hydrostatic pressure, facilitating the desorption and release of methane gas.\n3. 'Firedamp' encountered in coal mines consists predominantly of methane mixed with air.\n\nWhich of the statements given above are correct?",
       "options": [
         "A. 1 and 2 only",
         "B. 2 and 3 only",
@@ -185,25 +68,12 @@
         "D. 1, 2 and 3"
       ],
       "answerIndex": 3,
-      "explanation": "All three statements are correct: 1. The 5th Schedule governs tribal areas in 10 states excluding the 4 Sixth Schedule states (Assam, Meghalaya, Tripura, Mizoram). 2. Under Para 5 of the 5th Schedule, the Governor may by public notification direct that any Act of Parliament or State Legislature shall not apply to a Scheduled Area or apply with modifications. 3. Sixth Schedule Autonomous District Councils (ADCs) have legislative powers over land, forests, agriculture, and local customs."
+      "explanation": "All three statements are correct. Coalbed methane is held primarily by physical adsorption on internal micropores under hydrostatic water pressure. Dewatering reduces hydrostatic pressure, triggering methane desorption. In mining terminology, 'firedamp' refers to flammable gases (principally methane) trapped in coal seams that form explosive mixtures when mixed with air."
     },
     {
-      "date": "31 Dec 2026",
-      "tag": "Science & Tech · Static",
-      "q": "With reference to 'Quantum Key Distribution' (QKD), consider the following statements:\n1. QKD relies on fundamental laws of quantum physics rather than computational complexity to secure communication channels.\n2. Any unauthorized attempt by an eavesdropper to measure quantum key signals inherently alters the quantum states of the photons, revealing the interception.\n3. QKD can only be implemented using physical copper coaxial cables and cannot be transmitted through optical fiber or free-space satellite links.\n\nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: QKD uses principles of quantum mechanics (such as the No-Cloning Theorem and Heisenberg Uncertainty Principle) to guarantee information-theoretic security. Statement 2 is correct: Measuring a quantum state disturbs it, detecting eavesdropping instantly. Statement 3 is incorrect: QKD is routinely transmitted via optical fiber cables and free-space laser/satellite optical links, not copper cables."
-    },
-    {
-      "date": "31 Dec 2026",
-      "tag": "International Relations · Static",
-      "q": "Consider the following statements regarding Maritime Zones under the United Nations Convention on the Law of the Sea (UNCLOS):\n1. The Territorial Sea extends up to 12 nautical miles from the baseline, where the coastal state exercises full sovereignty over air space, water column, and seabed.\n2. Foreign ships enjoy the right of innocent passage through the Territorial Sea of a coastal state.\n3. The Contiguous Zone extends up to 24 nautical miles from the baseline, within which a coastal state can enforce fiscal, customs, immigration, and sanitary laws.\n\nWhich of the statements given above are correct?",
+      "date": "01 Jan 2027",
+      "tag": "Polity · Static / PYQ",
+      "q": "In the context of the election of the President of India, consider the following statements:\n1. Nominated members of both Houses of Parliament and State Legislative Assemblies are excluded from the electoral college.\n2. Members of the Legislative Assemblies of Union Territories with a legislature participate in the Presidential election.\n3. The value of the vote of an MLA varies from state to state based on the population of the state as determined by the 1971 Census.\n\nWhich of the statements given above are correct?",
       "options": [
         "A. 1 and 2 only",
         "B. 2 and 3 only",
@@ -211,38 +81,90 @@
         "D. 1, 2 and 3"
       ],
       "answerIndex": 3,
-      "explanation": "All three statements are correct: 1. The Territorial Sea (up to 12 nautical miles) is subject to full coastal sovereignty. 2. Ships of all states enjoy the right of innocent passage through territorial waters under UNCLOS. 3. The Contiguous Zone (up to 24 nautical miles) allows coastal states to prevent and punish infringements of customs, fiscal, immigration, or sanitary regulations within its territory."
+      "explanation": "All three statements are correct. Under Article 54, the electoral college consists only of elected members of Lok Sabha, Rajya Sabha, and State/UT Legislative Assemblies (Delhi, Puducherry, J&K). Nominated members do not vote. Under Article 55, MLA vote value is calculated based on population (currently frozen at the 1971 Census until the first census after 2026)."
     },
     {
-      "date": "31 Dec 2026",
-      "tag": "Environment · Static",
-      "q": "Consider the following pairs of Ramsar Wetlands and their corresponding States:\n1. Point Calimere Wildlife Sanctuary : Tamil Nadu\n2. Kolleru Lake : Andhra Pradesh\n3. Vembanad-Kol Wetland : Kerala\n4. Ashtamudi Wetland : Karnataka\n\nHow many of the above pairs are correctly matched?",
+      "date": "01 Jan 2027",
+      "tag": "Economy · Current Affairs",
+      "q": "With reference to the Index of Industrial Production (IIP) in India, consider the following statements:\n1. It is compiled and released monthly by the National Statistical Office (NSO), Ministry of Statistics and Programme Implementation.\n2. Among its three broad sectors, Manufacturing carries the highest weightage, followed by Mining and Electricity.\n3. The Eight Core Industries constitute more than 40 percent of the total weight in the IIP.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 3,
+      "explanation": "All three statements are correct. IIP is compiled monthly by NSO. Sectoral weights in IIP (base year 2011-12) are Manufacturing (77.63%), Mining (14.37%), and Electricity (7.99%). The Eight Core Industries (Coal, Crude Oil, Natural Gas, Refinery Products, Fertilisers, Steel, Cement, Electricity) account for 40.27% of the total weight of IIP."
+    },
+    {
+      "date": "01 Jan 2027",
+      "tag": "Environment · Current Affairs",
+      "q": "With reference to the Snow Leopard (*Panthera uncia*), consider the following statements:\n1. It is categorized as 'Vulnerable' on the IUCN Red List of Threatened Species.\n2. In India, its natural habitat is restricted exclusively to the Union Territories of Jammu & Kashmir and Ladakh.\n3. Project Snow Leopard was launched by the Ministry of Environment, Forest and Climate Change to promote landscape-based, community-inclusive conservation.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 1 and 3 only",
+        "C. 2 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "explanation": "Statements 1 and 3 are correct. The Snow Leopard is classified as Vulnerable on the IUCN Red List. Project Snow Leopard was launched in 2009 for landscape-level participatory conservation. Statement 2 is incorrect because its natural habitat spans 5 high-altitude Indian states/UTs: J&K, Ladakh, Himachal Pradesh, Uttarakhand, Sikkim, and Arunachal Pradesh."
+    },
+    {
+      "date": "01 Jan 2027",
+      "tag": "History/Culture · Current Affairs",
+      "q": "With reference to traditional hydrological structures and water conservation heritage in India, consider the following pairs:\n1. Stepwell (Baoli) : Rani ki Vav - Built under the Solanki Dynasty\n2. Johad : Traditional earthen check-dam of Rajasthan\n3. Ahar-Pyne : Traditional floodwater harvesting and irrigation system of South Bihar\n\nHow many of the pairs given above are correctly matched?",
       "options": [
         "A. Only one pair",
         "B. Only two pairs",
-        "C. Only three pairs",
-        "D. All four pairs"
+        "C. All three pairs",
+        "D. None of the pairs"
       ],
       "answerIndex": 2,
-      "explanation": "Pairs 1, 2, and 3 are correctly matched. Pair 4 is incorrectly matched: Ashtamudi Wetland is an estuary and Ramsar site located in Kerala (Kollam district), not Karnataka. Thus, exactly three pairs are correctly matched."
+      "explanation": "All three pairs are correctly matched. Rani ki Vav (Patan, Gujarat) is an 11th-century stepwell constructed during the reign of the Solanki (Chaulukya) dynasty. Johads are traditional small earthen check-dams constructed in Rajasthan to harvest rainwater. Ahar-Pyne is a traditional floodwater harvesting system practiced in South Bihar consisting of an embanked basin (Ahar) fed by diversion channels (Pyne)."
     },
     {
-      "date": "31 Dec 2026",
-      "tag": "Economy · Current Affairs",
-      "q": "With reference to Agricultural Debt Restructuring and Priority Sector Lending (PSL) in India, consider the following statements:\n1. When natural calamities occur, banks can convert short-term crop loans into medium-term loans and provide a moratorium period based on RBI guidelines.\n2. Regional Rural Banks (RRBs) and Small Finance Banks (SFBs) have a higher overall Priority Sector Lending target of 75% of ANBC compared to domestic commercial banks.\n3. Direct farm credit extended to individual farmers is exempt from counting towards Priority Sector Lending targets.\n\nWhich of the statements given above are correct?",
+      "date": "01 Jan 2027",
+      "tag": "International Relations · Current Affairs",
+      "q": "Regarding the appointment procedure of the United Nations Secretary-General, consider the following statements:\n1. The Secretary-General is appointed by the General Assembly upon the recommendation of the Security Council.\n2. Any permanent member of the Security Council can exercise a veto power to block a candidate for Secretary-General.\n3. The UN Charter limits the tenure of the Secretary-General to a single non-renewable term of five years.\n\nWhich of the statements given above is/are correct?",
       "options": [
         "A. 1 and 2 only",
         "B. 2 and 3 only",
+        "C. 1 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statements 1 and 2 are correct. Under Article 97 of the UN Charter, the Secretary-General is appointed by the General Assembly upon Security Council recommendation. Since the decision in the Security Council is subject to veto, any P5 member can block a candidate. Statement 3 is incorrect because the UN Charter does not specify term limits or length; by convention established in UNGA Resolution 11(I), terms are 5 years and renewable."
+    },
+    {
+      "date": "01 Jan 2027",
+      "tag": "Economy · Current Affairs",
+      "q": "With reference to the Petroleum and Natural Gas Regulatory Board (PNGRB), consider the following statements:\n1. It is a statutory body established to protect the interests of consumers and entities engaged in activities relating to petroleum, petroleum products, and natural gas.\n2. The Board has the statutory authority to declare pipelines as common carriers or contract carriers.\n3. PNGRB regulates upstream exploration and production activities of crude oil and natural gas in India.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 only",
         "C. 1 and 3 only",
         "D. 1, 2 and 3"
       ],
       "answerIndex": 0,
-      "explanation": "Statement 1 is correct: Under RBI master directions for natural calamities, banks can restructure short-term production loans into term loans with moratorium periods of 1 to 5 years depending on severity. Statement 2 is correct: RRBs and SFBs have a PSL target of 75% of ANBC, whereas Commercial Banks have a 40% target. Statement 3 is incorrect: Direct farm credit is an essential primary component of the agricultural PSL target (18% target for commercial banks)."
+      "explanation": "Statements 1 and 2 are correct. PNGRB was constituted under the PNGRB Act, 2006, to regulate midstream and downstream activities, including declaring pipelines as common/contract carriers and overseeing City Gas Distribution (CGD) networks. Statement 3 is incorrect because upstream Exploration and Production (E&P) is regulated by the Directorate General of Hydrocarbons (DGH), not PNGRB."
     },
     {
-      "date": "31 Dec 2026",
-      "tag": "History & Culture · Current Affairs",
-      "q": "With reference to the indigenous traditional architecture of Kerala temples (a distinctive sub-style of South Indian architecture), consider the following statements:\n1. Kerala temples feature steep sloping roofs made of timber and tiles designed to shed torrential monsoon rains.\n2. The sanctum sanctorum (Sri Kovil) housing the main deity can be circular, square, or rectangular in plan.\n3. Unlike classical Dravidian temples of Tamil Nadu, traditional Kerala temples generally lack massive multi-tiered gopurams at the main entrance.\n\nWhich of the statements given above are correct?",
+      "date": "01 Jan 2027",
+      "tag": "Polity · Current Affairs",
+      "q": "Consider the following statements regarding public health governance and Non-Communicable Diseases (NCDs) in India:\n1. 'Public health and sanitation; hospitals and dispensaries' is a subject under the State List in the Seventh Schedule of the Constitution of India.\n2. The National Programme for Prevention and Control of Non-Communicable Diseases (NP-NCD) focuses primarily on cardiovascular diseases, cancer, diabetes, and chronic respiratory diseases.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct. Entry 6 of List II (State List) covers 'Public health and sanitation; hospitals and dispensaries'. NP-NCD (earlier NPCDCS) is a major national health initiative implemented under the National Health Mission focusing on key non-communicable lifestyle conditions like hypertension, diabetes, cancers, and stroke."
+    },
+    {
+      "date": "01 Jan 2027",
+      "tag": "Geography · Static / PYQ",
+      "q": "With reference to Western Disturbances affecting the climate of North-Western India, consider the following statements:\n1. They are extratropical storms originating over the Mediterranean region.\n2. They are steered towards the Indian subcontinent by the subtropical westerly jet stream.\n3. Precipitation brought by them during the winter season is highly beneficial for Rabi crops, particularly wheat.\n\nWhich of the statements given above are correct?",
       "options": [
         "A. 1 and 2 only",
         "B. 2 and 3 only",
@@ -250,12 +172,25 @@
         "D. 1, 2 and 3"
       ],
       "answerIndex": 3,
-      "explanation": "All three statements are correct: 1. Kerala temple architecture utilizes timber extensively with steep conical or gabled roofs tailored for heavy rainfall. 2. The central shrine (Sri Kovil) exhibits varied plans including circular (Vritta), square (Chaturasra), and apsidal (Hastiprishta). 3. Traditional Kerala temples emphasize low-slung, landscape-integrated wooden structures rather than towering stone Dravidian Gopurams."
+      "explanation": "All three statements are correct. Western Disturbances are low-pressure extratropical systems that originate over the Mediterranean Sea, Caspian Sea, and Black Sea. They travel eastward embedded in the upper-tropospheric Subtropical Westerly Jet Stream, bringing winter rain/snow to northwest India, which is crucial for Rabi crops like wheat."
     },
     {
-      "date": "31 Dec 2026",
-      "tag": "Science & Tech · Static",
-      "q": "Consider the following statements regarding biotechnology tools—CRISPR-Cas9 and RNA Interference (RNAi):\n1. CRISPR-Cas9 is a targeted genome-editing technique that directly alters cellular DNA sequences.\n2. RNA interference (RNAi) functions by silencing post-transcriptional gene expression using double-stranded RNA without modifying the organism's genomic DNA.\n3. Both CRISPR-Cas9 and RNAi mechanisms depend exclusively on the Cas9 endonuclease enzyme to target nucleic acids.\n\nWhich of the statements given above are correct?",
+      "date": "01 Jan 2027",
+      "tag": "Environment · Current Affairs",
+      "q": "With reference to the official declaration of drought in India under the Manual for Drought Management, consider the following statements:\n1. The primary authority empowered to officially declare drought in a district or state rests with the Union Ministry of Agriculture and Farmers Welfare.\n2. Mandatory indicators for initiating drought assessment include Rainfall Deviation, Standardized Precipitation Index (SPI), and Dry Spell duration.\n3. Remote sensing indices such as the Normalized Difference Vegetation Index (NDVI) serve as secondary impact indicators for assessing drought severity.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 2 and 3 only",
+        "C. 1 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "explanation": "Statements 2 and 3 are correct. Under the Manual for Drought Management (2016), rainfall indicators (rainfall deviation, SPI, dry spells) are mandatory step-1 triggers, followed by impact indicators like NDVI, soil moisture, and crop area sown. Statement 1 is incorrect because State Governments (not the Central Government) hold the sole legal authority to declare drought within their jurisdiction."
+    },
+    {
+      "date": "01 Jan 2027",
+      "tag": "Science & Tech · Current Affairs",
+      "q": "Consider the following statements regarding cyber security governance in India:\n1. The Indian Computer Emergency Response Team (CERT-In) is an operational organization under the Ministry of Electronics and Information Technology.\n2. CERT-In is designated under the Information Technology Act, 2000, to act as the national nodal agency for cybersecurity incident response.\n3. Reporting of cyber security incidents to CERT-In is completely voluntary for service providers, data centers, and corporate entities.\n\nWhich of the statements given above is/are correct?",
       "options": [
         "A. 1 and 2 only",
         "B. 2 and 3 only",
@@ -263,69 +198,134 @@
         "D. 1, 2 and 3"
       ],
       "answerIndex": 0,
-      "explanation": "Statement 1 is correct: CRISPR-Cas9 acts at the DNA level by making precise double-strand breaks to insert, delete, or modify genomic DNA. Statement 2 is correct: RNAi operates at the post-transcriptional mRNA level, destroying target mRNA to prevent protein synthesis without altering the host genome. Statement 3 is incorrect: RNAi utilizes cellular enzymes such as Dicer and the RISC complex, not the bacterial Cas9 enzyme used in CRISPR."
+      "explanation": "Statements 1 and 2 are correct. CERT-In operates under MeitY and was designated under Section 70B of the IT Act, 2000, as the national agency for cyber incident response. Statement 3 is incorrect because CERT-In Cyber Security Directions mandate compulsory reporting of specified cybersecurity incidents within 6 hours of detection for all service providers, body corporates, and data centers."
+    },
+    {
+      "date": "01 Jan 2027",
+      "tag": "History/Culture · Current Affairs",
+      "q": "Consider the following statements regarding the historical contributions of K. Kamaraj in post-independence India:\n1. As Chief Minister of Madras State, he pioneered the Mid-Day Meal Scheme in government schools to boost elementary enrollment and reduce dropouts.\n2. He formulated the 'Kamaraj Plan', which proposed that senior leaders resign from cabinet posts to dedicate themselves to organizational work for the Congress party.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct. K. Kamaraj introduced the free Mid-Day Meal Scheme in Tamil Nadu schools during his tenure as Chief Minister in the 1950s. In 1963, he proposed the 'Kamaraj Plan', where senior ministers resigned from government offices to work grassroots-level organizational posts for the Indian National Congress."
+    },
+    {
+      "date": "01 Jan 2027",
+      "tag": "Polity · Current Affairs",
+      "q": "With reference to the Twelfth Schedule of the Constitution of India added by the 74th Constitutional Amendment Act, 1992, consider the following functional items:\n1. Urban planning including town planning\n2. Regulation of land-use and construction of buildings\n3. Slum improvement and upgradation\n4. Public health, sanitation, conservancy and solid waste management\n\nHow many of the above items are explicitly listed in the Twelfth Schedule?",
+      "options": [
+        "A. Only two",
+        "B. Only three",
+        "C. All four",
+        "D. None"
+      ],
+      "answerIndex": 2,
+      "explanation": "All four items are explicitly listed among the 18 functional items in the Twelfth Schedule of the Constitution (Article 243W), which defines the functional domain of Urban Local Bodies (Municipalities)."
+    },
+    {
+      "date": "01 Jan 2027",
+      "tag": "International Relations · Current Affairs",
+      "q": "With reference to the Vienna Convention on Consular Relations, 1963, consider the following statements:\n1. Consular officers have the right to communicate with and access nationals of the sending State who are under detention or arrest in the receiving State.\n2. Consular officers enjoy absolute immunity from the criminal jurisdiction of the receiving State, identical to diplomatic agents under the Vienna Convention on Diplomatic Relations, 1961.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct under Article 36 of the Vienna Convention on Consular Relations, 1963. Statement 2 is incorrect because consular officers do not enjoy absolute criminal immunity; under Article 41 of the Consular Convention, consular officers are not liable to arrest or detention pending trial except in the case of a grave crime and pursuant to a decision by the competent judicial authority (unlike diplomatic agents who enjoy absolute personal inviolability)."
+    },
+    {
+      "date": "01 Jan 2027",
+      "tag": "Science & Tech · Current Affairs",
+      "q": "With reference to human metabolic health and Non-Communicable Diseases, consider the following statements:\n1. Metabolic Syndrome is defined as a cluster of metabolic risk factors that increase the risk of developing cardiovascular disease and type 2 diabetes.\n2. High levels of High-Density Lipoprotein (HDL) cholesterol represent a primary risk factor criterion for Metabolic Syndrome.\n3. Insulin resistance plays a key central role in the pathophysiological development of Metabolic Syndrome.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 and 2 only",
+        "B. 1 and 3 only",
+        "C. 2 and 3 only",
+        "D. 1, 2 and 3"
+      ],
+      "answerIndex": 1,
+      "explanation": "Statements 1 and 3 are correct. Metabolic Syndrome comprises abdominal obesity, hypertension, elevated fasting glucose, high triglycerides, and low HDL cholesterol. Statement 2 is incorrect because LOW (reduced) HDL cholesterol (not high) is the risk factor indicator, as HDL is protective 'good' cholesterol."
+    },
+    {
+      "date": "01 Jan 2027",
+      "tag": "Economy · Current Affairs",
+      "q": "With reference to the Scheduled Caste Sub-Plan (SCSP) and Tribal Sub-Plan (TSP) accounting and allocation mechanisms in public finance, consider the following statements:\n1. They mandate targeted financial allocations out of total scheme outlays in proportion to the population share of SCs and STs.\n2. Funds allocated under SCSP and TSP can be legitimately diverted to general infrastructure projects that do not directly benefit SC or ST habitations.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: SCSP and TSP (now Development Action Plan for SCs/STs) require non-divertible allocations in proportion to SC/ST population percentages (16.6% for SCs and 8.6% for STs at national level). Statement 2 is incorrect because guidelines strictly prohibit the diversion of SCSP/TSP funds to general non-targeted infrastructure; expenditure must directly benefit SC/ST individuals, families, or habitations."
     }
   ],
   "sources": [
     {
-      "title": "RBI (31 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64293"
+      "title": "The Hindu (01 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/karnataka/praja-seve-event-in-tikota-in-vijayapura-on-february-2/article71877349.ece"
     },
     {
-      "title": "RBI (31 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64292"
+      "title": "The Hindu (01 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/kerala/the-worrying-lifestyle/article71870252.ece"
     },
     {
-      "title": "RBI (31 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64291"
+      "title": "The Hindu (01 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/telangana/cyberabad-traffic-police-review-traffic-management-amid-miyapur-flyover-nh-65-works/article71877487.ece"
     },
     {
-      "title": "RBI (31 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64290"
+      "title": "The Hindu (01 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/andhra-pradesh/crimes-in-bapatla-district-fall-2923-in-2026-while-cybercrime-cases-rise-says-sp/article71876194.ece"
     },
     {
-      "title": "RBI (31 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64289"
+      "title": "The Hindu (01 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
     },
     {
-      "title": "RBI (30 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288"
+      "title": "The Hindu (01 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/karnataka/suicide-by-woman-in-belagavi-triggers-demand-for-action-against-private-finance-companies-that-harass-farmers-for-loan-repayment/article71876672.ece"
     },
     {
-      "title": "RBI (30 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287"
+      "title": "The Hindu (01 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/punjab/cold-weather-prevails-in-punjab-and-haryana-faridkot-reels-at-12c/article71879343.ece"
     },
     {
-      "title": "RBI (30 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286"
+      "title": "The Hindu (01 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/karnataka/minister-for-scheduled-tribes-welfare-t-raghumurthy-directs-officials-to-complete-electrification-for-120-borewells-by-march-2027/article71877074.ece"
     },
     {
-      "title": "RBI (30 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285"
+      "title": "The Hindu (01 Jan 2027)",
+      "uri": "https://www.thehindu.com/sci-tech/technology/why-is-the-government-seeking-citizens-inputs-on-online-safety-explained/article71879375.ece"
     },
     {
-      "title": "RBI (30 Dec 2026)",
-      "uri": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284"
-    },
-    {
-      "title": "The Hindu (31 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/cities/Delhi/jnu-murder-roommate-confesses-to-killing-btech-student-with-dumbbells-after-month-of-frequent-fights/article71875148.ece"
-    },
-    {
-      "title": "The Hindu (31 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/cities/Delhi/jnu-student-found-dead-with-head-injury-at-barak-hostel-police-probe-under-way/article71872087.ece"
-    },
-    {
-      "title": "The Hindu (31 Dec 2026)",
+      "title": "The Hindu (01 Jan 2027)",
       "uri": "https://www.thehindu.com/news/national//article71875600.ece"
     },
     {
-      "title": "The Hindu (31 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/uttar-pradesh/hc-directs-up-government-to-implement-reservation-order-for-mbbs-admissions-in-4-medical-colleges/article71875562.ece"
+      "title": "The Hindu (01 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/west-bengal/wb-mine-blast-rescue-efforts-hit-fresh-hurdle-as-dewatering-exercise-halted/article71879033.ece"
     },
     {
-      "title": "The Hindu (31 Dec 2026)",
-      "uri": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-seer-vijayendra-saraswati-calls-for-spiritually-enriching-godavari-pushkarams/article71875369.ece"
+      "title": "The Hindu (01 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
+    },
+    {
+      "title": "The Hindu (01 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/jammu-and-kashmir/gurez-avalanche-jammu-and-kashmir-chief-minister-omar-abdullah-rescue-operations/article71879349.ece"
+    },
+    {
+      "title": "The Hindu (01 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/kerala/vigilance-summons-cpim-leader-pp-divya-in-corruption-case/article71879287.ece"
+    },
+    {
+      "title": "The Hindu (01 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/are-banks-open-or-closed-today-across-india-sbi-icici-hdfc-axis-pnb-rbi-holiday-list-january-1-2027/article71878911.ece"
     }
   ]
 }
