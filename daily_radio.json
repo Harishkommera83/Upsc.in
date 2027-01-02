@@ -1,101 +1,87 @@
 {
-  "dateKey": "2026-12-31",
-  "displayDate": "31 Dec 2026",
-  "builtOn": "1 Jan 2027",
+  "dateKey": "2027-01-01",
+  "displayDate": "1 Jan 2027",
+  "builtOn": "2 Jan 2027",
   "audioUrl": "./daily_radio.mp3",
   "headline": "UPSC Daily News Radio",
-  "spokenScript": "31 Dec 2026. Topic 1: Indian Railways Expands Semi High Speed Network and Regional Connectivity. In recent developments from the Ministry of Railways, two new Amrit Bharat Express trains have been announced between New Delhi and Howrah, alongside the upcoming flagging off of the Puri to Badampahad Express by President Droupadi Murmu. Furthermore, a comprehensive plan has been unveiled to introduce two hundred additional trains to the Delhi railway network over the next four years to ease severe congestion. For GS Paper Three infrastructure and economic development, this marks a vital step in modernizing India's passenger transport network. The Amrit Bharat trains, designed for non air conditioned tier travelers, feature push pull technology, aerodynamic exteriors, and improved safety features like sealed gangways, making affordable travel faster and more comfortable. For Mains, you can cite this under inclusive infrastructure development, bridging regional disparities, and enhancing multimodal connectivity. From a Prelims perspective, remember that Amrit Bharat trains utilize push pull mode technology for optimized acceleration without requiring a locomotive at both ends in the traditional Vande Bharat style, though they serve a different demographic segment focused on economy and long distance travel. Topic 2: Avalanche Disaster in Jammu and Kashmir and Disaster Management Preparedness. A massive avalanche struck a remote village in Jammu and Kashmir near the Line of Control, burying homes and trapping residents, prompting desperate rescue operations by the Indian Army, National Disaster Response Force, and local authorities battling severe weather and heavy snowfall, which has unfortunately claimed numerous lives in the Gurez sector. This falls squarely under GS Paper Three disaster management, vulnerability profiling, and mitigation strategies in fragile Himalayan ecosystems. For Mains evaluation, write about how climate change induced extreme weather anomalies, unseasonal heavy snowfalls, and glacial or snow avalanches demand a paradigm shift from reactive relief to proactive predictive warning systems. Mention the Sendai Framework for Disaster Risk Reduction and the Prime Minister ten point agenda on disaster risk management. Prelims questions could focus on the geography of Gurez Valley, the Line of Control dynamics, and the role of specialized snow and avalanche study establishments under the Defence Research and Development Organization in mapping avalanche prone zones in the Himalayas. Topic 3: Cultural Heritage and Intangible Traditions of Fort Kochi Pappanji Burning. As New Year celebrations sweep across the nation, the historic town of Fort Kochi witnessed the iconic tradition of setting Pappanji on fire, a massive effigy symbolizing the destruction of the old year and the welcoming of the new, rooted in the region's rich Portuguese colonial legacy. This falls under GS Paper One Indian heritage and culture, social diversity, and the syncretic history of southern India. For Mains, use this as a prime example of living heritage and cultural syncretism where European colonial influences fused seamlessly with local coastal Kerala traditions, fostering communal harmony and tourism driven local economies. For Prelims, note that Kochi was a major spice trade center, and traditions like the Cochin Carnival trace back to Portuguese New Year customs, distinct from North Indian festivities, highlighting India's rich cultural pluralism. Topic 4: ISRO Chief Calls for Expanded Private Sector Participation in Space Exploration. The Chairman of the Indian Space Research Organisation has highlighted a crucial administrative and capacity constraint, noting that the agency operates with a lean workforce of around nineteen thousand employees, making robust private sector participation an absolute imperative to sustain India's ambitious space roadmap. This relates to GS Paper Three science and technology, indigenous technologies, and commercialization of space assets. For Mains, analyze the transformation of India's space sector from a tightly state controlled monopoly to an open ecosystem facilitated by the Indian National Space Promotion and Authorization Centre, known as IN SPACe, and NewSpace India Limited. Discuss how public private partnerships can propel India toward deep space missions, commercial satellite launches, and global market capture in aerospace. For Prelims, remember the roles of IN SPACe as a regulator and promoter, and NSIL as the commercial arm of ISRO, operating under the Department of Space. Topic 5: Environmental and Financial Scrutiny of the Great Nicobar Port Project. Senior political leaders have raised serious environmental and financial concerns, questioning the dramatic doubling of the projected cost of the strategic Great Nicobar port project. This topic spans GS Paper Three environment, biodiversity conservation, and infrastructure governance, as well as GS Paper Two government policies and transparency. For Mains, this presents a classic developmental dilemma: balancing national security imperatives and geopolitical positioning in the Indo Pacific region through transhipment hubs against massive ecological threats to pristine tropical rainforests, indigenous tribal communities like the Shompen and Nicobarese, and unique marine biodiversity. Reference the Environmental Impact Assessment norms, the Forest Conservation Act, and the need for rigorous cost benefit analysis to prevent public fund misallocation. Prelims facts to retain include the strategic location of Great Nicobar Island near the Malacca Strait, home to the Nicobar megapode and leatherback turtles. Topic 6: UIDAI Extends Aadhaar Email Update Fee Waiver. The Unique Identification Authority of India has extended the fee waiver for updating email addresses linked to Aadhaar until December 31, 2027, encouraging citizens to keep their demographic data current. This falls under GS Paper Two governance, digital infrastructure, and e governance initiatives. For Mains, evaluate how robust digital identity management under the Aadhaar framework aids in targeted welfare delivery, financial inclusion through Jan Dhan accounts, and reducing leakages in public exchequer spending. However, discuss the persistent data privacy concerns, cybersecurity safeguards, and the implications of the Digital Personal Data Protection Act on identity ecosystems. For Prelims, remember that UIDAI is a statutory authority established under the Aadhaar Target Delivery of Financial and Other Subsidies, Benefits and Services Act of 2016, functioning under the administrative control of the Ministry of Electronics and Information Technology. Topic 7: Revenue Mobilization and Railway Ticketing Efficiency in Central Railway. A unique administrative highlight emerged from Central Railway, which reported that twenty three Travelling Ticket Examiners achieved crorepati status in fine collections from ticketless travelers, showcasing rigorous enforcement and revenue protection mechanisms. This links to GS Paper Three resource mobilization, administrative efficiency, and public sector governance. For Mains, analyze how institutional integrity, stringent enforcement, and digital modernization of ticket checking can curb systemic leakages in public sector undertakings like Indian Railways. Discuss the broader economic health of railways, balancing social welfare pricing for passenger segments with commercial viability. Prelims candidates should note the organizational structure of Indian Railways, divided into multiple zones such as Central Railway headquartered in Mumbai, and the statutory provisions under the Railways Act governing ticketless travel penalties.",
+  "spokenScript": "1 Jan 2027. Topic 1: A Test of Transparency on the Delimitation Commission. The Hindu editorial highlights the critical need for the upcoming Delimitation Commission to adopt a participative and transparent approach. Delimitation involves redrawing the boundaries of Lok Sabha and Assembly constituencies based on recent census data, a process that is constitutionally mandated under Article 82 and Article 170 of the Constitution. However, the impending exercise has raised significant federal concerns, particularly among southern states that have successfully implemented population control measures, fearing a loss of political representation and parliamentary weight compared to northern states with higher population growth. From a UPSC General Studies Paper Two perspective, this touches upon Indian Constitutionalism, Federalism, Center-State relations, and representation of states in Parliament. For your Mains answer writing, you can cite how managing regional disparities and ensuring cooperative federalism are paramount when institutional mechanisms like the Finance Commission and Delimitation Commission operate. Prelims takeaways include noting that the Delimitation Commission is a statutory body set up under an Act of Parliament, and its orders have the force of law and cannot be called in question in any court. Moving to Topic 2, we look at Inadequate Signals on Industrial Production Data for November 2026. The Index of Industrial Production data released for November 2026 has sparked debate among economists because recent IIP figures neither accurately capture past economic realities nor successfully predict future industrial trajectories. The Index of Industrial Production is a composite indicator that measures the short-term changes in the volume of production of a basket of industrial products during a given period with respect to a chosen base year. Compiled and published monthly by the National Statistical Office under the Ministry of Statistics and Programme Implementation, the index covers key sectors like mining, manufacturing, and electricity, alongside use-based categories such as primary goods, capital goods, and consumer durables. Under GS Paper Three, focusing on Indian Economy and issues relating to planning, mobilization of resources, growth, and development, this data inadequacy poses challenges for evidence-based policymaking by the Reserve Bank of India and the Union Ministry of Finance. For Mains, emphasize the necessity of modernizing high-frequency indicators and incorporating services sector dynamics more robustly alongside traditional manufacturing metrics. Prelims pointers include remembering that the base year for the current IIP series in India is 2011-2012, and the eight core industries carry a massive weightage of over forty percent in the overall IIP basket. Topic 3: India's Trade Deals Mean Markets Abroad, Jobs at Home. Prime Minister Narendra Modi emphasized the strategic economic benefits of recent international trade agreements during the disbursement of employment incentives worth around three thousand nine hundred crore rupees under the Pradhan Mantri Viksit Bharat Rozgar Yojana, abbreviated as PM-VBRY. This scheme aims to boost formal job creation by incentivizing employers and employees, acting as a crucial bridge between macroeconomic trade expansion and micro-level employment generation. Falling under GS Paper Three, covering growth, development, and employment, this initiative highlights how export-oriented policies and comprehensive economic partnership agreements are leveraged to integrate Indian manufacturing and services into global value chains. For your civil services preparation, connect international trade diplomacy with domestic employment generation, noting that skilling initiatives under schemes like Skill India must align with the demands generated by new free trade agreements. Prelims pointers include reviewing the implementation framework of employment incentive schemes administered through the Employees Provident Fund Organisation to understand formalization trends in the Indian labor market. Topic four covers a historical tribute to I.K. Amitha, the forgotten pioneer of the watch industry from India, whose birth centenary falls on January 3, 2027. I.K. Amitha played a monumental role in shaping industrial manufacturing in post-independence India by founding the Hindustan Machine Tools Watch Factory for the Government of India and subsequently establishing the Hosur factory of Titan Watches for the Tata Group. Relevant for GS Paper One under Indian History and post-independence consolidation, as well as GS Paper Three regarding industrial policy, Amitha's legacy reflects the evolution of public sector industrialization transitioning into dynamic private sector manufacturing excellence. In Mains, you can use this as an inspiring case study of public sector pioneering and technological self-reliance during the early decades of the Indian Republic. Prelims pointers include recognizing HMT as a classic public sector undertaking that spearheaded precision engineering and manufacturing skilling in India. Topic 5 focuses on prison administration accountability with the DVAC booking six prison officials for an alleged eight point eight lakh rupee embezzlement at the Puzhal prison in Tamil Nadu. The officials are accused of misappropriating public funds by manipulating procurement records for essential commodities meant for inmates. Under GS Paper Four, focusing on Ethics, Integrity, and Aptitude, this case underscores the pervasive nature of corruption in custodial institutions, violating core ethical values such as integrity, probity in governance, and accountability. Furthermore, under GS Paper Two, it highlights the challenges in prison reforms and the protection of basic human rights for undertrials and convicts. For Mains answers on prison reforms, you can cite the need for digitalized supply chain tracking, transparent e-tenders for prison procurements, and robust internal vigilance mechanisms to eradicate corruption. Prelims takeaways include noting that prisons are a State List subject under the Seventh Schedule of the Indian Constitution, placing primary administrative responsibility on state governments. Topic 6 highlights regional political dynamics and agrarian distress as Rohit Pawar maintained that he remains firmly aligned with Congress ideology while criticizing BJP-led governments at the Centre and in Maharashtra. The criticism centered on the persistent handling of farmers' distress, severe droughts, escalating women's microfinance debt, and the plight of vulnerable communities like shepherds, fishermen, and students. Under GS Paper Two, this connects with pressure groups, political parties, and the democratic representation of agrarian and marginalized interests. In Mains, examine how agrarian distress and rural indebtedness remain critical structural challenges that require multi-dimensional policy responses beyond farm loan waivers, encompassing climate-resilient agriculture, robust institutional credit, and rural non-farm employment. Prelims considerations involve understanding the constitutional provisions relating to political parties, anti-defection laws under the Tenth Schedule, and the mandate of the Election Commission of India. Topic 7 covers administrative reorganisation in Telangana with a major IAS reshuffle announced in early January 2027, where RV Karnan took charge as the new Managing Director of the Hyderabad Water Board, and Chevvuru Hari Kiran was posted as the GHMC Commissioner. Civil services aspirants studying GS Paper Two under the structure, organization, and functioning of the Executive and Civil Services in a democracy must note how bureaucratic mobility and strategic placements are vital for urban governance and service delivery in metropolitan areas. For Mains, discuss the significance of lateral mobility, specialized administrative training, and transparent transfer policies in enhancing bureaucratic efficiency and urban disaster or water resource management. Prelims points include revising the All India Services Act and the cadre rules governing IAS officers. Topic 8 brings us to disaster management in Jammu and Kashmir, where the Indian Army has intensified rescue operations in the avalanche-hit Gurez Valley. With ten people remaining missing across locations like GG Sheikh, search and rescue operations are running in coordination with the National Disaster Response Force, emphasizing the strategic priority of inducting specialized teams into high-altitude, snow-bound terrains. Under GS Paper Three, focusing on Disaster Management and institutional response frameworks, this event highlights the vulnerability of the Himalayan ecosystem during extreme winter weather. For Mains, analyze the indispensable role of the Armed Forces as the first responders in remote mountainous terrain, and emphasize the need for advanced community-based early warning systems, localized weather forecasting, and climate-resilient infrastructure in border regions. Prelims aspirants should remember that the National Disaster Management Authority, chaired by the Prime Minister, and the National Disaster Response Force, constituted under the Disaster Management Act of 2005, are the apex bodies managing such crises. Topic Nine addresses geopolitical spillovers affecting aviation, as Air India, Air India Express, and IndiGo international flights faced significant disruptions due to the evolving security situation in West Asia. Air India Express noted that flights to and from Gulf countries experienced delays, rerouting, or cancellations. Relevant to GS Paper Two under International Relations and India's diaspora interests, this highlights India's strategic vulnerability to energy security and expatriate safety in West Asia, which hosts millions of Indian workers remitting billions of dollars annually. For Mains, write about how geopolitical instability in the Middle East directly impacts India's economic security, trade routes, energy imports, and diaspora welfare, necessitating proactive diplomatic and evacuation preparedness. Prelims takeaways include recognizing the geopolitical significance of West Asia as India's extended neighborhood and a critical source of crude oil and natural gas. Finally, Topic 10 covers international criminal justice and safety of professionals abroad, following the tragic stabbing death of an Indian-origin nurse at a Canadian hospital, with a 45-year-old local patient charged with second-degree murder. Under GS Paper Two, addressing issues relating to the Indian diaspora abroad, consular access, and international security, this incident underscores the safety challenges faced by healthcare and essential workers globally. For Mains, discuss the rising concerns over workplace violence in healthcare institutions and the consular mechanisms deployed by the Ministry of External Affairs to ensure justice and safety for Indian nationals overseas. Prelims pointers include reviewing the institutional mandate of Indian missions and consular posts abroad under the Vienna Convention on Consular Relations. This concludes our comprehensive daily current affairs briefing tailored for your UPSC civil services preparation.",
   "sections": [
     {
-      "date": "31 Dec 2026",
-      "paper": "GS Paper III",
-      "title": "Indian Railways Expands Semi High Speed Network and Regional Connectivity",
-      "explanation": "The introduction of Amrit Bharat Express trains between Delhi and Howrah, alongside network expansion in Delhi and Odisha, highlights India's push toward affordable semi-high-speed transit and enhanced regional connectivity.",
-      "linkage": "Crucial for infrastructure development, inclusive growth, and reducing regional economic disparities under GS Paper III."
-    },
-    {
-      "date": "31 Dec 2026",
-      "paper": "GS Paper III",
-      "title": "Avalanche Disaster in Jammu and Kashmir and Disaster Management Preparedness",
-      "explanation": "Heavy snowfall and tragic avalanches in the Gurez sector near the Line of Control test the resilience of local disaster response frameworks and military-civil coordination.",
-      "linkage": "Relevant for disaster management, vulnerability mapping, and climate change adaptation strategies under GS Paper III."
-    },
-    {
-      "date": "31 Dec 2026",
-      "paper": "GS Paper I",
-      "title": "Cultural Heritage and Intangible Traditions of Fort Kochi Pappanji Burning",
-      "explanation": "The annual burning of the Pappanji effigy in Fort Kochi marks a unique syncretic New Year tradition reflecting the coastal region's Portuguese colonial history.",
-      "linkage": "Directly links to Indian art and culture, intangible heritage, and historical synthesis under GS Paper I."
-    },
-    {
-      "date": "31 Dec 2026",
-      "paper": "GS Paper III",
-      "title": "ISRO Chief Calls for Expanded Private Sector Participation in Space Exploration",
-      "explanation": "With a lean workforce of around 19,000 employees, ISRO leadership emphasizes the necessity of private industry onboarding to meet expanding national space exploration targets.",
-      "linkage": "Belongs to science and technology, commercialization of space, and public-private partnerships under GS Paper III."
-    },
-    {
-      "date": "31 Dec 2026",
-      "paper": "GS Paper III",
-      "title": "Environmental and Financial Scrutiny of the Great Nicobar Port Project",
-      "explanation": "Concerns raised over the doubling of projected costs for the Great Nicobar port project highlight tensions between strategic infrastructure and ecological preservation.",
-      "linkage": "Spans environmental impact assessment, biodiversity conservation, and economic governance under GS Paper III."
-    },
-    {
-      "date": "31 Dec 2026",
+      "date": "1 Jan 2027",
       "paper": "GS Paper II",
-      "title": "UIDAI Extends Aadhaar Email Update Fee Waiver",
-      "explanation": "UIDAI has extended the fee waiver for updating email addresses on Aadhaar until December 31, 2027, promoting accurate demographic databases for digital governance.",
-      "linkage": "Important for e-governance, digital identity frameworks, and welfare delivery under GS Paper II."
+      "title": "A test of transparency: on the Delimitation Commission",
+      "explanation": "The editorial stresses that the upcoming Delimitation Commission must adopt a participative and transparent approach, addressing southern states' fears of losing political representation due to successful population control.",
+      "linkage": "Relates to Indian Constitutionalism, Federalism, Center-State relations, and representation of states in Parliament under Article 82 and Article 170."
     },
     {
-      "date": "31 Dec 2026",
+      "date": "1 Jan 2027",
       "paper": "GS Paper III",
-      "title": "Revenue Mobilization and Railway Ticketing Efficiency in Central Railway",
-      "explanation": "Central Railway's recognition of 23 TTEs for massive fine recoveries from ticketless travelers underscores robust internal revenue protection mechanisms.",
-      "linkage": "Relevant for resource mobilization, administrative accountability, and public sector efficiency under GS Paper III."
+      "title": "Inadequate signals: on industrial production data for November 2026",
+      "explanation": "Recent IIP data for November 2026 has been criticized for failing to accurately capture past economic realities or predict future industrial trends effectively.",
+      "linkage": "Connects with Indian Economy, industrial growth, and the reliability of high-frequency economic indicators for policymaking by RBI and MoSPI."
+    },
+    {
+      "date": "2 Jan 2027",
+      "paper": "GS Paper III",
+      "title": "India's trade deals mean markets abroad, jobs at home",
+      "explanation": "PM Modi highlighted trade agreement benefits while disbursing employment incentives under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY).",
+      "linkage": "Focuses on economic growth, international trade integration, formal job creation, and labor market policies."
+    },
+    {
+      "date": "2 Jan 2027",
+      "paper": "GS Paper I",
+      "title": "I.K. Amitha: The forgotten pioneer of the watch industry",
+      "explanation": "January 3, 2027, marks the birth centenary of I.K. Amitha, who founded the HMT Watch Factory and set up the Hosur factory for Titan Watches.",
+      "linkage": "Important for Post-Independence consolidation, public sector industrialization, and precision manufacturing history in India."
+    },
+    {
+      "date": "2 Jan 2027",
+      "paper": "GS Paper IV",
+      "title": "DVAC books six prison officials for alleged embezzlement",
+      "explanation": "Prison officials at Puzhal prison were booked for misappropriating funds through manipulated procurement records for inmate commodities.",
+      "linkage": "Examines Ethics, Integrity, and Aptitude, custodial corruption, probity in governance, and prison administration reforms."
     }
   ],
   "sources": [
     {
-      "title": "Indian Express (India) (31 Dec 2026)",
-      "uri": "https://indianexpress.com/article/india/delhi-howrah-amrit-bharat-express-stops-timings-11028738/"
+      "title": "The Hindu (Editorial) (1 Jan 2027)",
+      "uri": "https://www.thehindu.com/opinion/editorial/a-test-of-transparency-on-the-delimitation-commission/article71876716.ece"
     },
     {
-      "title": "Indian Express (India) (31 Dec 2026)",
-      "uri": "https://indianexpress.com/article/india/jammu-kashmir-gurez-avalanche-tulail-rescue-death-toll-11028757/"
+      "title": "The Hindu (Editorial) (1 Jan 2027)",
+      "uri": "https://www.thehindu.com/opinion/editorial/inadequate-signals-on-industrial-production-data-for-november-2026/article71876735.ece"
     },
     {
-      "title": "Indian Express (India) (31 Dec 2026)",
-      "uri": "https://indianexpress.com/article/india/puri-badampahad-express-route-stops-timings-11028684/"
+      "title": "The Hindu (National) (2 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/indias-trade-deals-mean-markets-abroad-jobs-at-home-pm-modi/article71882824.ece"
     },
     {
-      "title": "Indian Express (India) (31 Dec 2026)",
-      "uri": "https://indianexpress.com/article/india/delhi-railway-network-200-additional-trains-four-years-11028634/"
+      "title": "The Hindu (National) (2 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/cities/bangalore/ik-amitha-the-forgotten-pioneer-of-the-watch-industry-from-karnataka/article71882711.ece"
     },
     {
-      "title": "Indian Express (Explained) (31 Dec 2026)",
-      "uri": "https://indianexpress.com/article/explained/explained-culture/new-year-eve-pappanji-effigy-burning-cochin-carnival-11028633/"
+      "title": "The Hindu (National) (2 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/tamil-nadu/dvac-books-six-prison-officials-for-alleged-88-lakh-embezzlement-at-puzhal-prison/article71882786.ece"
     },
     {
-      "title": "Indian Express (India) (31 Dec 2026)",
-      "uri": "https://indianexpress.com/article/india/isro-will-not-be-privatised-but-private-sector-vital-to-build-thousands-of-satellites-chief-v-narayanan-11028594/"
+      "title": "The Hindu (National) (2 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/maharashtra/no-third-front-or-new-party-will-remain-aligned-with-congress-ideology-rohit-pawar/article71882797.ece"
     },
     {
-      "title": "Indian Express (India) (31 Dec 2026)",
-      "uri": "https://indianexpress.com/article/india/great-nicobar-galathea-bay-port-project-cost-jairam-ramesh-questions-centre-11028574/"
+      "title": "The Hindu (National) (2 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/telangana/telangana-ias-transfers-jan-2027-major-reshuffle-rv-karnan-is-new-md-of-hyderabad-water-board/article71882750.ece"
     },
     {
-      "title": "Indian Express (India) (31 Dec 2026)",
-      "uri": "https://indianexpress.com/article/india/aadhaar-email-update-free-till-december-2027-uidai-11028482/"
+      "title": "The Hindu (National) (2 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/jammu-and-kashmir/army-intensifies-rescue-operations-in-avalanche-hit-gurez-valley-in-jk/article71882716.ece"
     },
     {
-      "title": "Indian Express (India) (31 Dec 2026)",
-      "uri": "https://indianexpress.com/article/india/gurez-avalanche-bandipora-kashmir-bodies-recovered-toll-fear-11028568/"
+      "title": "The Hindu (National) (2 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece"
     },
     {
-      "title": "Indian Express (India) (31 Dec 2026)",
-      "uri": "https://indianexpress.com/article/india/central-railway-has-23-crorepati-ttes-heres-how-much-they-recovered-from-ticketless-passengers-11028501/"
+      "title": "The Hindu (National) (2 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/indian-origin-nurse-stabbed-to-death-at-canadian-hospital-patient-charged-with-murder/article71882732.ece"
     }
   ]
 }

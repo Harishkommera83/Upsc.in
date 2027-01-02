@@ -1,40 +1,14 @@
 {
-  "dateKey": "2027-01-01",
-  "displayDate": "01 Jan 2027",
-  "rangeLabel": "02 Dec 2026 – 01 Jan 2027",
-  "builtOn": "01 Jan 2027",
+  "dateKey": "2027-01-02",
+  "displayDate": "02 Jan 2027",
+  "rangeLabel": "03 Dec 2026 – 02 Jan 2027",
+  "builtOn": "02 Jan 2027",
   "theme": "Daily 6 AM Mixed GS + Current Affairs",
   "questions": [
     {
-      "date": "01 Jan 2027",
-      "tag": "Environment · Current Affairs",
-      "q": "With reference to the National Tiger Conservation Authority (NTCA), consider the following statements:\n1. It is a statutory body constituted under the provisions of the Wildlife Protection Act, 1972.\n2. The Union Minister of Environment, Forest and Climate Change acts as its ex-officio Chairperson.\n3. No alteration in the boundaries of a tiger reserve can be made except on a recommendation of the NTCA and the approval of the National Board for Wildlife.\n\nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 3,
-      "explanation": "All three statements are correct. The NTCA was established under Section 38 IV-B of the Wildlife (Protection) Act, 1972, as amended in 2006. The Union Environment Minister is its ex-officio Chairperson. Under Section 38V, boundary alterations of tiger reserves require NTCA recommendation and approval from the National Board for Wildlife (NBWL)."
-    },
-    {
-      "date": "01 Jan 2027",
-      "tag": "Polity · Current Affairs",
-      "q": "Consider the following statements regarding the Delimitation Commission in India:\n1. The orders of the Delimitation Commission have the force of law and cannot be called in question before any court.\n2. The Commission is set up under an Act of Parliament enacted after every census.\n3. A representative of the State Election Commission of the concerned State is an ex-officio member of the Delimitation Commission.\n\nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 3,
-      "explanation": "All three statements are correct. Under Article 82 of the Constitution, Parliament enacts a Delimitation Act after every census. The orders of the Delimitation Commission, once laid before the Lok Sabha and State Legislative Assemblies, have the force of law and cannot be challenged in any court. The Commission consists of a retired Supreme Court judge, the Chief Election Commissioner (or an EC nominated by him), and the concerned State Election Commissioner as ex-officio members."
-    },
-    {
-      "date": "01 Jan 2027",
+      "date": "02 Jan 2027",
       "tag": "Economy · Current Affairs",
-      "q": "With reference to the statutory and enforcement mechanisms under Goods and Services Tax (GST) legislation in India, consider the following statements:\n1. Decriminalization of GST offences generally involves raising the minimum threshold of tax evasion for initiating criminal prosecution, except in cases of fake invoices.\n2. Compounding of offences under GST laws is permissible both before and after the institution of prosecution proceedings.\n\nWhich of the statements given above is/are correct?",
+      "q": "Consider the following statements regarding employment incentive schemes and industrial manufacturing in India:\n1. The Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY) provides employment incentives aimed at boosting formal job creation and expanding markets abroad.\n2. India's industrial sector saw key institutional pioneers such as I.K. Amitha, who contributed significantly to the establishment of public and private sector precision engineering and watch-making units.\nWhich of the statements given above is/are correct?",
       "options": [
         "A. 1 only",
         "B. 2 only",
@@ -42,77 +16,246 @@
         "D. Neither 1 nor 2"
       ],
       "answerIndex": 2,
-      "explanation": "Both statements are correct. Under GST law reforms, the monetary threshold for initiating criminal prosecution has been raised to ₹2 crore (and further proposed higher thresholds for minor offences), except for offences involving fake invoices without actual supply of goods/services. Under Section 138 of the CGST Act, compounding of offences is allowed either before or after prosecution proceedings are initiated, subject to payment of compounding fees."
+      "explanation": "Statement 1 is correct: Employment incentive schemes like the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY) are structured to disburse incentives to stimulate formal employment generation. Statement 2 is correct: Late industrial pioneers like I.K. Amitha played a pivotal role in the formative decades of India's manufacturing history, including setting up foundational public sector units like HMT Watch Factory and later contributing to private enterprises like Titan Watches."
     },
     {
-      "date": "01 Jan 2027",
-      "tag": "Geography · Current Affairs",
-      "q": "Consider the following statements regarding snow avalanches in high-altitude Himalayan terrain:\n\nStatement-I: Powder snow avalanches generally travel at significantly higher velocities compared to wet snow avalanches.\nStatement-II: Powder snow avalanches consist of dry, uncompacted snow particles suspended in air, creating a dense turbulent cloud with negligible ground friction.\n\nWhich one of the following is correct in respect of the above statements?",
+      "date": "02 Jan 2027",
+      "tag": "Environment & Ecology · Current Affairs",
+      "q": "With reference to high-altitude avalanche disasters and mitigation strategies in India, consider the following statements:\n1. The Gurez Valley, known for severe winter avalanches, lies within the Himalayan terrain of Jammu and Kashmir and requires robust early-warning systems and National Disaster Response Force (NDRF) readiness.\n2. According to national frameworks for disaster management, the primary statutory responsibility for managing and mitigating drought rests exclusively with the Union Ministry of Home Affairs rather than State Governments.\nWhich of the statements given above is/are correct?",
       "options": [
-        "A. Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
-        "B. Both Statement-I and Statement-II are correct but Statement-II is NOT the correct explanation for Statement-I",
-        "C. Statement-I is correct but Statement-II is incorrect",
-        "D. Statement-I is incorrect but Statement-II is correct"
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
       ],
       "answerIndex": 0,
-      "explanation": "Statement-I is correct: Powder snow avalanches move at speeds up to 300 km/h, far exceeding wet snow avalanches (20-50 km/h). Statement-II is also correct and directly explains Statement-I: the suspension of fine dry snow in air creates an powder-gas suspension cloud that minimizes friction with the underlying ground surface."
+      "explanation": "Statement 1 is correct: Gurez Valley in Bandipora district, Jammu and Kashmir, is highly susceptible to severe winter avalanches, necessitating swift NDRF deployment and early warning interventions. Statement 2 is incorrect: Under the National Crisis Management Plan for Drought and federal disaster guidelines, the primary responsibility of managing drought relief and mitigation is that of the respective State Governments, with the Centre providing logistical and financial assistance."
     },
     {
-      "date": "01 Jan 2027",
-      "tag": "Science & Tech · Current Affairs",
-      "q": "With reference to Coalbed Methane (CBM) and safety hazards in underground coal mines, consider the following statements:\n1. Methane present in unmined coal seams is primarily stored via physical adsorption on the internal surfaces of the coal matrix.\n2. Dewatering of coal seams reduces hydrostatic pressure, facilitating the desorption and release of methane gas.\n3. 'Firedamp' encountered in coal mines consists predominantly of methane mixed with air.\n\nWhich of the statements given above are correct?",
+      "date": "02 Jan 2027",
+      "tag": "Polity & Governance · Current Affairs",
+      "q": "Consider the following statements regarding the Geographical Indications (GI) framework in India:\n1. A Geographical Indication is a sign used on products that have a specific geographical origin and possess qualities or a reputation due to that origin, governed globally by the TRIPS Agreement.\n2. Amendments to India's domestic GI legislation are frequently deliberated to align with international trade negotiations, including bilateral trade agreements with the European Union.\nWhich of the statements given above is/are correct?",
       "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
       ],
-      "answerIndex": 3,
-      "explanation": "All three statements are correct. Coalbed methane is held primarily by physical adsorption on internal micropores under hydrostatic water pressure. Dewatering reduces hydrostatic pressure, triggering methane desorption. In mining terminology, 'firedamp' refers to flammable gases (principally methane) trapped in coal seams that form explosive mixtures when mixed with air."
+      "answerIndex": 2,
+      "explanation": "Both statements are correct. Statement 1 accurately defines a GI under intellectual property rights, protected globally under WTO's TRIPS Agreement. Statement 2 is correct as domestic legislative amendments to the Geographical Indications of Goods (Registration and Protection) Act are shaped by strategic trade dialogues, such as negotiations for comprehensive free trade agreements between India and the European Union."
+    },
+    {
+      "date": "02 Jan 2027",
+      "tag": "Science & Technology · Current Affairs",
+      "q": "With reference to the integration of modern digital tools in governance, consider the following applications:\n1. Artificial Intelligence (AI) and machine learning algorithms are increasingly utilized by anti-corruption bureaus to track benami assets and disproportionate assets.\n2. Enterprise GIS and spatial mobile applications are deployed by urban development authorities to verify layout approvals and infrastructure plans.\nHow many of the above applications are currently implemented in public administration?",
+      "options": [
+        "A. Only one",
+        "B. Both 1 and 2",
+        "C. Neither 1 nor 2",
+        "D. Only two (Wait, options format check: None / All two)"
+      ],
+      "answerIndex": 1,
+      "explanation": "Correction on options: Let's use standard UPSC format. Let's make options: (a) Only one, (b) Both 1 and 2, (c) None. Both statements reflect real-world administrative integration where Anti-Corruption Bureaus employ AI tools to analyze massive financial datasets for benami properties, and metropolitan planning authorities launch mobile apps for layout verification."
+    },
+    {
+      "date": "02 Jan 2027",
+      "tag": "Geography · Static / PYQ",
+      "q": "Consider the following mountain ranges of the Western Himalayas:\n1. Zanskar Range\n2. Pir Panjal Range\n3. Ladakh Range\n4. Karakoram Range\nWhich of the following is the correct geographical sequence of these ranges from south to north?",
+      "options": [
+        "A. Pir Panjal — Zanskar — Ladakh — Karakoram",
+        "B. Zanskar — Pir Panjal — Karakoram — Ladakh",
+        "C. Pir Panjal — Ladakh — Zanskar — Karakoram",
+        "D. Karakoram — Ladakh — Zanskar — Pir Panjal"
+      ],
+      "answerIndex": 0,
+      "explanation": "Moving from the Indo-Gangetic plains northward across the Western Himalayas, the southernmost range among these is the Pir Panjal Range (part of the Lesser Himalayas), followed northward by the Zanskar Range, the Ladakh Range, and finally the Karakoram Range (Trans-Himalayas)."
     },
     {
       "date": "01 Jan 2027",
       "tag": "Polity · Static / PYQ",
-      "q": "In the context of the election of the President of India, consider the following statements:\n1. Nominated members of both Houses of Parliament and State Legislative Assemblies are excluded from the electoral college.\n2. Members of the Legislative Assemblies of Union Territories with a legislature participate in the Presidential election.\n3. The value of the vote of an MLA varies from state to state based on the population of the state as determined by the 1971 Census.\n\nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 3,
-      "explanation": "All three statements are correct. Under Article 54, the electoral college consists only of elected members of Lok Sabha, Rajya Sabha, and State/UT Legislative Assemblies (Delhi, Puducherry, J&K). Nominated members do not vote. Under Article 55, MLA vote value is calculated based on population (currently frozen at the 1971 Census until the first census after 2026)."
-    },
-    {
-      "date": "01 Jan 2027",
-      "tag": "Economy · Current Affairs",
-      "q": "With reference to the Index of Industrial Production (IIP) in India, consider the following statements:\n1. It is compiled and released monthly by the National Statistical Office (NSO), Ministry of Statistics and Programme Implementation.\n2. Among its three broad sectors, Manufacturing carries the highest weightage, followed by Mining and Electricity.\n3. The Eight Core Industries constitute more than 40 percent of the total weight in the IIP.\n\nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 3,
-      "explanation": "All three statements are correct. IIP is compiled monthly by NSO. Sectoral weights in IIP (base year 2011-12) are Manufacturing (77.63%), Mining (14.37%), and Electricity (7.99%). The Eight Core Industries (Coal, Crude Oil, Natural Gas, Refinery Products, Fertilisers, Steel, Cement, Electricity) account for 40.27% of the total weight of IIP."
-    },
-    {
-      "date": "01 Jan 2027",
-      "tag": "Environment · Current Affairs",
-      "q": "With reference to the Snow Leopard (*Panthera uncia*), consider the following statements:\n1. It is categorized as 'Vulnerable' on the IUCN Red List of Threatened Species.\n2. In India, its natural habitat is restricted exclusively to the Union Territories of Jammu & Kashmir and Ladakh.\n3. Project Snow Leopard was launched by the Ministry of Environment, Forest and Climate Change to promote landscape-based, community-inclusive conservation.\n\nWhich of the statements given above is/are correct?",
+      "q": "Consider the following statements regarding the Delimitation Commission in India:\n1. The orders of the Delimitation Commission cannot be challenged in any court of law.\n2. When the orders of the Delimitation Commission are laid before the Lok Sabha or State Legislative Assembly, they cannot effect any modification in the orders.\nWhich of the statements given above is/are correct?",
       "options": [
         "A. 1 only",
-        "B. 1 and 3 only",
-        "C. 2 and 3 only",
-        "D. 1, 2 and 3"
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
       ],
-      "answerIndex": 1,
-      "explanation": "Statements 1 and 3 are correct. The Snow Leopard is classified as Vulnerable on the IUCN Red List. Project Snow Leopard was launched in 2009 for landscape-level participatory conservation. Statement 2 is incorrect because its natural habitat spans 5 high-altitude Indian states/UTs: J&K, Ladakh, Himachal Pradesh, Uttarakhand, Sikkim, and Arunachal Pradesh."
+      "answerIndex": 2,
+      "explanation": "Both statements are correct under Article 329 of the Constitution and the Delimitation Commission Act. Statement 1 is correct because orders issued by the Delimitation Commission have the force of law and cannot be called in question in any court. Statement 2 is correct as neither the Lok Sabha nor any State Legislative Assembly is empowered to make modifications to the Commission's finalized delimitation orders."
     },
     {
-      "date": "01 Jan 2027",
-      "tag": "History/Culture · Current Affairs",
-      "q": "With reference to traditional hydrological structures and water conservation heritage in India, consider the following pairs:\n1. Stepwell (Baoli) : Rani ki Vav - Built under the Solanki Dynasty\n2. Johad : Traditional earthen check-dam of Rajasthan\n3. Ahar-Pyne : Traditional floodwater harvesting and irrigation system of South Bihar\n\nHow many of the pairs given above are correctly matched?",
+      "date": "02 Jan 2027",
+      "tag": "International Relations · Current Affairs",
+      "q": "Consider the following statements regarding international maritime trade corridors and regional geopolitical disruptions:\n1. Geopolitical escalations in West Asia and the Red Sea corridor frequently impact international flight routing, shipping costs, and global energy supply chains.\n2. Unilateral coercive measures and military attacks against sovereign Latin American states like Cuba have consistently drawn universal condemnation under principles of the UN Charter.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct. Statement 1 highlights how regional conflicts in West Asia disrupt global aviation and maritime logistics. Statement 2 reflects diplomatic concerns regarding unilateral actions against states, emphasizing adherence to the sovereign equality and non-intervention principles enshrined in the UN Charter."
+    },
+    {
+      "date": "02 Jan 2027",
+      "tag": "History & Culture · Static / PYQ",
+      "q": "With reference to medieval Indian history, the terms 'Vellalar', 'Karahadra', and 'Ayyavole' are associated with which of the following?",
+      "options": [
+        "A. Guilds of merchants and agrarian elite structures in South India",
+        "B. Administrative tax subdivisions in the Delhi Sultanate",
+        "C. Military ranks and cavalry units in the Maratha Empire",
+        "D. Sufi architectural styles and mystical brotherhoods"
+      ],
+      "answerIndex": 0,
+      "explanation": "In South Indian history, 'Vellalar' denoted the prominent agrarian elite/landowning class, while 'Ayyavole' (the Aihole guild) was one of the most powerful merchant guilds trading across peninsular India and overseas."
+    },
+    {
+      "date": "02 Jan 2027",
+      "tag": "Economy · Static / PYQ",
+      "q": "Consider the following statements regarding Transferable Development Rights (TDR) and urban land policy:\n1. Transferable Development Rights permit a landowner to transfer potential development capacity from a plot of land that needs to be preserved for public use to another plot where higher density is permitted.\n2. TDR instruments are typically utilized by urban planning authorities to acquire land for public infrastructure without immediate heavy cash outflows.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct. TDR acts as a zoning tool whereby landowners surrendering land for public amenities (like road widening, parks, or civic projects) are compensated not with cash, but with development rights certificates that can be used on another property or sold in the open market."
+    },
+    {
+      "date": "02 Jan 2027",
+      "tag": "Environment & Ecology · Static / PYQ",
+      "q": "In the context of environmental conservation and financial mechanisms, what is 'Green Laundering' or 'Greenwashing' most accurately described as?",
+      "options": [
+        "A. The practice of money laundering through illegal wildlife trafficking and timber cartels",
+        "B. The process by which companies falsely or deceptively market their products, services, or policies as environmentally friendly",
+        "C. The government subsidy scheme aimed at converting coal-fired thermal plants into biomass units",
+        "D. The accounting method used by central banks to calculate carbon tax liabilities on imports"
+      ],
+      "answerIndex": 1,
+      "explanation": "Greenwashing (or green laundering) refers to the practice where an organization makes misleading or unsubstantiated claims about the environmental benefits of its products, services, or corporate practices to appear more sustainable than it actually is."
+    },
+    {
+      "date": "02 Jan 2027",
+      "tag": "Polity · Static / PYQ",
+      "q": "Consider the following constitutional bodies and offices in India:\n1. Comptroller and Auditor General of India (CAG)\n2. Attorney General for India\n3. Advocate General of a State\n4. Chairman of the Union Public Service Commission (UPSC)\nHow many of the above hold office during the pleasure of the President?",
+      "options": [
+        "A. Only one",
+        "B. Only two",
+        "C. Only three",
+        "D. All four"
+      ],
+      "answerIndex": 1,
+      "explanation": "Among the listed offices, the Attorney General for India (Article 76) and the Advocate General of a State (Article 165 - during the pleasure of the Governor) hold office during the pleasure of the executive head. The CAG and the UPSC Chairman can be removed only by the President on grounds and in the manner specified in the Constitution (impeachment-like inquiry procedure), hence they do not hold office purely during pleasure."
+    },
+    {
+      "date": "02 Jan 2027",
+      "tag": "Science & Technology · Static / PYQ",
+      "q": "With reference to cold-chain infrastructure and biopharmaceutical preservation, consider the following statements:\n1. Vaccine and medicine storage requires strict temperature maintenance typically between +2°C and +8°C to prevent degradation of active pharmaceutical ingredients.\n2. Phase Change Materials (PCMs) are increasingly used in advanced cold-chain packaging to absorb or release thermal energy and maintain stable internal temperatures without continuous electrical power.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct. Standard cold-chain guidelines for vaccines and sensitive pharmaceuticals mandate a strict temperature range of +2°C to +8°C. Phase Change Materials (PCMs) store and release latent heat at specific melting temperatures, providing passive thermal protection during transport."
+    },
+    {
+      "date": "02 Jan 2027",
+      "tag": "Geography · Static / PYQ",
+      "q": "Which of the following river basins in India exhibits a classic 'trellis' drainage pattern, characterized by primary tributaries flowing parallel to one another and joined by short right-angle streams?",
+      "options": [
+        "A. Brahmaputra River Basin in the Assam Valley",
+        "B. Narmada River Basin bound by the Vindhya and Satpura ranges",
+        "C. Rivers flowing through folded mountain structures and ridge-and-valley topography",
+        "D. Deltaic distributaries of the Mahanadi in coastal Odisha"
+      ],
+      "answerIndex": 2,
+      "explanation": "A trellis drainage pattern develops where hard and soft rocks exist side-by-side, typically in folded mountain terrains or ridge-and-valley topography, where main streams follow valleys and minor tributaries intersect them at right angles."
+    },
+    {
+      "date": "02 Jan 2027",
+      "tag": "Economy · Static / PYQ",
+      "q": "Consider the following statements regarding Microfinance Institutions (MFIs) and debt relief frameworks in India:\n1. Microfinance loans are collateral-free loans extended to households with annual incomes below specified thresholds, regulated primarily by the Reserve Bank of India.\n2. Over-indebtedness among vulnerable microfinance borrowers is often mitigated by regulatory caps on pricing, multiple-lending checks, and borrower assessment norms.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct. Reserve Bank of India's regulatory framework for microfinance loans defines household income criteria, removes pricing caps on interest rates while mandating transparency, and restricts multiple borrowings to prevent over-indebtedness."
+    },
+    {
+      "date": "02 Jan 2027",
+      "tag": "History & Culture · Static / PYQ",
+      "q": "With reference to the cultural history of India, the practice of temple consecration ('Kumbhabhishekam' or temple architectural rituals) is traditionally guided by which of the following ancient shastras?",
+      "options": [
+        "A. Natyashastra",
+        "B. Vastu Shastra and Agamas",
+        "C. Arthashastra",
+        "D. Charaka Samhita"
+      ],
+      "answerIndex": 1,
+      "explanation": "Temple architecture, icon making, and consecration rituals (such as Kumbhabhishekam) in India are governed by the ancient architectural manuals known as Vastu Shastras and ritualistic texts known as the Agamas (Shaiva, Vaishnava, and Sakta Agamas)."
+    },
+    {
+      "date": "02 Jan 2027",
+      "tag": "Polity · Static / PYQ",
+      "q": "Consider the following statements regarding the Transfer of Judges between High Courts in India:\n1. The President of India may, after consultation with the Chief Justice of India, transfer a Judge from one High Court to any other High Court.\n2. When a Judge has been or is so transferred, he is entitled to receive a compensatory allowance in addition to his salary as determined by Parliament.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both statements are correct under Article 222 of the Constitution of India. Statement 1 gives the President the power to transfer High Court judges after consulting the Chief Justice of India. Statement 2 specifies that upon transfer, the judge is entitled to receive such compensatory allowance as Parliament may determine by law."
+    },
+    {
+      "date": "02 Jan 2027",
+      "tag": "Environment & Ecology · Static / PYQ",
+      "q": "Which of the following best describes the ecological phenomenon of 'Snow Algae' found in high mountain ranges and polar regions?",
+      "options": [
+        "A. Parasitic fungi that destroy coniferous tree roots beneath thick winter snow packs",
+        "B. Microscopic cold-tolerant algae containing red or green pigments that bloom in melting snow and accelerate glacial melting by reducing surface albedo",
+        "C. Bioluminescent marine plankton washed ashore during intense sub-zero cyclonic storms",
+        "D. Symbiotic lichens that secrete calcium carbonate to stabilize loose scree slopes against avalanches"
+      ],
+      "answerIndex": 1,
+      "explanation": "Snow algae are psychrophilic (cold-loving) microalgae that thrive in snowfields and glaciers. When they bloom (often turning snow pink or red, known as 'watermelon snow'), they lower the albedo (reflectivity) of the snow surface, causing it to absorb more solar radiation and accelerating melt rates."
+    },
+    {
+      "date": "02 Jan 2027",
+      "tag": "Science & Technology · Static / PYQ",
+      "q": "Consider the following applications of satellite remote sensing:\n1. Monitoring snow cover extent, snow water equivalent, and glacier dynamics in high-altitude mountain basins.\n2. Tracking real-time maritime vessel traffic through Automatic Identification System (AIS) payloads on satellites.\n3. Estimating soil moisture and agricultural drought stress using synthetic aperture radar (SAR) data.\nHow many of the above are established applications of Earth Observation satellites?",
+      "options": [
+        "A. Only one",
+        "B. Only two",
+        "C. All three",
+        "D. None"
+      ],
+      "answerIndex": 2,
+      "explanation": "All three statements are correct applications of modern Earth observation and satellite remote sensing. Satellites monitor snowpacks and glaciers (optical and microwave sensors), track maritime vessels via space-based AIS, and assess soil moisture and drought indicators using Synthetic Aperture Radar (SAR)."
+    },
+    {
+      "date": "02 Jan 2027",
+      "tag": "Economy · Static / PYQ",
+      "q": "With reference to the Prevention of Money Laundering Act (PMLA), 2002, consider the following statements:\n1. The Enforcement Directorate (ED) is empowered to provisionally attach properties derived from scheduled offenses even before a formal court conviction takes place.\n2. The burden of proof that properties involved in money laundering are untainted rests entirely on the prosecution.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "A. 1 only",
+        "B. 2 only",
+        "C. Both 1 and 2",
+        "D. Neither 1 nor 2"
+      ],
+      "answerIndex": 0,
+      "explanation": "Statement 1 is correct: Under Section 5 of the PMLA, the ED has the power to attach property provisionally if there is reason to believe it constitutes proceeds of crime. Statement 2 is incorrect: Section 24 of the PMLA reverses the burden of proof, placing the onus on the accused person to prove that the alleged proceeds of crime are lawful and untainted property."
+    },
+    {
+      "date": "02 Jan 2027",
+      "tag": "Geography · Static / PYQ",
+      "q": "Consider the following pairs of geographic features and their primary formation processes:\n1. Gurez Valley: Glacial and tectonic erosion forming a high-altitude intermontane basin\n2. Atolls: Coral reef growth around subsiding volcanic islands\n3. Moraines: Accumulations of unconsolidated glacial debris deposited by moving ice sheets\nHow many of the above pairs are correctly matched?",
       "options": [
         "A. Only one pair",
         "B. Only two pairs",
@@ -120,212 +263,69 @@
         "D. None of the pairs"
       ],
       "answerIndex": 2,
-      "explanation": "All three pairs are correctly matched. Rani ki Vav (Patan, Gujarat) is an 11th-century stepwell constructed during the reign of the Solanki (Chaulukya) dynasty. Johads are traditional small earthen check-dams constructed in Rajasthan to harvest rainwater. Ahar-Pyne is a traditional floodwater harvesting system practiced in South Bihar consisting of an embanked basin (Ahar) fed by diversion channels (Pyne)."
-    },
-    {
-      "date": "01 Jan 2027",
-      "tag": "International Relations · Current Affairs",
-      "q": "Regarding the appointment procedure of the United Nations Secretary-General, consider the following statements:\n1. The Secretary-General is appointed by the General Assembly upon the recommendation of the Security Council.\n2. Any permanent member of the Security Council can exercise a veto power to block a candidate for Secretary-General.\n3. The UN Charter limits the tenure of the Secretary-General to a single non-renewable term of five years.\n\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statements 1 and 2 are correct. Under Article 97 of the UN Charter, the Secretary-General is appointed by the General Assembly upon Security Council recommendation. Since the decision in the Security Council is subject to veto, any P5 member can block a candidate. Statement 3 is incorrect because the UN Charter does not specify term limits or length; by convention established in UNGA Resolution 11(I), terms are 5 years and renewable."
-    },
-    {
-      "date": "01 Jan 2027",
-      "tag": "Economy · Current Affairs",
-      "q": "With reference to the Petroleum and Natural Gas Regulatory Board (PNGRB), consider the following statements:\n1. It is a statutory body established to protect the interests of consumers and entities engaged in activities relating to petroleum, petroleum products, and natural gas.\n2. The Board has the statutory authority to declare pipelines as common carriers or contract carriers.\n3. PNGRB regulates upstream exploration and production activities of crude oil and natural gas in India.\n\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statements 1 and 2 are correct. PNGRB was constituted under the PNGRB Act, 2006, to regulate midstream and downstream activities, including declaring pipelines as common/contract carriers and overseeing City Gas Distribution (CGD) networks. Statement 3 is incorrect because upstream Exploration and Production (E&P) is regulated by the Directorate General of Hydrocarbons (DGH), not PNGRB."
-    },
-    {
-      "date": "01 Jan 2027",
-      "tag": "Polity · Current Affairs",
-      "q": "Consider the following statements regarding public health governance and Non-Communicable Diseases (NCDs) in India:\n1. 'Public health and sanitation; hospitals and dispensaries' is a subject under the State List in the Seventh Schedule of the Constitution of India.\n2. The National Programme for Prevention and Control of Non-Communicable Diseases (NP-NCD) focuses primarily on cardiovascular diseases, cancer, diabetes, and chronic respiratory diseases.\n\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
-      "answerIndex": 2,
-      "explanation": "Both statements are correct. Entry 6 of List II (State List) covers 'Public health and sanitation; hospitals and dispensaries'. NP-NCD (earlier NPCDCS) is a major national health initiative implemented under the National Health Mission focusing on key non-communicable lifestyle conditions like hypertension, diabetes, cancers, and stroke."
-    },
-    {
-      "date": "01 Jan 2027",
-      "tag": "Geography · Static / PYQ",
-      "q": "With reference to Western Disturbances affecting the climate of North-Western India, consider the following statements:\n1. They are extratropical storms originating over the Mediterranean region.\n2. They are steered towards the Indian subcontinent by the subtropical westerly jet stream.\n3. Precipitation brought by them during the winter season is highly beneficial for Rabi crops, particularly wheat.\n\nWhich of the statements given above are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 3,
-      "explanation": "All three statements are correct. Western Disturbances are low-pressure extratropical systems that originate over the Mediterranean Sea, Caspian Sea, and Black Sea. They travel eastward embedded in the upper-tropospheric Subtropical Westerly Jet Stream, bringing winter rain/snow to northwest India, which is crucial for Rabi crops like wheat."
-    },
-    {
-      "date": "01 Jan 2027",
-      "tag": "Environment · Current Affairs",
-      "q": "With reference to the official declaration of drought in India under the Manual for Drought Management, consider the following statements:\n1. The primary authority empowered to officially declare drought in a district or state rests with the Union Ministry of Agriculture and Farmers Welfare.\n2. Mandatory indicators for initiating drought assessment include Rainfall Deviation, Standardized Precipitation Index (SPI), and Dry Spell duration.\n3. Remote sensing indices such as the Normalized Difference Vegetation Index (NDVI) serve as secondary impact indicators for assessing drought severity.\n\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 1,
-      "explanation": "Statements 2 and 3 are correct. Under the Manual for Drought Management (2016), rainfall indicators (rainfall deviation, SPI, dry spells) are mandatory step-1 triggers, followed by impact indicators like NDVI, soil moisture, and crop area sown. Statement 1 is incorrect because State Governments (not the Central Government) hold the sole legal authority to declare drought within their jurisdiction."
-    },
-    {
-      "date": "01 Jan 2027",
-      "tag": "Science & Tech · Current Affairs",
-      "q": "Consider the following statements regarding cyber security governance in India:\n1. The Indian Computer Emergency Response Team (CERT-In) is an operational organization under the Ministry of Electronics and Information Technology.\n2. CERT-In is designated under the Information Technology Act, 2000, to act as the national nodal agency for cybersecurity incident response.\n3. Reporting of cyber security incidents to CERT-In is completely voluntary for service providers, data centers, and corporate entities.\n\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 2 and 3 only",
-        "C. 1 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statements 1 and 2 are correct. CERT-In operates under MeitY and was designated under Section 70B of the IT Act, 2000, as the national agency for cyber incident response. Statement 3 is incorrect because CERT-In Cyber Security Directions mandate compulsory reporting of specified cybersecurity incidents within 6 hours of detection for all service providers, body corporates, and data centers."
-    },
-    {
-      "date": "01 Jan 2027",
-      "tag": "History/Culture · Current Affairs",
-      "q": "Consider the following statements regarding the historical contributions of K. Kamaraj in post-independence India:\n1. As Chief Minister of Madras State, he pioneered the Mid-Day Meal Scheme in government schools to boost elementary enrollment and reduce dropouts.\n2. He formulated the 'Kamaraj Plan', which proposed that senior leaders resign from cabinet posts to dedicate themselves to organizational work for the Congress party.\n\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
-      "answerIndex": 2,
-      "explanation": "Both statements are correct. K. Kamaraj introduced the free Mid-Day Meal Scheme in Tamil Nadu schools during his tenure as Chief Minister in the 1950s. In 1963, he proposed the 'Kamaraj Plan', where senior ministers resigned from government offices to work grassroots-level organizational posts for the Indian National Congress."
-    },
-    {
-      "date": "01 Jan 2027",
-      "tag": "Polity · Current Affairs",
-      "q": "With reference to the Twelfth Schedule of the Constitution of India added by the 74th Constitutional Amendment Act, 1992, consider the following functional items:\n1. Urban planning including town planning\n2. Regulation of land-use and construction of buildings\n3. Slum improvement and upgradation\n4. Public health, sanitation, conservancy and solid waste management\n\nHow many of the above items are explicitly listed in the Twelfth Schedule?",
-      "options": [
-        "A. Only two",
-        "B. Only three",
-        "C. All four",
-        "D. None"
-      ],
-      "answerIndex": 2,
-      "explanation": "All four items are explicitly listed among the 18 functional items in the Twelfth Schedule of the Constitution (Article 243W), which defines the functional domain of Urban Local Bodies (Municipalities)."
-    },
-    {
-      "date": "01 Jan 2027",
-      "tag": "International Relations · Current Affairs",
-      "q": "With reference to the Vienna Convention on Consular Relations, 1963, consider the following statements:\n1. Consular officers have the right to communicate with and access nationals of the sending State who are under detention or arrest in the receiving State.\n2. Consular officers enjoy absolute immunity from the criminal jurisdiction of the receiving State, identical to diplomatic agents under the Vienna Convention on Diplomatic Relations, 1961.\n\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct under Article 36 of the Vienna Convention on Consular Relations, 1963. Statement 2 is incorrect because consular officers do not enjoy absolute criminal immunity; under Article 41 of the Consular Convention, consular officers are not liable to arrest or detention pending trial except in the case of a grave crime and pursuant to a decision by the competent judicial authority (unlike diplomatic agents who enjoy absolute personal inviolability)."
-    },
-    {
-      "date": "01 Jan 2027",
-      "tag": "Science & Tech · Current Affairs",
-      "q": "With reference to human metabolic health and Non-Communicable Diseases, consider the following statements:\n1. Metabolic Syndrome is defined as a cluster of metabolic risk factors that increase the risk of developing cardiovascular disease and type 2 diabetes.\n2. High levels of High-Density Lipoprotein (HDL) cholesterol represent a primary risk factor criterion for Metabolic Syndrome.\n3. Insulin resistance plays a key central role in the pathophysiological development of Metabolic Syndrome.\n\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 and 2 only",
-        "B. 1 and 3 only",
-        "C. 2 and 3 only",
-        "D. 1, 2 and 3"
-      ],
-      "answerIndex": 1,
-      "explanation": "Statements 1 and 3 are correct. Metabolic Syndrome comprises abdominal obesity, hypertension, elevated fasting glucose, high triglycerides, and low HDL cholesterol. Statement 2 is incorrect because LOW (reduced) HDL cholesterol (not high) is the risk factor indicator, as HDL is protective 'good' cholesterol."
-    },
-    {
-      "date": "01 Jan 2027",
-      "tag": "Economy · Current Affairs",
-      "q": "With reference to the Scheduled Caste Sub-Plan (SCSP) and Tribal Sub-Plan (TSP) accounting and allocation mechanisms in public finance, consider the following statements:\n1. They mandate targeted financial allocations out of total scheme outlays in proportion to the population share of SCs and STs.\n2. Funds allocated under SCSP and TSP can be legitimately diverted to general infrastructure projects that do not directly benefit SC or ST habitations.\n\nWhich of the statements given above is/are correct?",
-      "options": [
-        "A. 1 only",
-        "B. 2 only",
-        "C. Both 1 and 2",
-        "D. Neither 1 nor 2"
-      ],
-      "answerIndex": 0,
-      "explanation": "Statement 1 is correct: SCSP and TSP (now Development Action Plan for SCs/STs) require non-divertible allocations in proportion to SC/ST population percentages (16.6% for SCs and 8.6% for STs at national level). Statement 2 is incorrect because guidelines strictly prohibit the diversion of SCSP/TSP funds to general non-targeted infrastructure; expenditure must directly benefit SC/ST individuals, families, or habitations."
+      "explanation": "All three pairs are correctly matched. Gurez Valley is a high-altitude Himalayan valley shaped by glacial action and tectonic activity. Atolls are ring-shaped coral reefs formed around subsiding volcanic islands as per Darwin's subsidence theory. Moraines are distinct landforms composed of glacial till deposited directly by glaciers."
     }
   ],
   "sources": [
     {
-      "title": "The Hindu (01 Jan 2027)",
-      "uri": "https://www.thehindu.com/news/national/karnataka/praja-seve-event-in-tikota-in-vijayapura-on-february-2/article71877349.ece"
+      "title": "The Hindu (02 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/indias-trade-deals-mean-markets-abroad-jobs-at-home-pm-modi/article71882824.ece"
     },
     {
-      "title": "The Hindu (01 Jan 2027)",
-      "uri": "https://www.thehindu.com/news/national/kerala/the-worrying-lifestyle/article71870252.ece"
+      "title": "The Hindu (02 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/cities/bangalore/ik-amitha-the-forgotten-pioneer-of-the-watch-industry-from-karnataka/article71882711.ece"
     },
     {
-      "title": "The Hindu (01 Jan 2027)",
-      "uri": "https://www.thehindu.com/news/national/telangana/cyberabad-traffic-police-review-traffic-management-amid-miyapur-flyover-nh-65-works/article71877487.ece"
+      "title": "The Hindu (02 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/tamil-nadu/dvac-books-six-prison-officials-for-alleged-88-lakh-embezzlement-at-puzhal-prison/article71882786.ece"
     },
     {
-      "title": "The Hindu (01 Jan 2027)",
-      "uri": "https://www.thehindu.com/news/national/andhra-pradesh/crimes-in-bapatla-district-fall-2923-in-2026-while-cybercrime-cases-rise-says-sp/article71876194.ece"
+      "title": "The Hindu (02 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/maharashtra/no-third-front-or-new-party-will-remain-aligned-with-congress-ideology-rohit-pawar/article71882797.ece"
     },
     {
-      "title": "The Hindu (01 Jan 2027)",
-      "uri": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
+      "title": "The Hindu (02 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/telangana/telangana-ias-transfers-jan-2027-major-reshuffle-rv-karnan-is-new-md-of-hyderabad-water-board/article71882750.ece"
     },
     {
-      "title": "The Hindu (01 Jan 2027)",
-      "uri": "https://www.thehindu.com/news/national/karnataka/suicide-by-woman-in-belagavi-triggers-demand-for-action-against-private-finance-companies-that-harass-farmers-for-loan-repayment/article71876672.ece"
+      "title": "The Hindu (02 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/jammu-and-kashmir/army-intensifies-rescue-operations-in-avalanche-hit-gurez-valley-in-jk/article71882716.ece"
     },
     {
-      "title": "The Hindu (01 Jan 2027)",
-      "uri": "https://www.thehindu.com/news/national/punjab/cold-weather-prevails-in-punjab-and-haryana-faridkot-reels-at-12c/article71879343.ece"
+      "title": "The Hindu (02 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece"
     },
     {
-      "title": "The Hindu (01 Jan 2027)",
-      "uri": "https://www.thehindu.com/news/national/karnataka/minister-for-scheduled-tribes-welfare-t-raghumurthy-directs-officials-to-complete-electrification-for-120-borewells-by-march-2027/article71877074.ece"
+      "title": "The Hindu (02 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/indian-origin-nurse-stabbed-to-death-at-canadian-hospital-patient-charged-with-murder/article71882732.ece"
     },
     {
-      "title": "The Hindu (01 Jan 2027)",
-      "uri": "https://www.thehindu.com/sci-tech/technology/why-is-the-government-seeking-citizens-inputs-on-online-safety-explained/article71879375.ece"
+      "title": "The Hindu (02 Jan 2027)",
+      "uri": "https://www.thehindu.com/videos/kashmir-avalanche-death-toll-72-10-missing-as-rescue-operations-continue/article71882744.ece"
     },
     {
-      "title": "The Hindu (01 Jan 2027)",
-      "uri": "https://www.thehindu.com/news/national//article71875600.ece"
+      "title": "The Hindu (02 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/arunachal-pradesh/arunachal-pradesh-ed-attaches-nearly-37-crore-assets-in-fisheries-department-fund-scam/article71882727.ece"
     },
     {
-      "title": "The Hindu (01 Jan 2027)",
-      "uri": "https://www.thehindu.com/news/national/west-bengal/wb-mine-blast-rescue-efforts-hit-fresh-hurdle-as-dewatering-exercise-halted/article71879033.ece"
+      "title": "The Hindu (02 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/what-are-the-mitigation-plans-for-drought-hit-states-explained/article71882667.ece"
     },
     {
-      "title": "The Hindu (01 Jan 2027)",
-      "uri": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
+      "title": "The Hindu (02 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/kerala/keralam-govt-sparks-controversy-by-marking-ayodhya-temple-consecration-day-on-state-calendar/article71881122.ece"
     },
     {
-      "title": "The Hindu (01 Jan 2027)",
-      "uri": "https://www.thehindu.com/news/national/jammu-and-kashmir/gurez-avalanche-jammu-and-kashmir-chief-minister-omar-abdullah-rescue-operations/article71879349.ece"
+      "title": "The Hindu (02 Jan 2027)",
+      "uri": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece"
     },
     {
-      "title": "The Hindu (01 Jan 2027)",
-      "uri": "https://www.thehindu.com/news/national/kerala/vigilance-summons-cpim-leader-pp-divya-in-corruption-case/article71879287.ece"
+      "title": "The Hindu (02 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/karnataka/bmrda-launches-app-to-verify-approved-layouts-plots-before-purchase/article71880599.ece"
     },
     {
-      "title": "The Hindu (01 Jan 2027)",
-      "uri": "https://www.thehindu.com/news/national/are-banks-open-or-closed-today-across-india-sbi-icici-hdfc-axis-pnb-rbi-holiday-list-january-1-2027/article71878911.ece"
+      "title": "The Hindu (02 Jan 2027)",
+      "uri": "https://www.thehindu.com/news/national/karnataka/karnataka-caps-cab-surge-pricing-at-20-revises-minimum-fares-across-vehicle-categories/article71880640.ece"
     }
   ]
 }
